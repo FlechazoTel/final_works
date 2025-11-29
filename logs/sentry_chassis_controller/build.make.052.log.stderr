@@ -1,0 +1,11 @@
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/odometry_node.cpp:[m[K In member function ‘[01m[Kvoid OdometryNode::publishOdometry(const ros::Time&)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/odometry_node.cpp:101:9:[m[K [01;31m[Kerror: [m[K‘[01m[Ktf2[m[K’ has not been declared
+  101 |         [01;31m[Ktf2[m[K::Quaternion q;
+      |         [01;31m[K^~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/odometry_node.cpp:102:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kq[m[K’ was not declared in this scope
+  102 |         [01;31m[Kq[m[K.setRPY(0, 0, odom_state_.theta);
+      |         [01;31m[K^[m[K
+make[2]: *** [CMakeFiles/odometry_node.dir/build.make:63：CMakeFiles/odometry_node.dir/src/odometry_node.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:674：CMakeFiles/odometry_node.dir/all] 错误 2
+make[1]: *** 正在等待未完成的任务....
+make: *** [Makefile:141：all] 错误 2

@@ -1,0 +1,44 @@
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/ncalculate.cpp:[m[K In constructor ‘[01m[KSwerveKinematics::SwerveKinematics()[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/ncalculate.cpp:16:43:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator=[m[K’ (operand types are ‘[01m[Kstd::array<SwerveKinematics::WheelParams, 4>::value_type[m[K’ {aka ‘[01m[KSwerveKinematics::WheelParams[m[K’} and ‘[01m[K<brace-enclosed initializer list>[m[K’)
+   16 |     wheel_params_[FL] = {0.181, 0.181, 0.0[01;31m[K}[m[K;   // 左前轮
+      |                                           [01;31m[K^[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/ncalculate.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/swerve_kinematics.h:70:12:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr SwerveKinematics::WheelParams& SwerveKinematics::WheelParams::operator=(const SwerveKinematics::WheelParams&)[m[K’
+   70 |     struct [01;36m[KWheelParams[m[K {
+      |            [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/swerve_kinematics.h:70:12:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<brace-enclosed initializer list>[m[K’ to ‘[01m[Kconst SwerveKinematics::WheelParams&[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/swerve_kinematics.h:70:12:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr SwerveKinematics::WheelParams& SwerveKinematics::WheelParams::operator=(SwerveKinematics::WheelParams&&)[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/swerve_kinematics.h:70:12:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<brace-enclosed initializer list>[m[K’ to ‘[01m[KSwerveKinematics::WheelParams&&[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/ncalculate.cpp:17:44:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator=[m[K’ (operand types are ‘[01m[Kstd::array<SwerveKinematics::WheelParams, 4>::value_type[m[K’ {aka ‘[01m[KSwerveKinematics::WheelParams[m[K’} and ‘[01m[K<brace-enclosed initializer list>[m[K’)
+   17 |     wheel_params_[FR] = {0.181, -0.181, 0.0[01;31m[K}[m[K;  // 右前轮
+      |                                            [01;31m[K^[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/ncalculate.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/swerve_kinematics.h:70:12:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr SwerveKinematics::WheelParams& SwerveKinematics::WheelParams::operator=(const SwerveKinematics::WheelParams&)[m[K’
+   70 |     struct [01;36m[KWheelParams[m[K {
+      |            [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/swerve_kinematics.h:70:12:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<brace-enclosed initializer list>[m[K’ to ‘[01m[Kconst SwerveKinematics::WheelParams&[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/swerve_kinematics.h:70:12:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr SwerveKinematics::WheelParams& SwerveKinematics::WheelParams::operator=(SwerveKinematics::WheelParams&&)[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/swerve_kinematics.h:70:12:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<brace-enclosed initializer list>[m[K’ to ‘[01m[KSwerveKinematics::WheelParams&&[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/ncalculate.cpp:18:44:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator=[m[K’ (operand types are ‘[01m[Kstd::array<SwerveKinematics::WheelParams, 4>::value_type[m[K’ {aka ‘[01m[KSwerveKinematics::WheelParams[m[K’} and ‘[01m[K<brace-enclosed initializer list>[m[K’)
+   18 |     wheel_params_[BL] = {-0.181, 0.181, 0.0[01;31m[K}[m[K;  // 左后轮
+      |                                            [01;31m[K^[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/ncalculate.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/swerve_kinematics.h:70:12:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr SwerveKinematics::WheelParams& SwerveKinematics::WheelParams::operator=(const SwerveKinematics::WheelParams&)[m[K’
+   70 |     struct [01;36m[KWheelParams[m[K {
+      |            [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/swerve_kinematics.h:70:12:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<brace-enclosed initializer list>[m[K’ to ‘[01m[Kconst SwerveKinematics::WheelParams&[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/swerve_kinematics.h:70:12:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr SwerveKinematics::WheelParams& SwerveKinematics::WheelParams::operator=(SwerveKinematics::WheelParams&&)[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/swerve_kinematics.h:70:12:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<brace-enclosed initializer list>[m[K’ to ‘[01m[KSwerveKinematics::WheelParams&&[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/ncalculate.cpp:19:45:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator=[m[K’ (operand types are ‘[01m[Kstd::array<SwerveKinematics::WheelParams, 4>::value_type[m[K’ {aka ‘[01m[KSwerveKinematics::WheelParams[m[K’} and ‘[01m[K<brace-enclosed initializer list>[m[K’)
+   19 |     wheel_params_[BR] = {-0.181, -0.181, 0.0[01;31m[K}[m[K; // 右后轮
+      |                                             [01;31m[K^[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/ncalculate.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/swerve_kinematics.h:70:12:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr SwerveKinematics::WheelParams& SwerveKinematics::WheelParams::operator=(const SwerveKinematics::WheelParams&)[m[K’
+   70 |     struct [01;36m[KWheelParams[m[K {
+      |            [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/swerve_kinematics.h:70:12:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<brace-enclosed initializer list>[m[K’ to ‘[01m[Kconst SwerveKinematics::WheelParams&[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/swerve_kinematics.h:70:12:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr SwerveKinematics::WheelParams& SwerveKinematics::WheelParams::operator=(SwerveKinematics::WheelParams&&)[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/swerve_kinematics.h:70:12:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<brace-enclosed initializer list>[m[K’ to ‘[01m[KSwerveKinematics::WheelParams&&[m[K’
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:76：CMakeFiles/sentry_chassis_controller.dir/src/ncalculate.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:269：CMakeFiles/sentry_chassis_controller.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2

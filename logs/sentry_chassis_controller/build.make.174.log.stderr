@@ -1,0 +1,168 @@
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:[m[K In function ‘[01m[Kvoid sentry_chassis_controller::forwardKinematicsSimple(sentry_chassis_controller::SentryChassisController*, double&, double&, double&)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:9:17:[m[K [01;31m[Kerror: [m[K‘[01m[Khardware_interface::JointHandle sentry_chassis_controller::SentryChassisController::front_left_wheel_joint_[m[K’ is private within this context
+    9 |     controller->[01;31m[Kfront_left_wheel_joint_[m[K.getVelocity(),
+      |                 [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:34:37:[m[K [01;36m[Knote: [m[Kdeclared private here
+   34 |     hardware_interface::JointHandle [01;36m[Kfront_left_wheel_joint_[m[K;
+      |                                     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:10:17:[m[K [01;31m[Kerror: [m[K‘[01m[Khardware_interface::JointHandle sentry_chassis_controller::SentryChassisController::front_right_wheel_joint_[m[K’ is private within this context
+   10 |     controller->[01;31m[Kfront_right_wheel_joint_[m[K.getVelocity(),
+      |                 [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:35:37:[m[K [01;36m[Knote: [m[Kdeclared private here
+   35 |     hardware_interface::JointHandle [01;36m[Kfront_right_wheel_joint_[m[K;
+      |                                     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:11:17:[m[K [01;31m[Kerror: [m[K‘[01m[Khardware_interface::JointHandle sentry_chassis_controller::SentryChassisController::back_left_wheel_joint_[m[K’ is private within this context
+   11 |     controller->[01;31m[Kback_left_wheel_joint_[m[K.getVelocity(),
+      |                 [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:36:37:[m[K [01;36m[Knote: [m[Kdeclared private here
+   36 |     hardware_interface::JointHandle [01;36m[Kback_left_wheel_joint_[m[K;
+      |                                     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:12:17:[m[K [01;31m[Kerror: [m[K‘[01m[Khardware_interface::JointHandle sentry_chassis_controller::SentryChassisController::back_right_wheel_joint_[m[K’ is private within this context
+   12 |     controller->[01;31m[Kback_right_wheel_joint_[m[K.getVelocity()
+      |                 [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:37:37:[m[K [01;36m[Knote: [m[Kdeclared private here
+   37 |     hardware_interface::JointHandle [01;36m[Kback_right_wheel_joint_[m[K;
+      |                                     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:17:17:[m[K [01;31m[Kerror: [m[K‘[01m[Khardware_interface::JointHandle sentry_chassis_controller::SentryChassisController::front_left_pivot_joint_[m[K’ is private within this context
+   17 |     controller->[01;31m[Kfront_left_pivot_joint_[m[K.getPosition(),
+      |                 [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:39:37:[m[K [01;36m[Knote: [m[Kdeclared private here
+   39 |     hardware_interface::JointHandle [01;36m[Kfront_left_pivot_joint_[m[K;
+      |                                     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:18:17:[m[K [01;31m[Kerror: [m[K‘[01m[Khardware_interface::JointHandle sentry_chassis_controller::SentryChassisController::front_right_pivot_joint_[m[K’ is private within this context
+   18 |     controller->[01;31m[Kfront_right_pivot_joint_[m[K.getPosition(),
+      |                 [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:40:37:[m[K [01;36m[Knote: [m[Kdeclared private here
+   40 |     hardware_interface::JointHandle [01;36m[Kfront_right_pivot_joint_[m[K;
+      |                                     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:19:17:[m[K [01;31m[Kerror: [m[K‘[01m[Khardware_interface::JointHandle sentry_chassis_controller::SentryChassisController::back_left_pivot_joint_[m[K’ is private within this context
+   19 |     controller->[01;31m[Kback_left_pivot_joint_[m[K.getPosition(),
+      |                 [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:41:37:[m[K [01;36m[Knote: [m[Kdeclared private here
+   41 |     hardware_interface::JointHandle [01;36m[Kback_left_pivot_joint_[m[K;
+      |                                     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:20:17:[m[K [01;31m[Kerror: [m[K‘[01m[Khardware_interface::JointHandle sentry_chassis_controller::SentryChassisController::back_right_pivot_joint_[m[K’ is private within this context
+   20 |     controller->[01;31m[Kback_right_pivot_joint_[m[K.getPosition()
+      |                 [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:42:37:[m[K [01;36m[Knote: [m[Kdeclared private here
+   42 |     hardware_interface::JointHandle [01;36m[Kback_right_pivot_joint_[m[K;
+      |                                     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:26:52:[m[K [01;31m[Kerror: [m[K‘[01m[Kdouble sentry_chassis_controller::SentryChassisController::wheel_radius_[m[K’ is private within this context
+   26 |     double v_wheel = wheel_speeds[i] * controller->[01;31m[Kwheel_radius_[m[K;
+      |                                                    [01;31m[K^~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:55:12:[m[K [01;36m[Knote: [m[Kdeclared private here
+   55 |     double [01;36m[Kwheel_radius_[m[K;
+      |            [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:36:26:[m[K [01;31m[Kerror: [m[K‘[01m[Kdouble sentry_chassis_controller::SentryChassisController::wheel_radius_[m[K’ is private within this context
+   36 |   double s = controller->[01;31m[Kwheel_radius_[m[K; // 轮子半径作为s参数
+      |                          [01;31m[K^~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:55:12:[m[K [01;36m[Knote: [m[Kdeclared private here
+   55 |     double [01;36m[Kwheel_radius_[m[K;
+      |            [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:37:26:[m[K [01;31m[Kerror: [m[K‘[01m[Kdouble sentry_chassis_controller::SentryChassisController::wheel_base_[m[K’ is private within this context
+   37 |   double r = controller->[01;31m[Kwheel_base_[m[K / 2.0; // 轮子到中心的距离作为r参数
+      |                          [01;31m[K^~~~~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:54:12:[m[K [01;36m[Knote: [m[Kdeclared private here
+   54 |     double [01;36m[Kwheel_base_[m[K;
+      |            [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_jacobian.cpp:[m[K In function ‘[01m[Kvoid sentry_chassis_controller::forwardKinematicsJacobian(sentry_chassis_controller::SentryChassisController*, double&, double&, double&)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_jacobian.cpp:10:17:[m[K [01;31m[Kerror: [m[K‘[01m[Khardware_interface::JointHandle sentry_chassis_controller::SentryChassisController::front_left_wheel_joint_[m[K’ is private within this context
+   10 |     controller->[01;31m[Kfront_left_wheel_joint_[m[K.getVelocity(),
+      |                 [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_jacobian.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:34:37:[m[K [01;36m[Knote: [m[Kdeclared private here
+   34 |     hardware_interface::JointHandle [01;36m[Kfront_left_wheel_joint_[m[K;
+      |                                     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_jacobian.cpp:11:17:[m[K [01;31m[Kerror: [m[K‘[01m[Khardware_interface::JointHandle sentry_chassis_controller::SentryChassisController::front_right_wheel_joint_[m[K’ is private within this context
+   11 |     controller->[01;31m[Kfront_right_wheel_joint_[m[K.getVelocity(),
+      |                 [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_jacobian.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:35:37:[m[K [01;36m[Knote: [m[Kdeclared private here
+   35 |     hardware_interface::JointHandle [01;36m[Kfront_right_wheel_joint_[m[K;
+      |                                     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_jacobian.cpp:12:17:[m[K [01;31m[Kerror: [m[K‘[01m[Khardware_interface::JointHandle sentry_chassis_controller::SentryChassisController::back_left_wheel_joint_[m[K’ is private within this context
+   12 |     controller->[01;31m[Kback_left_wheel_joint_[m[K.getVelocity(),
+      |                 [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_jacobian.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:36:37:[m[K [01;36m[Knote: [m[Kdeclared private here
+   36 |     hardware_interface::JointHandle [01;36m[Kback_left_wheel_joint_[m[K;
+      |                                     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_jacobian.cpp:13:17:[m[K [01;31m[Kerror: [m[K‘[01m[Khardware_interface::JointHandle sentry_chassis_controller::SentryChassisController::back_right_wheel_joint_[m[K’ is private within this context
+   13 |     controller->[01;31m[Kback_right_wheel_joint_[m[K.getVelocity()
+      |                 [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_jacobian.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:37:37:[m[K [01;36m[Knote: [m[Kdeclared private here
+   37 |     hardware_interface::JointHandle [01;36m[Kback_right_wheel_joint_[m[K;
+      |                                     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_jacobian.cpp:18:17:[m[K [01;31m[Kerror: [m[K‘[01m[Khardware_interface::JointHandle sentry_chassis_controller::SentryChassisController::front_left_pivot_joint_[m[K’ is private within this context
+   18 |     controller->[01;31m[Kfront_left_pivot_joint_[m[K.getPosition(),
+      |                 [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_jacobian.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:39:37:[m[K [01;36m[Knote: [m[Kdeclared private here
+   39 |     hardware_interface::JointHandle [01;36m[Kfront_left_pivot_joint_[m[K;
+      |                                     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_jacobian.cpp:19:17:[m[K [01;31m[Kerror: [m[K‘[01m[Khardware_interface::JointHandle sentry_chassis_controller::SentryChassisController::front_right_pivot_joint_[m[K’ is private within this context
+   19 |     controller->[01;31m[Kfront_right_pivot_joint_[m[K.getPosition(),
+      |                 [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_jacobian.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:40:37:[m[K [01;36m[Knote: [m[Kdeclared private here
+   40 |     hardware_interface::JointHandle [01;36m[Kfront_right_pivot_joint_[m[K;
+      |                                     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_jacobian.cpp:20:17:[m[K [01;31m[Kerror: [m[K‘[01m[Khardware_interface::JointHandle sentry_chassis_controller::SentryChassisController::back_left_pivot_joint_[m[K’ is private within this context
+   20 |     controller->[01;31m[Kback_left_pivot_joint_[m[K.getPosition(),
+      |                 [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_jacobian.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:41:37:[m[K [01;36m[Knote: [m[Kdeclared private here
+   41 |     hardware_interface::JointHandle [01;36m[Kback_left_pivot_joint_[m[K;
+      |                                     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_jacobian.cpp:21:17:[m[K [01;31m[Kerror: [m[K‘[01m[Khardware_interface::JointHandle sentry_chassis_controller::SentryChassisController::back_right_pivot_joint_[m[K’ is private within this context
+   21 |     controller->[01;31m[Kback_right_pivot_joint_[m[K.getPosition()
+      |                 [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_jacobian.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:42:37:[m[K [01;36m[Knote: [m[Kdeclared private here
+   42 |     hardware_interface::JointHandle [01;36m[Kback_right_pivot_joint_[m[K;
+      |                                     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_jacobian.cpp:25:26:[m[K [01;31m[Kerror: [m[K‘[01m[Kdouble sentry_chassis_controller::SentryChassisController::wheel_base_[m[K’ is private within this context
+   25 |   double L = controller->[01;31m[Kwheel_base_[m[K / 2.0;
+      |                          [01;31m[K^~~~~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_jacobian.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:54:12:[m[K [01;36m[Knote: [m[Kdeclared private here
+   54 |     double [01;36m[Kwheel_base_[m[K;
+      |            [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_jacobian.cpp:26:26:[m[K [01;31m[Kerror: [m[K‘[01m[Kdouble sentry_chassis_controller::SentryChassisController::wheel_track_[m[K’ is private within this context
+   26 |   double W = controller->[01;31m[Kwheel_track_[m[K / 2.0;
+      |                          [01;31m[K^~~~~~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_jacobian.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:53:12:[m[K [01;36m[Knote: [m[Kdeclared private here
+   53 |     double [01;36m[Kwheel_track_[m[K;
+      |            [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_jacobian.cpp:33:52:[m[K [01;31m[Kerror: [m[K‘[01m[Kdouble sentry_chassis_controller::SentryChassisController::wheel_radius_[m[K’ is private within this context
+   33 |     double v_wheel = wheel_speeds[i] * controller->[01;31m[Kwheel_radius_[m[K;
+      |                                                    [01;31m[K^~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_jacobian.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:55:12:[m[K [01;36m[Knote: [m[Kdeclared private here
+   55 |     double [01;36m[Kwheel_radius_[m[K;
+      |            [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_jacobian.cpp:59:63:[m[K [01;31m[Kerror: [m[K‘[01m[Kdouble sentry_chassis_controller::SentryChassisController::max_wheel_speed_[m[K’ is private within this context
+   59 |     double weight = 1.0 + fabs(wheel_speeds[i]) / controller->[01;31m[Kmax_wheel_speed_[m[K;
+      |                                                               [01;31m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_jacobian.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:56:12:[m[K [01;36m[Knote: [m[Kdeclared private here
+   56 |     double [01;36m[Kmax_wheel_speed_[m[K;
+      |            [01;36m[K^~~~~~~~~~~~~~~~[m[K
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:89：CMakeFiles/sentry_chassis_controller.dir/src/forward_kinematics_simple.cpp.o] 错误 1
+make[2]: *** 正在等待未完成的任务....
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:76：CMakeFiles/sentry_chassis_controller.dir/src/forward_kinematics_jacobian.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:247：CMakeFiles/sentry_chassis_controller.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2

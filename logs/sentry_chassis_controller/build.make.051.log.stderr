@@ -1,0 +1,60 @@
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/ncalculate.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/swerve_kinematics.h:47:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kros[m[K’ does not name a type; did you mean ‘[01m[Kcos[m[K’?
+   47 |     [01;31m[Kros[m[K::Time stamp;    // 时间戳
+      |     [01;31m[K^~~[m[K
+      |     [32m[Kcos[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/swerve_kinematics.h:61:74:[m[K [01;31m[Kerror: [m[K‘[01m[Kros[m[K’ does not name a type; did you mean ‘[01m[Kcos[m[K’?
+   61 |                                    const OdometryState& prev_odom, const [01;31m[Kros[m[K::Time& current_time);
+      |                                                                          [01;31m[K^~~[m[K
+      |                                                                          [32m[Kcos[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/swerve_kinematics.h:61:83:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K&[m[K’ token
+   61 |                                    const OdometryState& prev_odom, const ros::Time[01;31m[K&[m[K current_time);
+      |                                                                                   [01;31m[K^[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/swerve_kinematics.h:61:83:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K&[m[K’ token
+   61 |                                    const OdometryState& prev_odom, const ros::Time[01;31m[K&[m[K current_time);
+      |                                                                                   [01;31m[K^[m[K
+      |                                                                                   [32m[K)[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/swerve_kinematics.h:60:36:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+   60 |     OdometryState calculateOdometry[01;36m[K([m[Kconst std::array<WheelState, 4>& wheel_states,
+      |                                    [01;36m[K^[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/swerve_kinematics.h:61:83:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   61 |                                    const OdometryState& prev_odom, const ros::Time[01;31m[K&[m[K current_time);
+      |                                                                                   [01;31m[K^[m[K
+      |                                                                                    [32m[K;[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/swerve_kinematics.h:61:85:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_time[m[K’ does not name a type
+   61 |                                    const OdometryState& prev_odom, const ros::Time& [01;31m[Kcurrent_time[m[K);
+      |                                                                                     [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/ncalculate.cpp:[m[K In member function ‘[01m[KChassisState SwerveKinematics::calculateChassisState(const std::array<WheelState, 4>&)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/ncalculate.cpp:59:5:[m[K [01;31m[Kerror: [m[K‘[01m[KEigen[m[K’ has not been declared
+   59 |     [01;31m[KEigen[m[K::MatrixXd A(8, 3);  // 8个方程，3个未知数(v_x, v_y, omega)
+      |     [01;31m[K^~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/ncalculate.cpp:60:5:[m[K [01;31m[Kerror: [m[K‘[01m[KEigen[m[K’ has not been declared
+   60 |     [01;31m[KEigen[m[K::VectorXd b(8);     // 8个观测值
+      |     [01;31m[K^~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/ncalculate.cpp:71:9:[m[K [01;31m[Kerror: [m[K‘[01m[KA[m[K’ was not declared in this scope
+   71 |         [01;31m[KA[m[K(2*i, 0) = 1.0;
+      |         [01;31m[K^[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/ncalculate.cpp:79:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kb[m[K’ was not declared in this scope
+   79 |         [01;31m[Kb[m[K(2*i) = v_wheel_x;
+      |         [01;31m[K^[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/ncalculate.cpp:84:5:[m[K [01;31m[Kerror: [m[K‘[01m[KEigen[m[K’ has not been declared
+   84 |     [01;31m[KEigen[m[K::Vector3d x = (A.transpose() * A).ldlt().solve(A.transpose() * b);
+      |     [01;31m[K^~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/ncalculate.cpp:86:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kx[m[K’ was not declared in this scope
+   86 |     chassis_state.v_x = [01;31m[Kx[m[K(0);
+      |                         [01;31m[K^[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/ncalculate.cpp:[m[K At global scope:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/ncalculate.cpp:93:15:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[KOdometryState SwerveKinematics::calculateOdometry(const std::array<WheelState, 4>&, const OdometryState&, const ros::Time&)[m[K’
+   93 | OdometryState [01;31m[KSwerveKinematics[m[K::calculateOdometry(const std::array<WheelState, 4>& wheel_states,
+      |               [01;31m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/ncalculate.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/swerve_kinematics.h:60:19:[m[K [01;36m[Knote: [m[Kcandidate is: ‘[01m[KOdometryState SwerveKinematics::calculateOdometry(...) &[m[K’
+   60 |     OdometryState [01;36m[KcalculateOdometry[m[K(const std::array<WheelState, 4>& wheel_states,
+      |                   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/swerve_kinematics.h:50:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass SwerveKinematics[m[K’ defined here
+   50 | class [01;36m[KSwerveKinematics[m[K {
+      |       [01;36m[K^~~~~~~~~~~~~~~~[m[K
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:76：CMakeFiles/sentry_chassis_controller.dir/src/ncalculate.cpp.o] 错误 1
+make[2]: *** 正在等待未完成的任务....
+make[1]: *** [CMakeFiles/Makefile2:269：CMakeFiles/sentry_chassis_controller.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2

@@ -1,0 +1,15 @@
+[31m[1mCMake Error[0m at /home/f/finalworks/src/sentry_chassis_controller/CMakeLists.txt:76 (add_executable):
+  Cannot find source file:
+
+    src/motion_mode_test.cpp
+
+  Tried extensions .c .C .c++ .cc .cpp .cxx .cu .m .M .mm .h .hh .h++ .hm
+  .hpp .hxx .in .txx
+
+
+[31m[1mCMake Error[0m at /home/f/finalworks/src/sentry_chassis_controller/CMakeLists.txt:76 (add_executable):
+  No SOURCES given to target: motion_mode_test
+
+
+CMake Generate step failed.  Build files cannot be regenerated correctly.
+make: *** [Makefile:1578：cmake_check_build_system] 错误 1

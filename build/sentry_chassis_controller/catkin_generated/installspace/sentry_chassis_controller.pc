@@ -1,0 +1,8 @@
+prefix=/home/f/finalworks/install
+
+Name: sentry_chassis_controller
+Description: Description of sentry_chassis_controller
+Version: 0.1.0
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib -lsentry_chassis_controller
+Requires: controller_interface hardware_interface pluginlib roscpp geometry_msgs std_msgs control_toolbox dynamic_reconfigure nav_msgs tf angles

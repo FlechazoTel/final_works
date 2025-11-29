@@ -1,0 +1,7 @@
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/kinematics_test_ultimate.cpp:[m[K In function ‘[01m[Kvoid runUltimateTest()[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/kinematics_test_ultimate.cpp:141:23:[m[K [01;31m[Kerror: [m[K‘[01m[KcalculateError[m[K’ was not declared in this scope
+  141 |         auto error1 = [01;31m[KcalculateError[m[K(original, result1);
+      |                       [01;31m[K^~~~~~~~~~~~~~[m[K
+make[2]: *** [CMakeFiles/kinematics_test_ultimate.dir/build.make:63：CMakeFiles/kinematics_test_ultimate.dir/src/kinematics_test_ultimate.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:222：CMakeFiles/kinematics_test_ultimate.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2

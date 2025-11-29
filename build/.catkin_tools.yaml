@@ -1,0 +1,6 @@
+devel_space: /home/f/finalworks/devel
+install: false
+install_space: /home/f/finalworks/install
+profile: default
+source_space: /home/f/finalworks/src
+workspace: /home/f/finalworks

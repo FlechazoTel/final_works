@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<pluginlib plugin="sentry_chassis_controller">
+  <library path="lib/libsentry_chassis_controller.so">
+    <class name="sentry_chassis_controller/PIDOperate"
+           type="sentry_chassis_controller::PIDOperate"
+           base_class_type="controller_interface::ControllerBase">
+      <description>PID cascade controller (position->velocity->effort) for sentry chassis</description>
+    </class>
+  </library>
+</pluginlib>

@@ -1,0 +1,7 @@
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/odometry_node.cpp:[m[K In member function ‘[01m[Kvoid OdometryNode::jointStateCallback(const ConstPtr&)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/odometry_node.cpp:65:74:[m[K [01;31m[Kerror: [m[K‘[01m[Kwheel_diameter_[m[K’ was not declared in this scope
+   65 |                 double wheel_linear_velocity = wheel_angular_velocity * ([01;31m[Kwheel_diameter_[m[K / 2.0);
+      |                                                                          [01;31m[K^~~~~~~~~~~~~~~[m[K
+make[2]: *** [CMakeFiles/odometry_node.dir/build.make:63：CMakeFiles/odometry_node.dir/src/odometry_node.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:674：CMakeFiles/odometry_node.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2

@@ -1,0 +1,69 @@
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/PID_operate.cpp:[m[K In member function ‘[01m[Kvirtual bool sentry_chassis_controller::PIDopreate::init(hardware_interface::EffortJointInterface*, ros::NodeHandle&, ros::NodeHandle&)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/PID_operate.cpp:59:42:[m[K [01;31m[Kerror: [m[K‘[01m[Kpid_lf_vel_[m[K’ was not declared in this scope; did you mean ‘[01m[Kpid_lf_wheel_[m[K’?
+   59 |     load_pid("servo_vel_pid/left_front", [01;31m[Kpid_lf_vel_[m[K, tmp_max, 0.8, 0.0, 0.01, 0.0, 0.0);
+      |                                          [01;31m[K^~~~~~~~~~~[m[K
+      |                                          [32m[Kpid_lf_wheel_[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/PID_operate.cpp:60:43:[m[K [01;31m[Kerror: [m[K‘[01m[Kpid_rf_vel_[m[K’ was not declared in this scope; did you mean ‘[01m[Kpid_rf_wheel_[m[K’?
+   60 |     load_pid("servo_vel_pid/right_front", [01;31m[Kpid_rf_vel_[m[K, tmp_max, 0.8, 0.0, 0.01, 0.0, 0.0);
+      |                                           [01;31m[K^~~~~~~~~~~[m[K
+      |                                           [32m[Kpid_rf_wheel_[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/PID_operate.cpp:61:41:[m[K [01;31m[Kerror: [m[K‘[01m[Kpid_lb_vel_[m[K’ was not declared in this scope; did you mean ‘[01m[Kpid_lb_wheel_[m[K’?
+   61 |     load_pid("servo_vel_pid/left_back", [01;31m[Kpid_lb_vel_[m[K, tmp_max, 0.8, 0.0, 0.01, 0.0, 0.0);
+      |                                         [01;31m[K^~~~~~~~~~~[m[K
+      |                                         [32m[Kpid_lb_wheel_[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/PID_operate.cpp:62:42:[m[K [01;31m[Kerror: [m[K‘[01m[Kpid_rb_vel_[m[K’ was not declared in this scope; did you mean ‘[01m[Kpid_rb_wheel_[m[K’?
+   62 |     load_pid("servo_vel_pid/right_back", [01;31m[Kpid_rb_vel_[m[K, tmp_max, 0.8, 0.0, 0.01, 0.0, 0.0);
+      |                                          [01;31m[K^~~~~~~~~~~[m[K
+      |                                          [32m[Kpid_rb_wheel_[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/PID_operate.cpp:65:60:[m[K [01;31m[Kerror: [m[K‘[01m[Kservo_max_velocity_lf_[m[K’ was not declared in this scope; did you mean ‘[01m[Kservo_max_effort_lf_[m[K’?
+   65 |     controller_nh.param("servo_velocity_limit/left_front", [01;31m[Kservo_max_velocity_lf_[m[K, 10.0);
+      |                                                            [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                                                            [32m[Kservo_max_effort_lf_[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/PID_operate.cpp:66:61:[m[K [01;31m[Kerror: [m[K‘[01m[Kservo_max_velocity_rf_[m[K’ was not declared in this scope; did you mean ‘[01m[Kservo_max_effort_rf_[m[K’?
+   66 |     controller_nh.param("servo_velocity_limit/right_front", [01;31m[Kservo_max_velocity_rf_[m[K, 10.0);
+      |                                                             [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                                                             [32m[Kservo_max_effort_rf_[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/PID_operate.cpp:67:59:[m[K [01;31m[Kerror: [m[K‘[01m[Kservo_max_velocity_lb_[m[K’ was not declared in this scope; did you mean ‘[01m[Kservo_max_effort_lb_[m[K’?
+   67 |     controller_nh.param("servo_velocity_limit/left_back", [01;31m[Kservo_max_velocity_lb_[m[K, 10.0);
+      |                                                           [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                                                           [32m[Kservo_max_effort_lb_[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/PID_operate.cpp:68:60:[m[K [01;31m[Kerror: [m[K‘[01m[Kservo_max_velocity_rb_[m[K’ was not declared in this scope; did you mean ‘[01m[Kservo_max_effort_rb_[m[K’?
+   68 |     controller_nh.param("servo_velocity_limit/right_back", [01;31m[Kservo_max_velocity_rb_[m[K, 10.0);
+      |                                                            [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                                                            [32m[Kservo_max_effort_rb_[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/PID_operate.cpp:[m[K In member function ‘[01m[Kvirtual void sentry_chassis_controller::PIDopreate::update(const ros::Time&, const ros::Duration&)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/PID_operate.cpp:113:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kservo_max_velocity_lf_[m[K’ was not declared in this scope; did you mean ‘[01m[Kservo_max_effort_lf_[m[K’?
+  113 |     desired_vel_lf = std::max(-[01;31m[Kservo_max_velocity_lf_[m[K, std::min(desired_vel_lf, servo_max_velocity_lf_));
+      |                                [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                                [32m[Kservo_max_effort_lf_[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/PID_operate.cpp:116:24:[m[K [01;31m[Kerror: [m[K‘[01m[Kpid_lf_vel_[m[K’ was not declared in this scope; did you mean ‘[01m[Kpid_lf_wheel_[m[K’?
+  116 |     double effort_lf = [01;31m[Kpid_lf_vel_[m[K.computeCommand(err_vel_lf, safe_period);
+      |                        [01;31m[K^~~~~~~~~~~[m[K
+      |                        [32m[Kpid_lf_wheel_[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/PID_operate.cpp:124:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kservo_max_velocity_rf_[m[K’ was not declared in this scope; did you mean ‘[01m[Kservo_max_effort_rf_[m[K’?
+  124 |     desired_vel_rf = std::max(-[01;31m[Kservo_max_velocity_rf_[m[K, std::min(desired_vel_rf, servo_max_velocity_rf_));
+      |                                [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                                [32m[Kservo_max_effort_rf_[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/PID_operate.cpp:127:24:[m[K [01;31m[Kerror: [m[K‘[01m[Kpid_rf_vel_[m[K’ was not declared in this scope; did you mean ‘[01m[Kpid_rf_wheel_[m[K’?
+  127 |     double effort_rf = [01;31m[Kpid_rf_vel_[m[K.computeCommand(err_vel_rf, safe_period);
+      |                        [01;31m[K^~~~~~~~~~~[m[K
+      |                        [32m[Kpid_rf_wheel_[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/PID_operate.cpp:135:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kservo_max_velocity_lb_[m[K’ was not declared in this scope; did you mean ‘[01m[Kservo_max_effort_lb_[m[K’?
+  135 |     desired_vel_lb = std::max(-[01;31m[Kservo_max_velocity_lb_[m[K, std::min(desired_vel_lb, servo_max_velocity_lb_));
+      |                                [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                                [32m[Kservo_max_effort_lb_[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/PID_operate.cpp:138:24:[m[K [01;31m[Kerror: [m[K‘[01m[Kpid_lb_vel_[m[K’ was not declared in this scope; did you mean ‘[01m[Kpid_lb_wheel_[m[K’?
+  138 |     double effort_lb = [01;31m[Kpid_lb_vel_[m[K.computeCommand(err_vel_lb, safe_period);
+      |                        [01;31m[K^~~~~~~~~~~[m[K
+      |                        [32m[Kpid_lb_wheel_[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/PID_operate.cpp:146:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kservo_max_velocity_rb_[m[K’ was not declared in this scope; did you mean ‘[01m[Kservo_max_effort_rb_[m[K’?
+  146 |     desired_vel_rb = std::max(-[01;31m[Kservo_max_velocity_rb_[m[K, std::min(desired_vel_rb, servo_max_velocity_rb_));
+      |                                [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                                [32m[Kservo_max_effort_rb_[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/PID_operate.cpp:149:24:[m[K [01;31m[Kerror: [m[K‘[01m[Kpid_rb_vel_[m[K’ was not declared in this scope; did you mean ‘[01m[Kpid_rb_wheel_[m[K’?
+  149 |     double effort_rb = [01;31m[Kpid_rb_vel_[m[K.computeCommand(err_vel_rb, safe_period);
+      |                        [01;31m[K^~~~~~~~~~~[m[K
+      |                        [32m[Kpid_rb_wheel_[m[K
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:63：CMakeFiles/sentry_chassis_controller.dir/src/PID_operate.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:1234：CMakeFiles/sentry_chassis_controller.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2

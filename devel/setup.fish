@@ -1,0 +1,1 @@
+/home/f/finalworks/devel/.private/catkin_tools_prebuild/setup.fish

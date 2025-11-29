@@ -1,0 +1,5 @@
+[31m[1mCMake Error[0m at /home/f/finalworks/src/sentry_chassis_controller/CMakeLists.txt:2 (project):
+  VERSION not allowed unless CMP0048 is set to NEW
+
+
+make: *** [Makefile:1430：cmake_check_build_system] 错误 1

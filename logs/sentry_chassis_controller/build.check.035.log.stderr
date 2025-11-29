@@ -1,0 +1,9 @@
+[31m[1mCMake Error[0m at /opt/ros/noetic/share/rostest/cmake/rostest-extras.cmake:25 (message):
+  Can't find rostest file "test/test_sentry_chassis_controller.test"
+[36mCall Stack (most recent call first):[0m
+  /opt/ros/noetic/share/rostest/cmake/rostest-extras.cmake:80 (add_rostest)
+  /opt/ros/noetic/share/rostest/cmake/rostest-extras.cmake:100 (_add_rostest_google_test)
+  CMakeLists.txt:56 (add_rostest_gtest)
+
+
+make: *** [Makefile:1064：cmake_check_build_system] 错误 1

@@ -1,0 +1,5 @@
+[31m[1mCMake Error[0m at /home/f/finalworks/src/sentry_chassis_controller/CMakeLists.txt:102 (roslint_cpp):
+  Unknown CMake command "roslint_cpp".
+
+
+make: *** [Makefile:1050：cmake_check_build_system] 错误 1

@@ -1,0 +1,7 @@
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/kinematics_test_ultimate.cpp:[m[K In function ‘[01m[Kvoid runUltimateTest()[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/kinematics_test_ultimate.cpp:153:14:[m[K [01;35m[Kwarning: [m[Kstructured bindings only available with ‘[01m[K-std=c++17[m[K’ or ‘[01m[K-std=gnu++17[m[K’
+  153 |         auto [01;35m[K[[m[Kerr1_vx, err1_vy, err1_omega, p1_vx, p1_vy, p1_omega] = calculateError(original, result1);
+      |              [01;35m[K^[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/kinematics_test_ultimate.cpp:154:14:[m[K [01;35m[Kwarning: [m[Kstructured bindings only available with ‘[01m[K-std=c++17[m[K’ or ‘[01m[K-std=gnu++17[m[K’
+  154 |         auto [01;35m[K[[m[Kerr2_vx, err2_vy, err2_omega, p2_vx, p2_vy, p2_omega] = calculateError(original, result2);
+      |              [01;35m[K^[m[K

@@ -1,0 +1,18 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/f/finalworks/src/sentry_chassis_controller/src/kinematics_test.cpp
+iostream
+-
+cmath
+-
+vector
+-
+iomanip
+-
+

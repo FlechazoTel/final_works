@@ -1,0 +1,20 @@
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:152:1:[m[K [01;31m[Kerror: [m[K‘[01m[Kcmd_vel_sub_[m[K’ does not name a type
+  152 | [01;31m[Kcmd_vel_sub_[m[K = controller_nh.subscribe("cmd_vel", 1, &SentryChassisController::cmdVelCallback, this);
+      | [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:155:52:[m[K [01;31m[Kerror: [m[K‘[01m[Kgeometry_msgs[m[K’ does not name a type
+  155 | void SentryChassisController::cmdVelCallback(const [01;31m[Kgeometry_msgs[m[K::Twist::ConstPtr& msg) {
+      |                                                    [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:155:72:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K::[m[K’ token
+  155 | void SentryChassisController::cmdVelCallback(const geometry_msgs::Twist[01;31m[K::[m[KConstPtr& msg) {
+      |                                                                        [01;31m[K^~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:155:72:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K::[m[K’ token
+  155 | void SentryChassisController::cmdVelCallback[34m[K([m[Kconst geometry_msgs::Twist[01;31m[K:[m[K[32m[K:[m[KConstPtr& msg) {
+      |                                             [34m[K~[m[K                          [01;31m[K^[m[K[32m[K~[m[K
+      |                                                                        [32m[K)[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:155:72:[m[K [01;31m[Kerror: [m[Kexpected initializer before ‘[01m[K::[m[K’ token
+  155 | void SentryChassisController::cmdVelCallback(const geometry_msgs::Twist[01;31m[K::[m[KConstPtr& msg) {
+      |                                                                        [01;31m[K^~[m[K
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:63：CMakeFiles/sentry_chassis_controller.dir/src/sentry_chassis_controller.cpp.o] 错误 1
+make[2]: *** 正在等待未完成的任务....
+make[1]: *** [CMakeFiles/Makefile2:269：CMakeFiles/sentry_chassis_controller.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2

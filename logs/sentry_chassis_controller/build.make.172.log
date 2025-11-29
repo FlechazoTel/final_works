@@ -1,0 +1,5 @@
+[ 11%] Built target sentry_chassis_controller_gencfg
+[ 33%] Built target kinematics_test_optimized
+[ 66%] Built target motion_mode_test
+[ 77%] Built target sentry_chassis_controller
+[100%] Built target joint_state_publisher

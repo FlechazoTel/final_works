@@ -1,0 +1,11 @@
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/swerve_kinematics_node.cpp:4[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/swerve_kinematics.h:1:[m[K [01;31m[Kerror: [m[Kunterminated #ifndef
+    1 | #ifndef SWERVE_KINEMATICS_H
+      | 
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/swerve_kinematics_node.cpp:[m[K In member function ‘[01m[Kvoid SwerveKinematicsNode::cmdVelCallback(const ConstPtr&)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/swerve_kinematics_node.cpp:38:26:[m[K [01;35m[Kwarning: [m[Kstructured bindings only available with ‘[01m[K-std=c++17[m[K’ or ‘[01m[K-std=gnu++17[m[K’
+   38 |         for (const auto& [01;35m[K[[m[Kwheel_name, command] : commands) {
+      |                          [01;35m[K^[m[K
+make[2]: *** [CMakeFiles/swerve_kinematics_node.dir/build.make:63：CMakeFiles/swerve_kinematics_node.dir/src/swerve_kinematics_node.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:544：CMakeFiles/swerve_kinematics_node.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2

@@ -1,0 +1,6 @@
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:155:1:[m[K [01;31m[Kerror: [m[K‘[01m[Kcmd_vel_sub_[m[K’ does not name a type
+  155 | [01;31m[Kcmd_vel_sub_[m[K = controller_nh.subscribe("cmd_vel", 1, &SentryChassisController::cmdVelCallback, this);
+      | [01;31m[K^~~~~~~~~~~~[m[K
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:63：CMakeFiles/sentry_chassis_controller.dir/src/sentry_chassis_controller.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:269：CMakeFiles/sentry_chassis_controller.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2

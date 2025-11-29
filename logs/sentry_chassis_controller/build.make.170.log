@@ -1,0 +1,15 @@
+[35m[1mScanning dependencies of target enhanced_controller_test[0m
+make[2]: *** 没有规则可制作目标“/home/f/finalworks/src/sentry_chassis_controller/src/enhanced_controller_test.cpp”，由“CMakeFiles/enhanced_controller_test.dir/src/enhanced_controller_test.cpp.o” 需求。 停止。
+make[1]: *** [CMakeFiles/Makefile2:224：CMakeFiles/enhanced_controller_test.dir/all] 错误 2
+make[1]: *** 正在等待未完成的任务....
+[35m[1mScanning dependencies of target sentry_chassis_controller[0m
+[35m[1mScanning dependencies of target sentry_chassis_controller_enhanced[0m
+make[2]: *** 没有规则可制作目标“/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller_enhanced.cpp”，由“CMakeFiles/sentry_chassis_controller_enhanced.dir/src/sentry_chassis_controller_enhanced.cpp.o” 需求。 停止。
+[  7%] Built target sentry_chassis_controller_gencfg
+make[1]: *** [CMakeFiles/Makefile2:2249：CMakeFiles/sentry_chassis_controller_enhanced.dir/all] 错误 2
+[ 23%] Built target joint_state_publisher
+[ 38%] Built target kinematics_test_optimized
+[ 46%] [32mBuilding CXX object CMakeFiles/sentry_chassis_controller.dir/src/sentry_chassis_controller.cpp.o[0m
+[ 53%] [32m[1mLinking CXX shared library /home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so[0m
+[ 53%] Built target sentry_chassis_controller
+make: *** [Makefile:141：all] 错误 2

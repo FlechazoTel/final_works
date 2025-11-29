@@ -1,0 +1,15 @@
+[31m[1mCMake Error[0m at /home/f/finalworks/src/sentry_chassis_controller/CMakeLists.txt:1 (project):
+  VERSION not allowed unless CMP0048 is set to NEW
+
+
+CMake Warning (dev) in CMakeLists.txt:
+  No cmake_minimum_required command is present.  A line of code such as
+
+    cmake_minimum_required(VERSION 3.16)
+
+  should be added at the top of the file.  The version specified may be lower
+  if you wish to support older CMake versions for this project.  For more
+  information run "cmake --help-policy CMP0000".
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+make: *** [Makefile:1064：cmake_check_build_system] 错误 1

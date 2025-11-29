@@ -1,0 +1,5 @@
+simple_chassis_controller
+/home/f/finalworks/devel/.private/simple_chassis_controller/lib/libsimple_chassis_controller.so /home/f/finalworks/devel/lib/libsimple_chassis_controller.so
+/home/f/finalworks/devel/.private/simple_chassis_controller/lib/pkgconfig/simple_chassis_controller.pc /home/f/finalworks/devel/lib/pkgconfig/simple_chassis_controller.pc
+/home/f/finalworks/devel/.private/simple_chassis_controller/share/simple_chassis_controller/cmake/simple_chassis_controllerConfig.cmake /home/f/finalworks/devel/share/simple_chassis_controller/cmake/simple_chassis_controllerConfig.cmake
+/home/f/finalworks/devel/.private/simple_chassis_controller/share/simple_chassis_controller/cmake/simple_chassis_controllerConfig-version.cmake /home/f/finalworks/devel/share/simple_chassis_controller/cmake/simple_chassis_controllerConfig-version.cmake

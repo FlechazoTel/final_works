@@ -1,0 +1,9 @@
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/motion_mode_test.cpp:111:108:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kstd::shared_ptr<dynamic_reconfigure::Client<sentry_chassis_controller::SentryChassisControllerConfig> > MotionModeTest::dyn_reconf_client_[m[K’
+  111 |     std::shared_ptr<dynamic_reconfigure::Client<sentry_chassis_controller::SentryChassisControllerConfig>> [01;31m[Kdyn_reconf_client_[m[K;
+      |                                                                                                            [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/motion_mode_test.cpp:62:108:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kstd::shared_ptr<dynamic_reconfigure::Client<sentry_chassis_controller::SentryChassisControllerConfig> > MotionModeTest::dyn_reconf_client_[m[K’
+   62 |     std::shared_ptr<dynamic_reconfigure::Client<sentry_chassis_controller::SentryChassisControllerConfig>> [01;36m[Kdyn_reconf_client_[m[K;
+      |                                                                                                            [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+make[2]: *** [CMakeFiles/motion_mode_test.dir/build.make:63：CMakeFiles/motion_mode_test.dir/src/motion_mode_test.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:2272：CMakeFiles/motion_mode_test.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2
