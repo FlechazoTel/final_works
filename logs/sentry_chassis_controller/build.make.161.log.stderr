@@ -1,0 +1,186 @@
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:647:6:[m[K [01;31m[Kerror: [m[K‘[01m[KSentryChassisController[m[K’ has not been declared
+  647 | void [01;31m[KSentryChassisController[m[K::dynamicReconfigureCallback(sentry_chassis_controller::SentryChassisControllerConfig &config, uint32_t level) {
+      |      [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K In function ‘[01m[Kvoid dynamicReconfigureCallback(sentry_chassis_controller::SentryChassisControllerConfig&, uint32_t)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:649:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kpid_lf_wheel_[m[K’ was not declared in this scope
+  649 |   [01;31m[Kpid_lf_wheel_[m[K.setGains(config.lf_wheel_p, config.lf_wheel_i, config.lf_wheel_d, config.lf_wheel_i_max, config.lf_wheel_i_min);
+      |   [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:650:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kpid_rf_wheel_[m[K’ was not declared in this scope
+  650 |   [01;31m[Kpid_rf_wheel_[m[K.setGains(config.rf_wheel_p, config.rf_wheel_i, config.rf_wheel_d, config.rf_wheel_i_max, config.rf_wheel_i_min);
+      |   [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:651:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kpid_lb_wheel_[m[K’ was not declared in this scope
+  651 |   [01;31m[Kpid_lb_wheel_[m[K.setGains(config.lb_wheel_p, config.lb_wheel_i, config.lb_wheel_d, config.lb_wheel_i_max, config.lb_wheel_i_min);
+      |   [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:652:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kpid_rb_wheel_[m[K’ was not declared in this scope
+  652 |   [01;31m[Kpid_rb_wheel_[m[K.setGains(config.rb_wheel_p, config.rb_wheel_i, config.rb_wheel_d, config.rb_wheel_i_max, config.rb_wheel_i_min);
+      |   [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:655:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kpid_lf_pivot_[m[K’ was not declared in this scope
+  655 |   [01;31m[Kpid_lf_pivot_[m[K.setGains(config.lf_pivot_p, config.lf_pivot_i, config.lf_pivot_d, config.lf_pivot_i_max, config.lf_pivot_i_min);
+      |   [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:656:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kpid_rf_pivot_[m[K’ was not declared in this scope
+  656 |   [01;31m[Kpid_rf_pivot_[m[K.setGains(config.rf_pivot_p, config.rf_pivot_i, config.rf_pivot_d, config.rf_pivot_i_max, config.rf_pivot_i_min);
+      |   [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:657:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kpid_lb_pivot_[m[K’ was not declared in this scope
+  657 |   [01;31m[Kpid_lb_pivot_[m[K.setGains(config.lb_pivot_p, config.lb_pivot_i, config.lb_pivot_d, config.lb_pivot_i_max, config.lb_pivot_i_min);
+      |   [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:658:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kpid_rb_pivot_[m[K’ was not declared in this scope
+  658 |   [01;31m[Kpid_rb_pivot_[m[K.setGains(config.rb_pivot_p, config.rb_pivot_i, config.rb_pivot_d, config.rb_pivot_i_max, config.rb_pivot_i_min);
+      |   [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:661:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kk1_[m[K’ was not declared in this scope
+  661 |   [01;31m[Kk1_[m[K = config.k1;
+      |   [01;31m[K^~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:662:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kk2_[m[K’ was not declared in this scope
+  662 |   [01;31m[Kk2_[m[K = config.k2;
+      |   [01;31m[K^~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K At global scope:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:669:6:[m[K [01;31m[Kerror: [m[K‘[01m[KSentryChassisController[m[K’ has not been declared
+  669 | void [01;31m[KSentryChassisController[m[K::updateRotateTranslateMode() {
+      |      [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K In function ‘[01m[Kvoid updateRotateTranslateMode()[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:670:8:[m[K [01;31m[Kerror: [m[K‘[01m[Kenable_rotate_translate_mode_[m[K’ was not declared in this scope
+  670 |   if (![01;31m[Kenable_rotate_translate_mode_[m[K) {
+      |        [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:675:47:[m[K [01;31m[Kerror: [m[K‘[01m[Krotate_translate_start_time_[m[K’ was not declared in this scope
+  675 |   ros::Duration elapsed_time = current_time - [01;31m[Krotate_translate_start_time_[m[K;
+      |                                               [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:678:31:[m[K [01;31m[Kerror: [m[K‘[01m[Krotate_translate_duration_[m[K’ was not declared in this scope
+  678 |   if (elapsed_time.toSec() >= [01;31m[Krotate_translate_duration_[m[K) {
+      |                               [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:679:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kenable_rotate_translate_mode_[m[K’ was not declared in this scope
+  679 |     [01;31m[Kenable_rotate_translate_mode_[m[K = false;
+      |     [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:685:22:[m[K [01;31m[Kerror: [m[K‘[01m[Klast_cmd_vel_[m[K’ was not declared in this scope
+  685 |   double target_vx = [01;31m[Klast_cmd_vel_[m[K.linear.x;
+      |                      [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:690:3:[m[K [01;31m[Kerror: [m[K‘[01m[KinverseKinematics[m[K’ was not declared in this scope
+  690 |   [01;31m[KinverseKinematics[m[K(target_vx, target_vy, target_omega);
+      |   [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K At global scope:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:697:6:[m[K [01;31m[Kerror: [m[K‘[01m[KSentryChassisController[m[K’ has not been declared
+  697 | void [01;31m[KSentryChassisController[m[K::controlModeCallback(const ros::TimerEvent& event) {
+      |      [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K In function ‘[01m[Kvoid controlModeCallback(const ros::TimerEvent&)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:699:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kcontroller_nh_[m[K’ was not declared in this scope
+  699 |   [01;31m[Kcontroller_nh_[m[K.param("use_global_frame", use_global_frame_, use_global_frame_);
+      |   [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:699:44:[m[K [01;31m[Kerror: [m[K‘[01m[Kuse_global_frame_[m[K’ was not declared in this scope
+  699 |   controller_nh_.param("use_global_frame", [01;31m[Kuse_global_frame_[m[K, use_global_frame_);
+      |                                            [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:700:43:[m[K [01;31m[Kerror: [m[K‘[01m[Kenable_odometry_[m[K’ was not declared in this scope
+  700 |   controller_nh_.param("enable_odometry", [01;31m[Kenable_odometry_[m[K, enable_odometry_);
+      |                                           [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:701:44:[m[K [01;31m[Kerror: [m[K‘[01m[Kenable_self_lock_[m[K’ was not declared in this scope
+  701 |   controller_nh_.param("enable_self_lock", [01;31m[Kenable_self_lock_[m[K, enable_self_lock_);
+      |                                            [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:704:43:[m[K [01;31m[Kerror: [m[K‘[01m[Kuse_tf_odometry_[m[K’ was not declared in this scope
+  704 |   controller_nh_.param("use_tf_odometry", [01;31m[Kuse_tf_odometry_[m[K, use_tf_odometry_);
+      |                                           [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:710:37:[m[K [01;31m[Kerror: [m[K‘[01m[Kenable_rotate_translate_mode_[m[K’ was not declared in this scope; did you mean ‘[01m[Kenable_rotate_translate[m[K’?
+  710 |     if (enable_rotate_translate && ![01;31m[Kenable_rotate_translate_mode_[m[K) {
+      |                                     [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                                     [32m[Kenable_rotate_translate[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:713:7:[m[K [01;31m[Kerror: [m[K‘[01m[Krotate_translate_start_time_[m[K’ was not declared in this scope
+  713 |       [01;31m[Krotate_translate_start_time_[m[K = ros::Time::now();
+      |       [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:716:57:[m[K [01;31m[Kerror: [m[K‘[01m[Krotate_translate_duration_[m[K’ was not declared in this scope
+  716 |       controller_nh_.param("rotate_translate_duration", [01;31m[Krotate_translate_duration_[m[K, 5.0);
+      |                                                         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:727:39:[m[K [01;31m[Kerror: [m[K‘[01m[Kwheel_track_[m[K’ was not declared in this scope
+  727 |   controller_nh_.param("wheel_track", [01;31m[Kwheel_track_[m[K, wheel_track_);
+      |                                       [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:728:38:[m[K [01;31m[Kerror: [m[K‘[01m[Kwheel_base_[m[K’ was not declared in this scope
+  728 |   controller_nh_.param("wheel_base", [01;31m[Kwheel_base_[m[K, wheel_base_);
+      |                                      [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:729:40:[m[K [01;31m[Kerror: [m[K‘[01m[Kwheel_radius_[m[K’ was not declared in this scope
+  729 |   controller_nh_.param("wheel_radius", [01;31m[Kwheel_radius_[m[K, wheel_radius_);
+      |                                        [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:730:43:[m[K [01;31m[Kerror: [m[K‘[01m[Kmax_wheel_speed_[m[K’ was not declared in this scope
+  730 |   controller_nh_.param("max_wheel_speed", [01;31m[Kmax_wheel_speed_[m[K, max_wheel_speed_);
+      |                                           [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:731:46:[m[K [01;31m[Kerror: [m[K‘[01m[Kmax_steering_angle_[m[K’ was not declared in this scope
+  731 |   controller_nh_.param("max_steering_angle", [01;31m[Kmax_steering_angle_[m[K, max_steering_angle_);
+      |                                              [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:732:37:[m[K [01;31m[Kerror: [m[K‘[01m[Kmax_power_[m[K’ was not declared in this scope
+  732 |   controller_nh_.param("max_power", [01;31m[Kmax_power_[m[K, max_power_);
+      |                                     [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:733:40:[m[K [01;31m[Kerror: [m[K‘[01m[Kchassis_mass_[m[K’ was not declared in this scope
+  733 |   controller_nh_.param("chassis_mass", [01;31m[Kchassis_mass_[m[K, chassis_mass_);
+      |                                        [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:734:43:[m[K [01;31m[Kerror: [m[K‘[01m[Kchassis_inertia_[m[K’ was not declared in this scope
+  734 |   controller_nh_.param("chassis_inertia", [01;31m[Kchassis_inertia_[m[K, chassis_inertia_);
+      |                                           [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:737:51:[m[K [01;31m[Kerror: [m[K‘[01m[Kmax_linear_acceleration_[m[K’ was not declared in this scope
+  737 |   controller_nh_.param("max_linear_acceleration", [01;31m[Kmax_linear_acceleration_[m[K, max_linear_acceleration_);
+      |                                                   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:738:52:[m[K [01;31m[Kerror: [m[K‘[01m[Kmax_angular_acceleration_[m[K’ was not declared in this scope
+  738 |   controller_nh_.param("max_angular_acceleration", [01;31m[Kmax_angular_acceleration_[m[K, max_angular_acceleration_);
+      |                                                    [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:745:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kforward_kinematics_mode_[m[K’ was not declared in this scope; did you mean ‘[01m[Kforward_kinematics_mode_int[m[K’?
+  745 |     [01;31m[Kforward_kinematics_mode_[m[K = static_cast<sentry_chassis_controller::ForwardKinematicsMode>(forward_kinematics_mode_int);
+      |     [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+      |     [32m[Kforward_kinematics_mode_int[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K At global scope:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:750:6:[m[K [01;31m[Kerror: [m[K‘[01m[KSentryChassisController[m[K’ has not been declared
+  750 | void [01;31m[KSentryChassisController[m[K::applyPowerLimits(const std::vector<double>& omega_real, const std::vector<double>& tau_cmd) {
+      |      [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K In function ‘[01m[Kvoid applyPowerLimits(const std::vector<double>&, const std::vector<double>&)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:752:5:[m[K [01;31m[Kerror: [m[K‘[01m[KSentryChassisController[m[K’ has not been declared
+  752 |     [01;31m[KSentryChassisController[m[K::TorqueScalingResult result = limitTorque(omega_real, tau_cmd);
+      |     [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:753:40:[m[K [01;31m[Kerror: [m[K‘[01m[Kresult[m[K’ was not declared in this scope
+  753 |     std::vector<double> tau_adjusted = [01;31m[Kresult[m[K.adjusted_torque;
+      |                                        [01;31m[K^~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:759:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kdesired_wheel_speeds_[m[K’ was not declared in this scope
+  759 |         [01;31m[Kdesired_wheel_speeds_[m[K[i] *= k;
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K At global scope:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:763:1:[m[K [01;31m[Kerror: [m[K‘[01m[KSentryChassisController[m[K’ does not name a type; did you mean ‘[01m[Ksentry_chassis_controller[m[K’?
+  763 | [01;31m[KSentryChassisController[m[K::TorqueScalingResult SentryChassisController::limitTorque(
+      | [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+      | [32m[Ksentry_chassis_controller[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:819:21:[m[K [01;31m[Kerror: [m[K‘[01m[KSentryChassisController[m[K’ has not been declared
+  819 | std::vector<double> [01;31m[KSentryChassisController[m[K::scaleTorque(const std::vector<double>& tau_cmd, double k) {
+      |                     [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:827:6:[m[K [01;31m[Kerror: [m[K‘[01m[KSentryChassisController[m[K’ has not been declared
+  827 | void [01;31m[KSentryChassisController[m[K::printPowerStatus() {
+      |      [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K In function ‘[01m[Kvoid printPowerStatus()[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:830:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kfront_left_wheel_joint_[m[K’ was not declared in this scope
+  830 |         [01;31m[Kfront_left_wheel_joint_[m[K.getVelocity(),
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:831:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kfront_right_wheel_joint_[m[K’ was not declared in this scope
+  831 |         [01;31m[Kfront_right_wheel_joint_[m[K.getVelocity(),
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:832:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kback_left_wheel_joint_[m[K’ was not declared in this scope
+  832 |         [01;31m[Kback_left_wheel_joint_[m[K.getVelocity(),
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:833:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kback_right_wheel_joint_[m[K’ was not declared in this scope
+  833 |         [01;31m[Kback_right_wheel_joint_[m[K.getVelocity()
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:834:5:[m[K [01;31m[Kerror: [m[Kcould not convert ‘[01m[K{<expression error>, <expression error>, <expression error>, <expression error>}[m[K’ from ‘[01m[K<brace-enclosed initializer list>[m[K’ to ‘[01m[Kstd::vector<double>[m[K’
+  834 |     [01;31m[K}[m[K;
+      |     [01;31m[K^[m[K
+      |     [01;31m[K|[m[K
+      |     [01;31m[K<brace-enclosed initializer list>[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:841:5:[m[K [01;31m[Kerror: [m[Kcould not convert ‘[01m[K{<expression error>, <expression error>, <expression error>, <expression error>}[m[K’ from ‘[01m[K<brace-enclosed initializer list>[m[K’ to ‘[01m[Kstd::vector<double>[m[K’
+  841 |     [01;31m[K}[m[K;
+      |     [01;31m[K^[m[K
+      |     [01;31m[K|[m[K
+      |     [01;31m[K<brace-enclosed initializer list>[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:854:40:[m[K [01;31m[Kerror: [m[K‘[01m[Kk1_[m[K’ was not declared in this scope
+  854 |     double P_current = sum_omega_tau + [01;31m[Kk1_[m[K * sum_tau_sq + k2_ * sum_omega_sq;
+      |                                        [01;31m[K^~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:854:59:[m[K [01;31m[Kerror: [m[K‘[01m[Kk2_[m[K’ was not declared in this scope
+  854 |     double P_current = sum_omega_tau + k1_ * sum_tau_sq + [01;31m[Kk2_[m[K * sum_omega_sq;
+      |                                                           [01;31m[K^~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:855:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kmax_power_[m[K’ was not declared in this scope
+  855 |     double ratio = P_current / [01;31m[Kmax_power_[m[K * 100.0;
+      |                                [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K At global scope:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:865:1:[m[K [01;31m[Kerror: [m[Kexpected declaration before ‘[01m[K}[m[K’ token
+  865 | [01;31m[K}[m[K  // namespace sentry_chassis_controller
+      | [01;31m[K^[m[K
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:63：CMakeFiles/sentry_chassis_controller.dir/src/sentry_chassis_controller.cpp.o] 错误 1
+make[2]: *** 正在等待未完成的任务....
+make[1]: *** [CMakeFiles/Makefile2:357：CMakeFiles/sentry_chassis_controller.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2

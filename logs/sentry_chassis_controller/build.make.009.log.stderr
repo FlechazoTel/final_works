@@ -1,0 +1,47 @@
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K In member function ‘[01m[Kvoid sentry_chassis_controller::SentryChassisController::dynamicReconfigureCallback(sentry_chassis_controller::SentryChassisControllerConfig&, uint32_t)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:521:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass sentry_chassis_controller::SentryChassisControllerConfig[m[K’ has no member named ‘[01m[Kwheel_track[m[K’
+  521 |   wheel_track_ = config.[01;31m[Kwheel_track[m[K;
+      |                         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:522:24:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass sentry_chassis_controller::SentryChassisControllerConfig[m[K’ has no member named ‘[01m[Kwheel_base[m[K’
+  522 |   wheel_base_ = config.[01;31m[Kwheel_base[m[K;
+      |                        [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:523:26:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass sentry_chassis_controller::SentryChassisControllerConfig[m[K’ has no member named ‘[01m[Kwheel_radius[m[K’
+  523 |   wheel_radius_ = config.[01;31m[Kwheel_radius[m[K;
+      |                          [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:524:29:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass sentry_chassis_controller::SentryChassisControllerConfig[m[K’ has no member named ‘[01m[Kmax_wheel_speed[m[K’
+  524 |   max_wheel_speed_ = config.[01;31m[Kmax_wheel_speed[m[K;
+      |                             [01;31m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:525:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass sentry_chassis_controller::SentryChassisControllerConfig[m[K’ has no member named ‘[01m[Kmax_steering_angle[m[K’
+  525 |   max_steering_angle_ = config.[01;31m[Kmax_steering_angle[m[K;
+      |                                [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:526:23:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass sentry_chassis_controller::SentryChassisControllerConfig[m[K’ has no member named ‘[01m[Kmax_power[m[K’
+  526 |   max_power_ = config.[01;31m[Kmax_power[m[K;
+      |                       [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:527:26:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass sentry_chassis_controller::SentryChassisControllerConfig[m[K’ has no member named ‘[01m[Kchassis_mass[m[K’
+  527 |   chassis_mass_ = config.[01;31m[Kchassis_mass[m[K;
+      |                          [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:528:29:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass sentry_chassis_controller::SentryChassisControllerConfig[m[K’ has no member named ‘[01m[Kchassis_inertia[m[K’
+  528 |   chassis_inertia_ = config.[01;31m[Kchassis_inertia[m[K;
+      |                             [01;31m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:531:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass sentry_chassis_controller::SentryChassisControllerConfig[m[K’ has no member named ‘[01m[Kuse_global_frame[m[K’
+  531 |   use_global_frame_ = config.[01;31m[Kuse_global_frame[m[K;
+      |                              [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:532:29:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass sentry_chassis_controller::SentryChassisControllerConfig[m[K’ has no member named ‘[01m[Kenable_odometry[m[K’
+  532 |   enable_odometry_ = config.[01;31m[Kenable_odometry[m[K;
+      |                             [01;31m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:533:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass sentry_chassis_controller::SentryChassisControllerConfig[m[K’ has no member named ‘[01m[Kenable_self_lock[m[K’
+  533 |   enable_self_lock_ = config.[01;31m[Kenable_self_lock[m[K;
+      |                              [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:536:37:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass sentry_chassis_controller::SentryChassisControllerConfig[m[K’ has no member named ‘[01m[Kmax_linear_acceleration[m[K’
+  536 |   max_linear_acceleration_ = config.[01;31m[Kmax_linear_acceleration[m[K;
+      |                                     [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:537:38:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass sentry_chassis_controller::SentryChassisControllerConfig[m[K’ has no member named ‘[01m[Kmax_angular_acceleration[m[K’
+  537 |   max_angular_acceleration_ = config.[01;31m[Kmax_angular_acceleration[m[K;
+      |                                      [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:540:72:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass sentry_chassis_controller::SentryChassisControllerConfig[m[K’ has no member named ‘[01m[Kforward_kinematics_mode[m[K’
+  540 |   forward_kinematics_mode_ = static_cast<ForwardKinematicsMode>(config.[01;31m[Kforward_kinematics_mode[m[K);
+      |                                                                        [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:63：CMakeFiles/sentry_chassis_controller.dir/src/sentry_chassis_controller.cpp.o] 错误 1
+make[2]: *** 正在等待未完成的任务....
+make[1]: *** [CMakeFiles/Makefile2:411：CMakeFiles/sentry_chassis_controller.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2

@@ -1,0 +1,61 @@
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:843:8:[m[K [01;31m[Kerror: [m[K‘[01m[KSentryChassisController[m[K’ has not been declared
+  843 | double [01;31m[KSentryChassisController[m[K::calculateStabilityMeasure(const double angles[4]) {
+      |        [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K In function ‘[01m[Kdouble calculateStabilityMeasure(const double*)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:848:16:[m[K [01;31m[Kerror: [m[K‘[01m[Kwheel_base_[m[K’ was not declared in this scope
+  848 |     double L = [01;31m[Kwheel_base_[m[K / 2.0;
+      |                [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:849:16:[m[K [01;31m[Kerror: [m[K‘[01m[Kwheel_track_[m[K’ was not declared in this scope
+  849 |     double W = [01;31m[Kwheel_track_[m[K / 2.0;
+      |                [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K At global scope:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:880:1:[m[K [01;31m[Kerror: [m[K‘[01m[KSentryChassisController[m[K’ does not name a type; did you mean ‘[01m[Ksentry_chassis_controller[m[K’?
+  880 | [01;31m[KSentryChassisController[m[K::OptimalLockConfiguration SentryChassisController::computeOptimalLockAnglesGA() {
+      | [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+      | [32m[Ksentry_chassis_controller[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:1040:6:[m[K [01;31m[Kerror: [m[K‘[01m[KSentryChassisController[m[K’ has not been declared
+ 1040 | void [01;31m[KSentryChassisController[m[K::applyOptimalSelfLock() {
+      |      [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K In function ‘[01m[Kvoid applyOptimalSelfLock()[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:1042:5:[m[K [01;31m[Kerror: [m[K‘[01m[KOptimalLockConfiguration[m[K’ was not declared in this scope
+ 1042 |     [01;31m[KOptimalLockConfiguration[m[K optimal_config = computeOptimalLockAnglesGA();
+      |     [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:1046:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kdesired_pivot_angles_[m[K’ was not declared in this scope
+ 1046 |         [01;31m[Kdesired_pivot_angles_[m[K[i] = optimal_config.angles[i];
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:1046:36:[m[K [01;31m[Kerror: [m[K‘[01m[Koptimal_config[m[K’ was not declared in this scope
+ 1046 |         desired_pivot_angles_[i] = [01;31m[Koptimal_config[m[K.angles[i];
+      |                                    [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:1051:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kdesired_wheel_speeds_[m[K’ was not declared in this scope
+ 1051 |         [01;31m[Kdesired_wheel_speeds_[m[K[i] = 0.0;
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/noetic/include/ros/assert.h:35[m[K,
+                 from [01m[K/opt/ros/noetic/include/ros/common.h:36[m[K,
+                 from [01m[K/opt/ros/noetic/include/ros/publisher.h:32[m[K,
+                 from [01m[K/opt/ros/noetic/include/ros/node_handle.h:32[m[K,
+                 from [01m[K/opt/ros/noetic/include/controller_interface/controller_base.h:35[m[K,
+                 from [01m[K/opt/ros/noetic/include/controller_interface/controller.h:35[m[K,
+                 from [01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:4[m[K,
+                 from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:1055:24:[m[K [01;31m[Kerror: [m[K‘[01m[Koptimal_config[m[K’ was not declared in this scope
+ 1055 |                     << [01;31m[Koptimal_config[m[K.angles[0] << ", "
+      |                        [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/ros/console.h:361:64:[m[K [01;36m[Knote: [m[Kin definition of macro ‘[01m[KROSCONSOLE_PRINT_STREAM_AT_LOCATION_WITH_FILTER[m[K’
+  361 |     __rosconsole_print_stream_at_location_with_filter__ss__ << [01;36m[Kargs[m[K; \
+      |                                                                [01;36m[K^~~~[m[K
+[01m[K/opt/ros/noetic/include/ros/console.h:409:7:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KROSCONSOLE_PRINT_STREAM_AT_LOCATION[m[K’
+  409 |       [01;36m[KROSCONSOLE_PRINT_STREAM_AT_LOCATION[m[K(args); \
+      |       [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/ros/console.h:582:43:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KROS_LOG_STREAM_COND[m[K’
+  582 | #define ROS_LOG_STREAM(level, name, args) [01;36m[KROS_LOG_STREAM_COND[m[K(true, level, name, args)
+      |                                           [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/rosconsole/macros_generated.h:111:31:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KROS_LOG_STREAM[m[K’
+  111 | #define ROS_INFO_STREAM(args) [01;36m[KROS_LOG_STREAM[m[K(::ros::console::levels::Info, ROSCONSOLE_DEFAULT_NAME, args)
+      |                               [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:1054:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KROS_INFO_STREAM[m[K’
+ 1054 |     [01;36m[KROS_INFO_STREAM[m[K("Applied optimal self-lock angles: "
+      |     [01;36m[K^~~~~~~~~~~~~~~[m[K
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:63：CMakeFiles/sentry_chassis_controller.dir/src/sentry_chassis_controller.cpp.o] 错误 1
+make[2]: *** 正在等待未完成的任务....
+make[1]: *** [CMakeFiles/Makefile2:357：CMakeFiles/sentry_chassis_controller.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2

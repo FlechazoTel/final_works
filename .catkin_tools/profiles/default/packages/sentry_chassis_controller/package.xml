@@ -15,11 +15,14 @@
   <build_depend>control_toolbox</build_depend>
   <build_depend>dynamic_reconfigure</build_depend>
   <build_depend>nav_msgs</build_depend>
-  <build_depend>tf</build_depend>
+  <build_depend>tf2</build_depend>
+  <build_depend>tf2_ros</build_depend>
+  <build_depend>tf2_geometry_msgs</build_depend>
   <build_depend>angles</build_depend>
   <build_depend>urdf</build_depend>
   <build_depend>kdl_parser</build_depend>
-  <build_depend>eigen</build_depend>
+  <build_depend>message_generation</build_depend>
+  <exec_depend>message_runtime</exec_depend>
 
   <build_export_depend>controller_interface</build_export_depend>
   <build_export_depend>hardware_interface</build_export_depend>
@@ -30,10 +33,12 @@
   <build_export_depend>control_toolbox</build_export_depend>
   <build_export_depend>dynamic_reconfigure</build_export_depend>
   <build_export_depend>nav_msgs</build_export_depend>
-  <build_export_depend>tf</build_export_depend>
+  <build_export_depend>tf2</build_export_depend>
+  <build_export_depend>tf2_ros</build_export_depend>
+  <build_export_depend>tf2_geometry_msgs</build_export_depend>
   <build_export_depend>angles</build_export_depend>
   <build_export_depend>urdf</build_export_depend>
-  <build_export_depend>kdl_parser</build_export_depend>
+  <build_export_depend>message_runtime</build_export_depend>
 
   <exec_depend>controller_interface</exec_depend>
   <exec_depend>hardware_interface</exec_depend>
@@ -44,13 +49,14 @@
   <exec_depend>control_toolbox</exec_depend>
   <exec_depend>dynamic_reconfigure</exec_depend>
   <exec_depend>nav_msgs</exec_depend>
-  <exec_depend>tf</exec_depend>
+  <exec_depend>tf2</exec_depend>
+  <exec_depend>tf2_ros</exec_depend>
+  <exec_depend>tf2_geometry_msgs</exec_depend>
   <exec_depend>angles</exec_depend>
   <exec_depend>urdf</exec_depend>
-  <exec_depend>kdl_parser</exec_depend>
+  <exec_depend>message_runtime</exec_depend>
 
   <export>
     <controller_interface plugin="${prefix}/sentry_chassis_controller_plugins.xml"/>
-    <controller_interface plugin="${prefix}/sentry_chassis_controller_enhanced_plugins.xml"/>
   </export>
 </package>

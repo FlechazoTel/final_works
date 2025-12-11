@@ -1,0 +1,26 @@
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K In member function ‘[01m[Kvoid sentry_chassis_controller::SentryChassisController::cmdVelCallback(const ConstPtr&)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:252:36:[m[K [01;31m[Kerror: [m[K‘[01m[Kperiod[m[K’ was not declared in this scope; did you mean ‘[01m[Kboost::date_time::period[m[K’?
+  252 | applyAccelerationLimits(twist_cmd, [01;31m[Kperiod[m[K);
+      |                                    [01;31m[K^~~~~~[m[K
+      |                                    [32m[Kboost::date_time::period[m[K
+In file included from [01m[K/usr/include/boost/date_time/gregorian/gregorian_types.hpp:18[m[K,
+                 from [01m[K/usr/include/boost/date_time/posix_time/posix_time_config.hpp:18[m[K,
+                 from [01m[K/usr/include/boost/date_time/posix_time/posix_time_system.hpp:13[m[K,
+                 from [01m[K/usr/include/boost/date_time/posix_time/ptime.hpp:12[m[K,
+                 from [01m[K/usr/include/boost/date_time/posix_time/posix_time_types.hpp:12[m[K,
+                 from [01m[K/usr/include/boost/thread/thread_time.hpp:11[m[K,
+                 from [01m[K/usr/include/boost/thread/lock_types.hpp:18[m[K,
+                 from [01m[K/usr/include/boost/thread/pthread/mutex.hpp:16[m[K,
+                 from [01m[K/usr/include/boost/thread/mutex.hpp:16[m[K,
+                 from [01m[K/opt/ros/noetic/include/ros/publisher.h:36[m[K,
+                 from [01m[K/opt/ros/noetic/include/ros/node_handle.h:32[m[K,
+                 from [01m[K/opt/ros/noetic/include/controller_interface/controller_base.h:35[m[K,
+                 from [01m[K/opt/ros/noetic/include/controller_interface/controller.h:35[m[K,
+                 from [01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:4[m[K,
+                 from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:1[m[K:
+[01m[K/usr/include/boost/date_time/period.hpp:52:30:[m[K [01;36m[Knote: [m[K‘[01m[Kboost::date_time::period[m[K’ declared here
+   52 |   class BOOST_SYMBOL_VISIBLE [01;36m[Kperiod[m[K : private
+      |                              [01;36m[K^~~~~~[m[K
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:63：CMakeFiles/sentry_chassis_controller.dir/src/sentry_chassis_controller.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:380：CMakeFiles/sentry_chassis_controller.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2

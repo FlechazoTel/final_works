@@ -1,7 +1,0 @@
-[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/PID_operate.cpp:[m[K In member function ‘[01m[Kvirtual bool sentry_chassis_controller::PIDopreate::init(hardware_interface::EffortJointInterface*, ros::NodeHandle&, ros::NodeHandle&)[m[K’:
-[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/PID_operate.cpp:76:24:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
-   76 | void PIDopreate::update[01;31m[K([m[Kconst ros::Time &time, const ros::Duration &period) {
-      |                        [01;31m[K^[m[K
-make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:63：CMakeFiles/sentry_chassis_controller.dir/src/PID_operate.cpp.o] 错误 1
-make[1]: *** [CMakeFiles/Makefile2:1234：CMakeFiles/sentry_chassis_controller.dir/all] 错误 2
-make: *** [Makefile:141：all] 错误 2

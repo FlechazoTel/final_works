@@ -1,30 +1,29 @@
-/usr/bin/ld: CMakeFiles/joint_state_publisher.dir/src/joint_state_publisher.cpp.o: in function `KDL::TreeElement::~TreeElement()':
-joint_state_publisher.cpp:(.text._ZN3KDL11TreeElementD2Ev[_ZN3KDL11TreeElementD5Ev]+0x2a): undefined reference to `KDL::Segment::~Segment()'
-/usr/bin/ld: CMakeFiles/joint_state_publisher.dir/src/joint_state_publisher.cpp.o: in function `JointStatePublisher::JointStatePublisher()':
-joint_state_publisher.cpp:(.text._ZN19JointStatePublisherC2Ev[_ZN19JointStatePublisherC5Ev]+0x145): undefined reference to `KDL::Tree::Tree(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
-/usr/bin/ld: joint_state_publisher.cpp:(.text._ZN19JointStatePublisherC2Ev[_ZN19JointStatePublisherC5Ev]+0x3d6): undefined reference to `urdf::Model::initString(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
-/usr/bin/ld: joint_state_publisher.cpp:(.text._ZN19JointStatePublisherC2Ev[_ZN19JointStatePublisherC5Ev]+0x522): undefined reference to `kdl_parser::treeFromUrdfModel(urdf::ModelInterface const&, KDL::Tree&)'
-/usr/bin/ld: CMakeFiles/joint_state_publisher.dir/src/joint_state_publisher.cpp.o: in function `JointStatePublisher::initializeFK()':
-joint_state_publisher.cpp:(.text._ZN19JointStatePublisher12initializeFKEv[_ZN19JointStatePublisher12initializeFKEv]+0x33c): undefined reference to `KDL::Chain::Chain()'
-/usr/bin/ld: joint_state_publisher.cpp:(.text._ZN19JointStatePublisher12initializeFKEv[_ZN19JointStatePublisher12initializeFKEv]+0x371): undefined reference to `KDL::Tree::getChain(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, KDL::Chain&) const'
-/usr/bin/ld: joint_state_publisher.cpp:(.text._ZN19JointStatePublisher12initializeFKEv[_ZN19JointStatePublisher12initializeFKEv]+0x3ae): undefined reference to `KDL::Chain::operator=(KDL::Chain const&)'
-/usr/bin/ld: joint_state_publisher.cpp:(.text._ZN19JointStatePublisher12initializeFKEv[_ZN19JointStatePublisher12initializeFKEv]+0x549): undefined reference to `KDL::Chain::~Chain()'
-/usr/bin/ld: joint_state_publisher.cpp:(.text._ZN19JointStatePublisher12initializeFKEv[_ZN19JointStatePublisher12initializeFKEv]+0x6f2): undefined reference to `KDL::Chain::~Chain()'
-/usr/bin/ld: CMakeFiles/joint_state_publisher.dir/src/joint_state_publisher.cpp.o: in function `JointStatePublisher::publishTF()':
-joint_state_publisher.cpp:(.text._ZN19JointStatePublisher9publishTFEv[_ZN19JointStatePublisher9publishTFEv]+0x2ce): undefined reference to `KDL::JntArray::JntArray(unsigned int)'
-/usr/bin/ld: joint_state_publisher.cpp:(.text._ZN19JointStatePublisher9publishTFEv[_ZN19JointStatePublisher9publishTFEv]+0x316): undefined reference to `KDL::Chain::getSegment(unsigned int) const'
-/usr/bin/ld: joint_state_publisher.cpp:(.text._ZN19JointStatePublisher9publishTFEv[_ZN19JointStatePublisher9publishTFEv]+0x433): undefined reference to `KDL::JntArray::operator()(unsigned int, unsigned int)'
-/usr/bin/ld: joint_state_publisher.cpp:(.text._ZN19JointStatePublisher9publishTFEv[_ZN19JointStatePublisher9publishTFEv]+0x571): undefined reference to `KDL::Rotation::GetQuaternion(double&, double&, double&, double&) const'
-/usr/bin/ld: joint_state_publisher.cpp:(.text._ZN19JointStatePublisher9publishTFEv[_ZN19JointStatePublisher9publishTFEv]+0x5cc): undefined reference to `KDL::Chain::getSegment(unsigned int) const'
-/usr/bin/ld: joint_state_publisher.cpp:(.text._ZN19JointStatePublisher9publishTFEv[_ZN19JointStatePublisher9publishTFEv]+0x664): undefined reference to `KDL::JntArray::~JntArray()'
-/usr/bin/ld: joint_state_publisher.cpp:(.text._ZN19JointStatePublisher9publishTFEv[_ZN19JointStatePublisher9publishTFEv]+0x736): undefined reference to `KDL::JntArray::~JntArray()'
-/usr/bin/ld: CMakeFiles/joint_state_publisher.dir/src/joint_state_publisher.cpp.o: in function `std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, KDL::Chain>::~pair()':
-joint_state_publisher.cpp:(.text._ZNSt4pairIKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEN3KDL5ChainEED2Ev[_ZNSt4pairIKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEN3KDL5ChainEED5Ev]+0x1c): undefined reference to `KDL::Chain::~Chain()'
-/usr/bin/ld: CMakeFiles/joint_state_publisher.dir/src/joint_state_publisher.cpp.o: in function `std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, KDL::Chain>::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, 0ul>(std::tuple<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&>&, std::tuple<>&, std::_Index_tuple<0ul>, std::_Index_tuple<>)':
-joint_state_publisher.cpp:(.text._ZNSt4pairIKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEN3KDL5ChainEEC2IJRS6_EJLm0EEJEJEEERSt5tupleIJDpT_EERSC_IJDpT1_EESt12_Index_tupleIJXspT0_EEESL_IJXspT2_EEE[_ZNSt4pairIKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEN3KDL5ChainEEC5IJRS6_EJLm0EEJEJEEERSt5tupleIJDpT_EERSC_IJDpT1_EESt12_Index_tupleIJXspT0_EEESL_IJXspT2_EEE]+0x48): undefined reference to `KDL::Chain::Chain()'
-/usr/bin/ld: CMakeFiles/joint_state_publisher.dir/src/joint_state_publisher.cpp.o: in function `void __gnu_cxx::new_allocator<KDL::ChainFkSolverPos_recursive>::construct<KDL::ChainFkSolverPos_recursive, KDL::Chain&>(KDL::ChainFkSolverPos_recursive*, KDL::Chain&)':
-joint_state_publisher.cpp:(.text._ZN9__gnu_cxx13new_allocatorIN3KDL26ChainFkSolverPos_recursiveEE9constructIS2_JRNS1_5ChainEEEEvPT_DpOT0_[_ZN9__gnu_cxx13new_allocatorIN3KDL26ChainFkSolverPos_recursiveEE9constructIS2_JRNS1_5ChainEEEEvPT_DpOT0_]+0x47): undefined reference to `KDL::ChainFkSolverPos_recursive::ChainFkSolverPos_recursive(KDL::Chain const&)'
-collect2: error: ld returned 1 exit status
-make[2]: *** [CMakeFiles/joint_state_publisher.dir/build.make:118：/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/sentry_chassis_controller/joint_state_publisher] 错误 1
-make[1]: *** [CMakeFiles/Makefile2:218：CMakeFiles/joint_state_publisher.dir/all] 错误 2
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K In member function ‘[01m[Kvirtual void sentry_chassis_controller::SentryChassisController::update(const ros::Time&, const ros::Duration&)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:151:34:[m[K [01;31m[Kerror: [m[K‘[01m[Kchassis_acceleration_fx_[m[K’ was not declared in this scope; did you mean ‘[01m[Kchassis_acceleration_pub_[m[K’?
+  151 |             accel_msg.vector.x = [01;31m[Kchassis_acceleration_fx_[m[K;
+      |                                  [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                                  [32m[Kchassis_acceleration_pub_[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:152:34:[m[K [01;31m[Kerror: [m[K‘[01m[Kchassis_acceleration_fy_[m[K’ was not declared in this scope; did you mean ‘[01m[Kchassis_acceleration_pub_[m[K’?
+  152 |             accel_msg.vector.y = [01;31m[Kchassis_acceleration_fy_[m[K;
+      |                                  [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                                  [32m[Kchassis_acceleration_pub_[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:153:34:[m[K [01;31m[Kerror: [m[K‘[01m[Kchassis_acceleration_torque_[m[K’ was not declared in this scope; did you mean ‘[01m[Kchassis_acceleration_pub_[m[K’?
+  153 |             accel_msg.vector.z = [01;31m[Kchassis_acceleration_torque_[m[K;
+      |                                  [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                                  [32m[Kchassis_acceleration_pub_[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:245:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kchassis_acceleration_fx_[m[K’ was not declared in this scope; did you mean ‘[01m[Kchassis_acceleration_pub_[m[K’?
+  245 |       [01;31m[Kchassis_acceleration_fx_[m[K = chassis_mass_ * (current_vx - last_cmd_vel_.linear.x) / period.toSec();
+      |       [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+      |       [32m[Kchassis_acceleration_pub_[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:246:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kchassis_acceleration_fy_[m[K’ was not declared in this scope; did you mean ‘[01m[Kchassis_acceleration_pub_[m[K’?
+  246 |       [01;31m[Kchassis_acceleration_fy_[m[K = chassis_mass_ * (current_vy - last_cmd_vel_.linear.y) / period.toSec();
+      |       [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+      |       [32m[Kchassis_acceleration_pub_[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:247:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kchassis_acceleration_torque_[m[K’ was not declared in this scope; did you mean ‘[01m[Kchassis_acceleration_pub_[m[K’?
+  247 |       [01;31m[Kchassis_acceleration_torque_[m[K = chassis_inertia_ * (current_omega - last_cmd_vel_.angular.z) / period.toSec();
+      |       [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+      |       [32m[Kchassis_acceleration_pub_[m[K
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:63：CMakeFiles/sentry_chassis_controller.dir/src/sentry_chassis_controller.cpp.o] 错误 1
+make[2]: *** 正在等待未完成的任务....
+make[1]: *** [CMakeFiles/Makefile2:357：CMakeFiles/sentry_chassis_controller.dir/all] 错误 2
 make: *** [Makefile:141：all] 错误 2

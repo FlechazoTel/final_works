@@ -1,0 +1,9 @@
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:520:22:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kgeometry_msgs::Twist sentry_chassis_controller::SentryChassisController::transformVelocityToBaseFrame(const Twist&)[m[K’
+  520 | geometry_msgs::Twist [01;31m[KSentryChassisController[m[K::transformVelocityToBaseFrame(const geometry_msgs::Twist& twist) {
+      |                      [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:305:22:[m[K [01;36m[Knote: [m[K‘[01m[Kgeometry_msgs::Twist sentry_chassis_controller::SentryChassisController::transformVelocityToBaseFrame(const Twist&)[m[K’ previously defined here
+  305 | geometry_msgs::Twist [01;36m[KSentryChassisController[m[K::transformVelocityToBaseFrame(const geometry_msgs::Twist& twist) {
+      |                      [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:63：CMakeFiles/sentry_chassis_controller.dir/src/sentry_chassis_controller.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:381：CMakeFiles/sentry_chassis_controller.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2

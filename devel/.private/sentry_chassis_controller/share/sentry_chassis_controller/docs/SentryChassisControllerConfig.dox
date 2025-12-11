@@ -2,52 +2,46 @@
 
 Reads and maintains the following parameters on the ROS server
 
-- \b "~lf_wheel_p" : \b [double] 左前轮比例增益 min: 0.0, default: 2.0, max: 10.0
-- \b "~lf_wheel_i" : \b [double] 左前轮积分增益 min: 0.0, default: 0.1, max: 5.0
+- \b "~lf_wheel_p" : \b [double] 左前轮比例增益 min: 0.0, default: 5.0, max: 10.0
+- \b "~lf_wheel_i" : \b [double] 左前轮积分增益 min: 0.0, default: 0.2, max: 5.0
 - \b "~lf_wheel_d" : \b [double] 左前轮微分增益 min: 0.0, default: 0.0, max: 5.0
 - \b "~lf_wheel_i_max" : \b [double] 左前轮积分上限 min: -10.0, default: 0.0, max: 10.0
 - \b "~lf_wheel_i_min" : \b [double] 左前轮积分下限 min: -10.0, default: 0.0, max: 10.0
-- \b "~rf_wheel_p" : \b [double] 右前轮比例增益 min: 0.0, default: 2.0, max: 10.0
-- \b "~rf_wheel_i" : \b [double] 右前轮积分增益 min: 0.0, default: 0.1, max: 5.0
+- \b "~rf_wheel_p" : \b [double] 右前轮比例增益 min: 0.0, default: 10.0, max: 10.0
+- \b "~rf_wheel_i" : \b [double] 右前轮积分增益 min: 0.0, default: 5.0, max: 5.0
 - \b "~rf_wheel_d" : \b [double] 右前轮微分增益 min: 0.0, default: 0.0, max: 5.0
 - \b "~rf_wheel_i_max" : \b [double] 右前轮积分上限 min: -10.0, default: 0.0, max: 10.0
 - \b "~rf_wheel_i_min" : \b [double] 右前轮积分下限 min: -10.0, default: 0.0, max: 10.0
-- \b "~lb_wheel_p" : \b [double] 左后轮比例增益 min: 0.0, default: 2.0, max: 10.0
-- \b "~lb_wheel_i" : \b [double] 左后轮积分增益 min: 0.0, default: 0.1, max: 5.0
+- \b "~lb_wheel_p" : \b [double] 左后轮比例增益 min: 0.0, default: 5.0, max: 10.0
+- \b "~lb_wheel_i" : \b [double] 左后轮积分增益 min: 0.0, default: 0.2, max: 5.0
 - \b "~lb_wheel_d" : \b [double] 左后轮微分增益 min: 0.0, default: 0.0, max: 5.0
 - \b "~lb_wheel_i_max" : \b [double] 左后轮积分上限 min: -10.0, default: 0.0, max: 10.0
 - \b "~lb_wheel_i_min" : \b [double] 左后轮积分下限 min: -10.0, default: 0.0, max: 10.0
-- \b "~rb_wheel_p" : \b [double] 右后轮比例增益 min: 0.0, default: 2.0, max: 10.0
-- \b "~rb_wheel_i" : \b [double] 右后轮积分增益 min: 0.0, default: 0.1, max: 5.0
+- \b "~rb_wheel_p" : \b [double] 右后轮比例增益 min: 0.0, default: 10.0, max: 10.0
+- \b "~rb_wheel_i" : \b [double] 右后轮积分增益 min: 0.0, default: 5.0, max: 5.0
 - \b "~rb_wheel_d" : \b [double] 右后轮微分增益 min: 0.0, default: 0.0, max: 5.0
 - \b "~rb_wheel_i_max" : \b [double] 右后轮积分上限 min: -10.0, default: 0.0, max: 10.0
 - \b "~rb_wheel_i_min" : \b [double] 右后轮积分下限 min: -10.0, default: 0.0, max: 10.0
 - \b "~lf_pivot_p" : \b [double] 左前转向关节比例增益 min: 0.0, default: 1.0, max: 10.0
-- \b "~lf_pivot_i" : \b [double] 左前转向关节积分增益 min: 0.0, default: 0.0, max: 5.0
+- \b "~lf_pivot_i" : \b [double] 左前转向关节积分增益 min: 0.0, default: 0.1, max: 5.0
 - \b "~lf_pivot_d" : \b [double] 左前转向关节微分增益 min: 0.0, default: 0.0, max: 5.0
 - \b "~lf_pivot_i_max" : \b [double] 左前转向关节积分上限 min: -10.0, default: 0.0, max: 10.0
 - \b "~lf_pivot_i_min" : \b [double] 左前转向关节积分下限 min: -10.0, default: 0.0, max: 10.0
 - \b "~rf_pivot_p" : \b [double] 右前转向关节比例增益 min: 0.0, default: 1.0, max: 10.0
-- \b "~rf_pivot_i" : \b [double] 右前转向关节积分增益 min: 0.0, default: 0.0, max: 5.0
+- \b "~rf_pivot_i" : \b [double] 右前转向关节积分增益 min: 0.0, default: 0.1, max: 5.0
 - \b "~rf_pivot_d" : \b [double] 右前转向关节微分增益 min: 0.0, default: 0.0, max: 5.0
 - \b "~rf_pivot_i_max" : \b [double] 右前转向关节积分上限 min: -10.0, default: 0.0, max: 10.0
 - \b "~rf_pivot_i_min" : \b [double] 右前转向关节积分下限 min: -10.0, default: 0.0, max: 10.0
 - \b "~lb_pivot_p" : \b [double] 左后转向关节比例增益 min: 0.0, default: 1.0, max: 10.0
-- \b "~lb_pivot_i" : \b [double] 左后转向关节积分增益 min: 0.0, default: 0.0, max: 5.0
+- \b "~lb_pivot_i" : \b [double] 左后转向关节积分增益 min: 0.0, default: 0.1, max: 5.0
 - \b "~lb_pivot_d" : \b [double] 左后转向关节微分增益 min: 0.0, default: 0.0, max: 5.0
 - \b "~lb_pivot_i_max" : \b [double] 左后转向关节积分上限 min: -10.0, default: 0.0, max: 10.0
 - \b "~lb_pivot_i_min" : \b [double] 左后转向关节积分下限 min: -10.0, default: 0.0, max: 10.0
 - \b "~rb_pivot_p" : \b [double] 右后转向关节比例增益 min: 0.0, default: 1.0, max: 10.0
-- \b "~rb_pivot_i" : \b [double] 右后转向关节积分增益 min: 0.0, default: 0.0, max: 5.0
+- \b "~rb_pivot_i" : \b [double] 右后转向关节积分增益 min: 0.0, default: 0.1, max: 5.0
 - \b "~rb_pivot_d" : \b [double] 右后转向关节微分增益 min: 0.0, default: 0.0, max: 5.0
 - \b "~rb_pivot_i_max" : \b [double] 右后转向关节积分上限 min: -10.0, default: 0.0, max: 10.0
 - \b "~rb_pivot_i_min" : \b [double] 右后转向关节积分下限 min: -10.0, default: 0.0, max: 10.0
-- \b "~wheel_track" : \b [double] 轮距 min: 0.1, default: 0.362, max: 1.0
-- \b "~wheel_base" : \b [double] 轴距 min: 0.1, default: 0.362, max: 1.0
-- \b "~wheel_radius" : \b [double] 轮子半径 min: 0.01, default: 0.076, max: 0.2
-- \b "~max_wheel_speed" : \b [double] 最大轮速 min: 1.0, default: 10.0, max: 50.0
-- \b "~max_steering_angle" : \b [double] 最大转向角 min: 0.1, default: 3.14, max: 6.28
-- \b "~use_global_frame" : \b [bool] 使用全局坐标系模式 min: False, default: False, max: True
-- \b "~enable_odometry" : \b [bool] 启用里程计 min: False, default: True, max: True
-- \b "~forward_kinematics_mode" : \b [int] 正解算模式 (0: 雅可比矩阵方法, 1: 简化公式方法) min: 0, default: 0, max: 1
+- \b "~k1" : \b [double] 铜损系数（扭矩平方损失系数） min: 0.0, default: 0.01, max: 0.5
+- \b "~k2" : \b [double] 铁损系数（角速度平方损失系数） min: 0.0, default: 0.001, max: 0.1
 

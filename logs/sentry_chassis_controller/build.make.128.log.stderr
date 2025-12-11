@@ -1,0 +1,7 @@
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K In member function ‘[01m[Kvirtual void sentry_chassis_controller::SentryChassisController::update(const ros::Time&, const ros::Duration&)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:249:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kaccel_msg[m[K’ was not declared in this scope
+  249 |       [01;31m[Kaccel_msg[m[K.vector.x = chassis_mass_ * (current_vx - last_cmd_vel_.linear.x) / period.toSec();
+      |       [01;31m[K^~~~~~~~~[m[K
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:63：CMakeFiles/sentry_chassis_controller.dir/src/sentry_chassis_controller.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:357：CMakeFiles/sentry_chassis_controller.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2

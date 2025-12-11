@@ -1,7 +1,0 @@
-/usr/bin/ld: CMakeFiles/swerve_kinematics_node.dir/src/swerve_kinematics_node.cpp.o: in function `SwerveKinematicsNode::cmdVelCallback(boost::shared_ptr<geometry_msgs::Twist_<std::allocator<void> > const> const&)':
-swerve_kinematics_node.cpp:(.text._ZN20SwerveKinematicsNode14cmdVelCallbackERKN5boost10shared_ptrIKN13geometry_msgs6Twist_ISaIvEEEEE[_ZN20SwerveKinematicsNode14cmdVelCallbackERKN5boost10shared_ptrIKN13geometry_msgs6Twist_ISaIvEEEEE]+0x93): undefined reference to `SwerveKinematics::calculateCommands(ChassisState const&)'
-collect2: error: ld returned 1 exit status
-make[2]: *** [CMakeFiles/swerve_kinematics_node.dir/build.make:151：/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/sentry_chassis_controller/swerve_kinematics_node] 错误 1
-make[1]: *** [CMakeFiles/Makefile2:377：CMakeFiles/swerve_kinematics_node.dir/all] 错误 2
-make[1]: *** 正在等待未完成的任务....
-make: *** [Makefile:141：all] 错误 2

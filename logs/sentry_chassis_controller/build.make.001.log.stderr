@@ -1,0 +1,10 @@
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K In member function ‘[01m[Kbool sentry_chassis_controller::SentryChassisController::transformVelocityToBaseFrame(geometry_msgs::Twist&)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:465:12:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kdouble vx_global[m[K’
+  465 |     double [01;31m[Kvx_global[m[K = twist.linear.x;
+      |            [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:464:12:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble vx_global[m[K’ previously declared here
+  464 |     double [01;36m[Kvx_global[m[K = twist.linear.x;
+      |            [01;36m[K^~~~~~~~~[m[K
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:63：CMakeFiles/sentry_chassis_controller.dir/src/sentry_chassis_controller.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:411：CMakeFiles/sentry_chassis_controller.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2

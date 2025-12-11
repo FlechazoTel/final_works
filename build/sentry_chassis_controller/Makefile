@@ -78,17 +78,6 @@ list_install_components/fast: list_install_components
 
 .PHONY : list_install_components/fast
 
-# Special rule for the target test
-test:
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Running tests..."
-	/usr/bin/ctest --force-new-ctest-process $(ARGS)
-.PHONY : test
-
-# Special rule for the target test
-test/fast: test
-
-.PHONY : test/fast
-
 # Special rule for the target edit_cache
 edit_cache:
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "No interactive CMake dialog available..."
@@ -99,6 +88,17 @@ edit_cache:
 edit_cache/fast: edit_cache
 
 .PHONY : edit_cache/fast
+
+# Special rule for the target test
+test:
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Running tests..."
+	/usr/bin/ctest --force-new-ctest-process $(ARGS)
+.PHONY : test
+
+# Special rule for the target test
+test/fast: test
+
+.PHONY : test/fast
 
 # Special rule for the target rebuild_cache
 rebuild_cache:
@@ -168,17 +168,17 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named joint_state_publisher
+# Target rules for targets named keyboard_control
 
 # Build rule for target.
-joint_state_publisher: cmake_check_build_system
-	$(MAKE) -f CMakeFiles/Makefile2 joint_state_publisher
-.PHONY : joint_state_publisher
+keyboard_control: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 keyboard_control
+.PHONY : keyboard_control
 
 # fast build rule for target.
-joint_state_publisher/fast:
-	$(MAKE) -f CMakeFiles/joint_state_publisher.dir/build.make CMakeFiles/joint_state_publisher.dir/build
-.PHONY : joint_state_publisher/fast
+keyboard_control/fast:
+	$(MAKE) -f CMakeFiles/keyboard_control.dir/build.make CMakeFiles/keyboard_control.dir/build
+.PHONY : keyboard_control/fast
 
 #=============================================================================
 # Target rules for targets named sentry_chassis_controller
@@ -192,32 +192,6 @@ sentry_chassis_controller: cmake_check_build_system
 sentry_chassis_controller/fast:
 	$(MAKE) -f CMakeFiles/sentry_chassis_controller.dir/build.make CMakeFiles/sentry_chassis_controller.dir/build
 .PHONY : sentry_chassis_controller/fast
-
-#=============================================================================
-# Target rules for targets named tf2_msgs_generate_messages_nodejs
-
-# Build rule for target.
-tf2_msgs_generate_messages_nodejs: cmake_check_build_system
-	$(MAKE) -f CMakeFiles/Makefile2 tf2_msgs_generate_messages_nodejs
-.PHONY : tf2_msgs_generate_messages_nodejs
-
-# fast build rule for target.
-tf2_msgs_generate_messages_nodejs/fast:
-	$(MAKE) -f CMakeFiles/tf2_msgs_generate_messages_nodejs.dir/build.make CMakeFiles/tf2_msgs_generate_messages_nodejs.dir/build
-.PHONY : tf2_msgs_generate_messages_nodejs/fast
-
-#=============================================================================
-# Target rules for targets named tf2_msgs_generate_messages_lisp
-
-# Build rule for target.
-tf2_msgs_generate_messages_lisp: cmake_check_build_system
-	$(MAKE) -f CMakeFiles/Makefile2 tf2_msgs_generate_messages_lisp
-.PHONY : tf2_msgs_generate_messages_lisp
-
-# fast build rule for target.
-tf2_msgs_generate_messages_lisp/fast:
-	$(MAKE) -f CMakeFiles/tf2_msgs_generate_messages_lisp.dir/build.make CMakeFiles/tf2_msgs_generate_messages_lisp.dir/build
-.PHONY : tf2_msgs_generate_messages_lisp/fast
 
 #=============================================================================
 # Target rules for targets named actionlib_generate_messages_py
@@ -259,56 +233,30 @@ actionlib_generate_messages_cpp/fast:
 .PHONY : actionlib_generate_messages_cpp/fast
 
 #=============================================================================
-# Target rules for targets named tf2_msgs_generate_messages_eus
+# Target rules for targets named tf2_msgs_generate_messages_nodejs
 
 # Build rule for target.
-tf2_msgs_generate_messages_eus: cmake_check_build_system
-	$(MAKE) -f CMakeFiles/Makefile2 tf2_msgs_generate_messages_eus
-.PHONY : tf2_msgs_generate_messages_eus
+tf2_msgs_generate_messages_nodejs: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 tf2_msgs_generate_messages_nodejs
+.PHONY : tf2_msgs_generate_messages_nodejs
 
 # fast build rule for target.
-tf2_msgs_generate_messages_eus/fast:
-	$(MAKE) -f CMakeFiles/tf2_msgs_generate_messages_eus.dir/build.make CMakeFiles/tf2_msgs_generate_messages_eus.dir/build
-.PHONY : tf2_msgs_generate_messages_eus/fast
+tf2_msgs_generate_messages_nodejs/fast:
+	$(MAKE) -f CMakeFiles/tf2_msgs_generate_messages_nodejs.dir/build.make CMakeFiles/tf2_msgs_generate_messages_nodejs.dir/build
+.PHONY : tf2_msgs_generate_messages_nodejs/fast
 
 #=============================================================================
-# Target rules for targets named sensor_msgs_generate_messages_py
+# Target rules for targets named tf2_msgs_generate_messages_lisp
 
 # Build rule for target.
-sensor_msgs_generate_messages_py: cmake_check_build_system
-	$(MAKE) -f CMakeFiles/Makefile2 sensor_msgs_generate_messages_py
-.PHONY : sensor_msgs_generate_messages_py
+tf2_msgs_generate_messages_lisp: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 tf2_msgs_generate_messages_lisp
+.PHONY : tf2_msgs_generate_messages_lisp
 
 # fast build rule for target.
-sensor_msgs_generate_messages_py/fast:
-	$(MAKE) -f CMakeFiles/sensor_msgs_generate_messages_py.dir/build.make CMakeFiles/sensor_msgs_generate_messages_py.dir/build
-.PHONY : sensor_msgs_generate_messages_py/fast
-
-#=============================================================================
-# Target rules for targets named sensor_msgs_generate_messages_nodejs
-
-# Build rule for target.
-sensor_msgs_generate_messages_nodejs: cmake_check_build_system
-	$(MAKE) -f CMakeFiles/Makefile2 sensor_msgs_generate_messages_nodejs
-.PHONY : sensor_msgs_generate_messages_nodejs
-
-# fast build rule for target.
-sensor_msgs_generate_messages_nodejs/fast:
-	$(MAKE) -f CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/build.make CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/build
-.PHONY : sensor_msgs_generate_messages_nodejs/fast
-
-#=============================================================================
-# Target rules for targets named tf_generate_messages_nodejs
-
-# Build rule for target.
-tf_generate_messages_nodejs: cmake_check_build_system
-	$(MAKE) -f CMakeFiles/Makefile2 tf_generate_messages_nodejs
-.PHONY : tf_generate_messages_nodejs
-
-# fast build rule for target.
-tf_generate_messages_nodejs/fast:
-	$(MAKE) -f CMakeFiles/tf_generate_messages_nodejs.dir/build.make CMakeFiles/tf_generate_messages_nodejs.dir/build
-.PHONY : tf_generate_messages_nodejs/fast
+tf2_msgs_generate_messages_lisp/fast:
+	$(MAKE) -f CMakeFiles/tf2_msgs_generate_messages_lisp.dir/build.make CMakeFiles/tf2_msgs_generate_messages_lisp.dir/build
+.PHONY : tf2_msgs_generate_messages_lisp/fast
 
 #=============================================================================
 # Target rules for targets named control_toolbox_generate_messages_lisp
@@ -519,19 +467,6 @@ run_tests/fast:
 .PHONY : run_tests/fast
 
 #=============================================================================
-# Target rules for targets named tf_generate_messages_eus
-
-# Build rule for target.
-tf_generate_messages_eus: cmake_check_build_system
-	$(MAKE) -f CMakeFiles/Makefile2 tf_generate_messages_eus
-.PHONY : tf_generate_messages_eus
-
-# fast build rule for target.
-tf_generate_messages_eus/fast:
-	$(MAKE) -f CMakeFiles/tf_generate_messages_eus.dir/build.make CMakeFiles/tf_generate_messages_eus.dir/build
-.PHONY : tf_generate_messages_eus/fast
-
-#=============================================================================
 # Target rules for targets named rosgraph_msgs_generate_messages_lisp
 
 # Build rule for target.
@@ -543,19 +478,6 @@ rosgraph_msgs_generate_messages_lisp: cmake_check_build_system
 rosgraph_msgs_generate_messages_lisp/fast:
 	$(MAKE) -f CMakeFiles/rosgraph_msgs_generate_messages_lisp.dir/build.make CMakeFiles/rosgraph_msgs_generate_messages_lisp.dir/build
 .PHONY : rosgraph_msgs_generate_messages_lisp/fast
-
-#=============================================================================
-# Target rules for targets named sensor_msgs_generate_messages_cpp
-
-# Build rule for target.
-sensor_msgs_generate_messages_cpp: cmake_check_build_system
-	$(MAKE) -f CMakeFiles/Makefile2 sensor_msgs_generate_messages_cpp
-.PHONY : sensor_msgs_generate_messages_cpp
-
-# fast build rule for target.
-sensor_msgs_generate_messages_cpp/fast:
-	$(MAKE) -f CMakeFiles/sensor_msgs_generate_messages_cpp.dir/build.make CMakeFiles/sensor_msgs_generate_messages_cpp.dir/build
-.PHONY : sensor_msgs_generate_messages_cpp/fast
 
 #=============================================================================
 # Target rules for targets named nav_msgs_generate_messages_nodejs
@@ -623,19 +545,6 @@ geometry_msgs_generate_messages_py/fast:
 .PHONY : geometry_msgs_generate_messages_py/fast
 
 #=============================================================================
-# Target rules for targets named tf_generate_messages_lisp
-
-# Build rule for target.
-tf_generate_messages_lisp: cmake_check_build_system
-	$(MAKE) -f CMakeFiles/Makefile2 tf_generate_messages_lisp
-.PHONY : tf_generate_messages_lisp
-
-# fast build rule for target.
-tf_generate_messages_lisp/fast:
-	$(MAKE) -f CMakeFiles/tf_generate_messages_lisp.dir/build.make CMakeFiles/tf_generate_messages_lisp.dir/build
-.PHONY : tf_generate_messages_lisp/fast
-
-#=============================================================================
 # Target rules for targets named nav_msgs_generate_messages_py
 
 # Build rule for target.
@@ -660,6 +569,19 @@ roscpp_generate_messages_eus: cmake_check_build_system
 roscpp_generate_messages_eus/fast:
 	$(MAKE) -f CMakeFiles/roscpp_generate_messages_eus.dir/build.make CMakeFiles/roscpp_generate_messages_eus.dir/build
 .PHONY : roscpp_generate_messages_eus/fast
+
+#=============================================================================
+# Target rules for targets named tf2_msgs_generate_messages_eus
+
+# Build rule for target.
+tf2_msgs_generate_messages_eus: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 tf2_msgs_generate_messages_eus
+.PHONY : tf2_msgs_generate_messages_eus
+
+# fast build rule for target.
+tf2_msgs_generate_messages_eus/fast:
+	$(MAKE) -f CMakeFiles/tf2_msgs_generate_messages_eus.dir/build.make CMakeFiles/tf2_msgs_generate_messages_eus.dir/build
+.PHONY : tf2_msgs_generate_messages_eus/fast
 
 #=============================================================================
 # Target rules for targets named geometry_msgs_generate_messages_cpp
@@ -727,32 +649,6 @@ rosgraph_msgs_generate_messages_eus/fast:
 .PHONY : rosgraph_msgs_generate_messages_eus/fast
 
 #=============================================================================
-# Target rules for targets named sensor_msgs_generate_messages_lisp
-
-# Build rule for target.
-sensor_msgs_generate_messages_lisp: cmake_check_build_system
-	$(MAKE) -f CMakeFiles/Makefile2 sensor_msgs_generate_messages_lisp
-.PHONY : sensor_msgs_generate_messages_lisp
-
-# fast build rule for target.
-sensor_msgs_generate_messages_lisp/fast:
-	$(MAKE) -f CMakeFiles/sensor_msgs_generate_messages_lisp.dir/build.make CMakeFiles/sensor_msgs_generate_messages_lisp.dir/build
-.PHONY : sensor_msgs_generate_messages_lisp/fast
-
-#=============================================================================
-# Target rules for targets named sensor_msgs_generate_messages_eus
-
-# Build rule for target.
-sensor_msgs_generate_messages_eus: cmake_check_build_system
-	$(MAKE) -f CMakeFiles/Makefile2 sensor_msgs_generate_messages_eus
-.PHONY : sensor_msgs_generate_messages_eus
-
-# fast build rule for target.
-sensor_msgs_generate_messages_eus/fast:
-	$(MAKE) -f CMakeFiles/sensor_msgs_generate_messages_eus.dir/build.make CMakeFiles/sensor_msgs_generate_messages_eus.dir/build
-.PHONY : sensor_msgs_generate_messages_eus/fast
-
-#=============================================================================
 # Target rules for targets named control_msgs_generate_messages_lisp
 
 # Build rule for target.
@@ -816,19 +712,6 @@ control_msgs_generate_messages_cpp: cmake_check_build_system
 control_msgs_generate_messages_cpp/fast:
 	$(MAKE) -f CMakeFiles/control_msgs_generate_messages_cpp.dir/build.make CMakeFiles/control_msgs_generate_messages_cpp.dir/build
 .PHONY : control_msgs_generate_messages_cpp/fast
-
-#=============================================================================
-# Target rules for targets named tf_generate_messages_cpp
-
-# Build rule for target.
-tf_generate_messages_cpp: cmake_check_build_system
-	$(MAKE) -f CMakeFiles/Makefile2 tf_generate_messages_cpp
-.PHONY : tf_generate_messages_cpp
-
-# fast build rule for target.
-tf_generate_messages_cpp/fast:
-	$(MAKE) -f CMakeFiles/tf_generate_messages_cpp.dir/build.make CMakeFiles/tf_generate_messages_cpp.dir/build
-.PHONY : tf_generate_messages_cpp/fast
 
 #=============================================================================
 # Target rules for targets named control_msgs_generate_messages_eus
@@ -972,19 +855,6 @@ sentry_chassis_controller_gencfg: cmake_check_build_system
 sentry_chassis_controller_gencfg/fast:
 	$(MAKE) -f CMakeFiles/sentry_chassis_controller_gencfg.dir/build.make CMakeFiles/sentry_chassis_controller_gencfg.dir/build
 .PHONY : sentry_chassis_controller_gencfg/fast
-
-#=============================================================================
-# Target rules for targets named tf_generate_messages_py
-
-# Build rule for target.
-tf_generate_messages_py: cmake_check_build_system
-	$(MAKE) -f CMakeFiles/Makefile2 tf_generate_messages_py
-.PHONY : tf_generate_messages_py
-
-# fast build rule for target.
-tf_generate_messages_py/fast:
-	$(MAKE) -f CMakeFiles/tf_generate_messages_py.dir/build.make CMakeFiles/tf_generate_messages_py.dir/build
-.PHONY : tf_generate_messages_py/fast
 
 #=============================================================================
 # Target rules for targets named std_msgs_generate_messages_eus
@@ -1319,7 +1189,7 @@ src/joint_state_publisher.o: src/joint_state_publisher.cpp.o
 
 # target to build an object file
 src/joint_state_publisher.cpp.o:
-	$(MAKE) -f CMakeFiles/joint_state_publisher.dir/build.make CMakeFiles/joint_state_publisher.dir/src/joint_state_publisher.cpp.o
+	$(MAKE) -f CMakeFiles/sentry_chassis_controller.dir/build.make CMakeFiles/sentry_chassis_controller.dir/src/joint_state_publisher.cpp.o
 .PHONY : src/joint_state_publisher.cpp.o
 
 src/joint_state_publisher.i: src/joint_state_publisher.cpp.i
@@ -1328,7 +1198,7 @@ src/joint_state_publisher.i: src/joint_state_publisher.cpp.i
 
 # target to preprocess a source file
 src/joint_state_publisher.cpp.i:
-	$(MAKE) -f CMakeFiles/joint_state_publisher.dir/build.make CMakeFiles/joint_state_publisher.dir/src/joint_state_publisher.cpp.i
+	$(MAKE) -f CMakeFiles/sentry_chassis_controller.dir/build.make CMakeFiles/sentry_chassis_controller.dir/src/joint_state_publisher.cpp.i
 .PHONY : src/joint_state_publisher.cpp.i
 
 src/joint_state_publisher.s: src/joint_state_publisher.cpp.s
@@ -1337,8 +1207,35 @@ src/joint_state_publisher.s: src/joint_state_publisher.cpp.s
 
 # target to generate assembly for a file
 src/joint_state_publisher.cpp.s:
-	$(MAKE) -f CMakeFiles/joint_state_publisher.dir/build.make CMakeFiles/joint_state_publisher.dir/src/joint_state_publisher.cpp.s
+	$(MAKE) -f CMakeFiles/sentry_chassis_controller.dir/build.make CMakeFiles/sentry_chassis_controller.dir/src/joint_state_publisher.cpp.s
 .PHONY : src/joint_state_publisher.cpp.s
+
+src/keyboard_control.o: src/keyboard_control.cpp.o
+
+.PHONY : src/keyboard_control.o
+
+# target to build an object file
+src/keyboard_control.cpp.o:
+	$(MAKE) -f CMakeFiles/keyboard_control.dir/build.make CMakeFiles/keyboard_control.dir/src/keyboard_control.cpp.o
+.PHONY : src/keyboard_control.cpp.o
+
+src/keyboard_control.i: src/keyboard_control.cpp.i
+
+.PHONY : src/keyboard_control.i
+
+# target to preprocess a source file
+src/keyboard_control.cpp.i:
+	$(MAKE) -f CMakeFiles/keyboard_control.dir/build.make CMakeFiles/keyboard_control.dir/src/keyboard_control.cpp.i
+.PHONY : src/keyboard_control.cpp.i
+
+src/keyboard_control.s: src/keyboard_control.cpp.s
+
+.PHONY : src/keyboard_control.s
+
+# target to generate assembly for a file
+src/keyboard_control.cpp.s:
+	$(MAKE) -f CMakeFiles/keyboard_control.dir/build.make CMakeFiles/keyboard_control.dir/src/keyboard_control.cpp.s
+.PHONY : src/keyboard_control.cpp.s
 
 src/sentry_chassis_controller.o: src/sentry_chassis_controller.cpp.o
 
@@ -1375,19 +1272,15 @@ help:
 	@echo "... depend"
 	@echo "... install/strip"
 	@echo "... list_install_components"
+	@echo "... edit_cache"
 	@echo "... test"
-	@echo "... joint_state_publisher"
+	@echo "... keyboard_control"
 	@echo "... sentry_chassis_controller"
-	@echo "... tf2_msgs_generate_messages_nodejs"
-	@echo "... tf2_msgs_generate_messages_lisp"
 	@echo "... actionlib_generate_messages_py"
 	@echo "... actionlib_generate_messages_nodejs"
 	@echo "... actionlib_generate_messages_cpp"
-	@echo "... tf2_msgs_generate_messages_eus"
-	@echo "... sensor_msgs_generate_messages_py"
-	@echo "... edit_cache"
-	@echo "... sensor_msgs_generate_messages_nodejs"
-	@echo "... tf_generate_messages_nodejs"
+	@echo "... tf2_msgs_generate_messages_nodejs"
+	@echo "... tf2_msgs_generate_messages_lisp"
 	@echo "... control_toolbox_generate_messages_lisp"
 	@echo "... control_toolbox_generate_messages_eus"
 	@echo "... nav_msgs_generate_messages_lisp"
@@ -1406,30 +1299,25 @@ help:
 	@echo "... clean_test_results"
 	@echo "... std_msgs_generate_messages_lisp"
 	@echo "... run_tests"
-	@echo "... tf_generate_messages_eus"
 	@echo "... rosgraph_msgs_generate_messages_lisp"
-	@echo "... sensor_msgs_generate_messages_cpp"
 	@echo "... nav_msgs_generate_messages_nodejs"
 	@echo "... download_extra_data"
 	@echo "... doxygen"
 	@echo "... rosgraph_msgs_generate_messages_py"
 	@echo "... geometry_msgs_generate_messages_py"
-	@echo "... tf_generate_messages_lisp"
 	@echo "... nav_msgs_generate_messages_py"
 	@echo "... roscpp_generate_messages_eus"
+	@echo "... tf2_msgs_generate_messages_eus"
 	@echo "... geometry_msgs_generate_messages_cpp"
 	@echo "... control_msgs_generate_messages_py"
 	@echo "... geometry_msgs_generate_messages_lisp"
 	@echo "... roscpp_generate_messages_nodejs"
 	@echo "... rosgraph_msgs_generate_messages_eus"
-	@echo "... sensor_msgs_generate_messages_lisp"
-	@echo "... sensor_msgs_generate_messages_eus"
 	@echo "... control_msgs_generate_messages_lisp"
 	@echo "... nav_msgs_generate_messages_cpp"
 	@echo "... roscpp_generate_messages_lisp"
 	@echo "... control_toolbox_generate_messages_nodejs"
 	@echo "... control_msgs_generate_messages_cpp"
-	@echo "... tf_generate_messages_cpp"
 	@echo "... control_msgs_generate_messages_eus"
 	@echo "... control_toolbox_generate_messages_cpp"
 	@echo "... roscpp_generate_messages_py"
@@ -1442,7 +1330,6 @@ help:
 	@echo "... install/local"
 	@echo "... nav_msgs_generate_messages_eus"
 	@echo "... sentry_chassis_controller_gencfg"
-	@echo "... tf_generate_messages_py"
 	@echo "... std_msgs_generate_messages_eus"
 	@echo "... actionlib_msgs_generate_messages_lisp"
 	@echo "... actionlib_msgs_generate_messages_nodejs"
@@ -1473,6 +1360,9 @@ help:
 	@echo "... src/joint_state_publisher.o"
 	@echo "... src/joint_state_publisher.i"
 	@echo "... src/joint_state_publisher.s"
+	@echo "... src/keyboard_control.o"
+	@echo "... src/keyboard_control.i"
+	@echo "... src/keyboard_control.s"
 	@echo "... src/sentry_chassis_controller.o"
 	@echo "... src/sentry_chassis_controller.i"
 	@echo "... src/sentry_chassis_controller.s"

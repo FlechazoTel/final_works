@@ -1,0 +1,8 @@
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K In member function ‘[01m[Kvoid sentry_chassis_controller::SentryChassisController::inverseKinematics(double, double, double, double, double)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:333:36:[m[K [01;31m[Kerror: [m[K‘[01m[KgetPivotPosition[m[K’ was not declared in this scope; did you mean ‘[01m[KgetBackLeftPivotPosition[m[K’?
+  333 |         desired_pivot_angles_[i] = [01;31m[KgetPivotPosition[m[K(i);
+      |                                    [01;31m[K^~~~~~~~~~~~~~~~[m[K
+      |                                    [32m[KgetBackLeftPivotPosition[m[K
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:63：CMakeFiles/sentry_chassis_controller.dir/src/sentry_chassis_controller.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:381：CMakeFiles/sentry_chassis_controller.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2

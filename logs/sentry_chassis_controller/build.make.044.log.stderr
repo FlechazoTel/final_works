@@ -1,0 +1,4 @@
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K In member function ‘[01m[Kvoid sentry_chassis_controller::SentryChassisController::applyPowerLimits(const std::vector<double>&, const std::vector<double>&)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:640:10:[m[K [01;35m[Kwarning: [m[Kstructured bindings only available with ‘[01m[K-std=c++17[m[K’ or ‘[01m[K-std=gnu++17[m[K’
+  640 |     auto [01;35m[K[[m[Ktau_adjusted, k] = limitTorque(omega_real, tau_cmd);
+      |          [01;35m[K^[m[K

@@ -1,7 +1,0 @@
-[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K In member function ‘[01m[Kvirtual bool sentry_chassis_controller::SentryChassisController::init(hardware_interface::EffortJointInterface*, ros::NodeHandle&, ros::NodeHandle&)[m[K’:
-[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:79:47:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
-   79 |   void SentryChassisController::cmdVelCallback[01;31m[K([m[Kconst geometry_msgs::Twist::ConstPtr& msg) {
-      |                                               [01;31m[K^[m[K
-make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:63：CMakeFiles/sentry_chassis_controller.dir/src/sentry_chassis_controller.cpp.o] 错误 1
-make[1]: *** [CMakeFiles/Makefile2:269：CMakeFiles/sentry_chassis_controller.dir/all] 错误 2
-make: *** [Makefile:141：all] 错误 2

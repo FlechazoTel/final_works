@@ -96,11 +96,25 @@ CMakeFiles/sentry_chassis_controller.dir/src/forward_kinematics_simple.cpp.s: cm
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/sentry_chassis_controller.dir/src/forward_kinematics_simple.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp -o CMakeFiles/sentry_chassis_controller.dir/src/forward_kinematics_simple.cpp.s
 
+CMakeFiles/sentry_chassis_controller.dir/src/joint_state_publisher.cpp.o: CMakeFiles/sentry_chassis_controller.dir/flags.make
+CMakeFiles/sentry_chassis_controller.dir/src/joint_state_publisher.cpp.o: /home/f/finalworks/src/sentry_chassis_controller/src/joint_state_publisher.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/f/finalworks/build/sentry_chassis_controller/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/sentry_chassis_controller.dir/src/joint_state_publisher.cpp.o"
+	/usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/sentry_chassis_controller.dir/src/joint_state_publisher.cpp.o -c /home/f/finalworks/src/sentry_chassis_controller/src/joint_state_publisher.cpp
+
+CMakeFiles/sentry_chassis_controller.dir/src/joint_state_publisher.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/sentry_chassis_controller.dir/src/joint_state_publisher.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/f/finalworks/src/sentry_chassis_controller/src/joint_state_publisher.cpp > CMakeFiles/sentry_chassis_controller.dir/src/joint_state_publisher.cpp.i
+
+CMakeFiles/sentry_chassis_controller.dir/src/joint_state_publisher.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/sentry_chassis_controller.dir/src/joint_state_publisher.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/f/finalworks/src/sentry_chassis_controller/src/joint_state_publisher.cpp -o CMakeFiles/sentry_chassis_controller.dir/src/joint_state_publisher.cpp.s
+
 # Object files for target sentry_chassis_controller
 sentry_chassis_controller_OBJECTS = \
 "CMakeFiles/sentry_chassis_controller.dir/src/sentry_chassis_controller.cpp.o" \
 "CMakeFiles/sentry_chassis_controller.dir/src/forward_kinematics_jacobian.cpp.o" \
-"CMakeFiles/sentry_chassis_controller.dir/src/forward_kinematics_simple.cpp.o"
+"CMakeFiles/sentry_chassis_controller.dir/src/forward_kinematics_simple.cpp.o" \
+"CMakeFiles/sentry_chassis_controller.dir/src/joint_state_publisher.cpp.o"
 
 # External object files for target sentry_chassis_controller
 sentry_chassis_controller_EXTERNAL_OBJECTS =
@@ -108,23 +122,8 @@ sentry_chassis_controller_EXTERNAL_OBJECTS =
 /home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: CMakeFiles/sentry_chassis_controller.dir/src/sentry_chassis_controller.cpp.o
 /home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: CMakeFiles/sentry_chassis_controller.dir/src/forward_kinematics_jacobian.cpp.o
 /home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: CMakeFiles/sentry_chassis_controller.dir/src/forward_kinematics_simple.cpp.o
+/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: CMakeFiles/sentry_chassis_controller.dir/src/joint_state_publisher.cpp.o
 /home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: CMakeFiles/sentry_chassis_controller.dir/build.make
-/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /opt/ros/noetic/lib/libcontrol_toolbox.so
-/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /opt/ros/noetic/lib/librealtime_tools.so
-/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /opt/ros/noetic/lib/libdynamic_reconfigure_config_init_mutex.so
-/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /opt/ros/noetic/lib/libtf.so
-/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /opt/ros/noetic/lib/libtf2_ros.so
-/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /opt/ros/noetic/lib/libactionlib.so
-/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /opt/ros/noetic/lib/libmessage_filters.so
-/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /opt/ros/noetic/lib/libtf2.so
-/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /opt/ros/noetic/lib/libkdl_parser.so
-/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /usr/lib/liborocos-kdl.so
-/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /opt/ros/noetic/lib/liburdf.so
-/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /usr/lib/x86_64-linux-gnu/liburdfdom_sensor.so
-/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /usr/lib/x86_64-linux-gnu/liburdfdom_model_state.so
-/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /usr/lib/x86_64-linux-gnu/liburdfdom_model.so
-/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /usr/lib/x86_64-linux-gnu/liburdfdom_world.so
-/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /usr/lib/x86_64-linux-gnu/libtinyxml.so
 /home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /opt/ros/noetic/lib/libclass_loader.so
 /home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /usr/lib/x86_64-linux-gnu/libPocoFoundation.so
 /home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /usr/lib/x86_64-linux-gnu/libdl.so
@@ -133,7 +132,15 @@ sentry_chassis_controller_EXTERNAL_OBJECTS =
 /home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /usr/lib/x86_64-linux-gnu/libpython3.8.so
 /home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /usr/lib/x86_64-linux-gnu/libboost_program_options.so.1.71.0
 /home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /usr/lib/x86_64-linux-gnu/libtinyxml2.so
-/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /opt/ros/noetic/lib/librosconsole_bridge.so
+/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /opt/ros/noetic/lib/libcontrol_toolbox.so
+/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /usr/lib/x86_64-linux-gnu/libtinyxml.so
+/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /opt/ros/noetic/lib/librealtime_tools.so
+/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /opt/ros/noetic/lib/libdynamic_reconfigure_config_init_mutex.so
+/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /usr/lib/liborocos-kdl.so
+/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /usr/lib/liborocos-kdl.so
+/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /opt/ros/noetic/lib/libtf2_ros.so
+/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /opt/ros/noetic/lib/libactionlib.so
+/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /opt/ros/noetic/lib/libmessage_filters.so
 /home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /opt/ros/noetic/lib/libroscpp.so
 /home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /usr/lib/x86_64-linux-gnu/libpthread.so
 /home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /usr/lib/x86_64-linux-gnu/libboost_chrono.so.1.71.0
@@ -143,8 +150,9 @@ sentry_chassis_controller_EXTERNAL_OBJECTS =
 /home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /opt/ros/noetic/lib/librosconsole_backend_interface.so
 /home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /usr/lib/x86_64-linux-gnu/liblog4cxx.so
 /home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /usr/lib/x86_64-linux-gnu/libboost_regex.so.1.71.0
-/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /opt/ros/noetic/lib/libroscpp_serialization.so
 /home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /opt/ros/noetic/lib/libxmlrpcpp.so
+/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /opt/ros/noetic/lib/libtf2.so
+/home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /opt/ros/noetic/lib/libroscpp_serialization.so
 /home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /opt/ros/noetic/lib/librostime.so
 /home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /usr/lib/x86_64-linux-gnu/libboost_date_time.so.1.71.0
 /home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /opt/ros/noetic/lib/libcpp_common.so
@@ -152,7 +160,7 @@ sentry_chassis_controller_EXTERNAL_OBJECTS =
 /home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /usr/lib/x86_64-linux-gnu/libboost_thread.so.1.71.0
 /home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: /usr/lib/x86_64-linux-gnu/libconsole_bridge.so.0.4
 /home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so: CMakeFiles/sentry_chassis_controller.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/f/finalworks/build/sentry_chassis_controller/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX shared library /home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/f/finalworks/build/sentry_chassis_controller/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX shared library /home/f/finalworks/devel/.private/sentry_chassis_controller/lib/libsentry_chassis_controller.so"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/sentry_chassis_controller.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

@@ -1,7 +1,0 @@
-[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/ncalculate.cpp:[m[K In constructor ‘[01m[KSwerveKinematics::SwerveKinematics()[m[K’:
-[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/ncalculate.cpp:13:21:[m[K [01;31m[Kerror: [m[Kassignment of read-only member ‘[01m[KSwerveKinematics::wheel_diameter_[m[K’
-   13 |     [01;31m[Kwheel_diameter_ = 0.152[m[K;           // 轮子直径（米）- 重要：必须初始化！
-      |     [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
-make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:76：CMakeFiles/sentry_chassis_controller.dir/src/ncalculate.cpp.o] 错误 1
-make[1]: *** [CMakeFiles/Makefile2:269：CMakeFiles/sentry_chassis_controller.dir/all] 错误 2
-make: *** [Makefile:141：all] 错误 2

@@ -1,54 +1,48 @@
 \subsubsection usage Usage
 \verbatim
 <node name="sentry_chassis_controller" pkg="sentry_chassis_controller" type="sentry_chassis_controller">
-  <param name="lf_wheel_p" type="double" value="2.0" />
-  <param name="lf_wheel_i" type="double" value="0.1" />
+  <param name="lf_wheel_p" type="double" value="5.0" />
+  <param name="lf_wheel_i" type="double" value="0.2" />
   <param name="lf_wheel_d" type="double" value="0.0" />
   <param name="lf_wheel_i_max" type="double" value="0.0" />
   <param name="lf_wheel_i_min" type="double" value="0.0" />
-  <param name="rf_wheel_p" type="double" value="2.0" />
-  <param name="rf_wheel_i" type="double" value="0.1" />
+  <param name="rf_wheel_p" type="double" value="10.0" />
+  <param name="rf_wheel_i" type="double" value="5.0" />
   <param name="rf_wheel_d" type="double" value="0.0" />
   <param name="rf_wheel_i_max" type="double" value="0.0" />
   <param name="rf_wheel_i_min" type="double" value="0.0" />
-  <param name="lb_wheel_p" type="double" value="2.0" />
-  <param name="lb_wheel_i" type="double" value="0.1" />
+  <param name="lb_wheel_p" type="double" value="5.0" />
+  <param name="lb_wheel_i" type="double" value="0.2" />
   <param name="lb_wheel_d" type="double" value="0.0" />
   <param name="lb_wheel_i_max" type="double" value="0.0" />
   <param name="lb_wheel_i_min" type="double" value="0.0" />
-  <param name="rb_wheel_p" type="double" value="2.0" />
-  <param name="rb_wheel_i" type="double" value="0.1" />
+  <param name="rb_wheel_p" type="double" value="10.0" />
+  <param name="rb_wheel_i" type="double" value="5.0" />
   <param name="rb_wheel_d" type="double" value="0.0" />
   <param name="rb_wheel_i_max" type="double" value="0.0" />
   <param name="rb_wheel_i_min" type="double" value="0.0" />
   <param name="lf_pivot_p" type="double" value="1.0" />
-  <param name="lf_pivot_i" type="double" value="0.0" />
+  <param name="lf_pivot_i" type="double" value="0.1" />
   <param name="lf_pivot_d" type="double" value="0.0" />
   <param name="lf_pivot_i_max" type="double" value="0.0" />
   <param name="lf_pivot_i_min" type="double" value="0.0" />
   <param name="rf_pivot_p" type="double" value="1.0" />
-  <param name="rf_pivot_i" type="double" value="0.0" />
+  <param name="rf_pivot_i" type="double" value="0.1" />
   <param name="rf_pivot_d" type="double" value="0.0" />
   <param name="rf_pivot_i_max" type="double" value="0.0" />
   <param name="rf_pivot_i_min" type="double" value="0.0" />
   <param name="lb_pivot_p" type="double" value="1.0" />
-  <param name="lb_pivot_i" type="double" value="0.0" />
+  <param name="lb_pivot_i" type="double" value="0.1" />
   <param name="lb_pivot_d" type="double" value="0.0" />
   <param name="lb_pivot_i_max" type="double" value="0.0" />
   <param name="lb_pivot_i_min" type="double" value="0.0" />
   <param name="rb_pivot_p" type="double" value="1.0" />
-  <param name="rb_pivot_i" type="double" value="0.0" />
+  <param name="rb_pivot_i" type="double" value="0.1" />
   <param name="rb_pivot_d" type="double" value="0.0" />
   <param name="rb_pivot_i_max" type="double" value="0.0" />
   <param name="rb_pivot_i_min" type="double" value="0.0" />
-  <param name="wheel_track" type="double" value="0.362" />
-  <param name="wheel_base" type="double" value="0.362" />
-  <param name="wheel_radius" type="double" value="0.076" />
-  <param name="max_wheel_speed" type="double" value="10.0" />
-  <param name="max_steering_angle" type="double" value="3.14" />
-  <param name="use_global_frame" type="bool" value="False" />
-  <param name="enable_odometry" type="bool" value="True" />
-  <param name="forward_kinematics_mode" type="int" value="0" />
+  <param name="k1" type="double" value="0.01" />
+  <param name="k2" type="double" value="0.001" />
 </node>
 \endverbatim
 

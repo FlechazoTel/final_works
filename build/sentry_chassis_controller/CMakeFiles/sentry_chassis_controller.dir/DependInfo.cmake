@@ -6,6 +6,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 set(CMAKE_DEPENDS_CHECK_CXX
   "/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_jacobian.cpp" "/home/f/finalworks/build/sentry_chassis_controller/CMakeFiles/sentry_chassis_controller.dir/src/forward_kinematics_jacobian.cpp.o"
   "/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp" "/home/f/finalworks/build/sentry_chassis_controller/CMakeFiles/sentry_chassis_controller.dir/src/forward_kinematics_simple.cpp.o"
+  "/home/f/finalworks/src/sentry_chassis_controller/src/joint_state_publisher.cpp" "/home/f/finalworks/build/sentry_chassis_controller/CMakeFiles/sentry_chassis_controller.dir/src/joint_state_publisher.cpp.o"
   "/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp" "/home/f/finalworks/build/sentry_chassis_controller/CMakeFiles/sentry_chassis_controller.dir/src/sentry_chassis_controller.cpp.o"
   )
 set(CMAKE_CXX_COMPILER_ID "GNU")

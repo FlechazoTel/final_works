@@ -1,196 +1,28 @@
-[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/swerve_kinematics_node.cpp:[m[K In member function ‘[01m[Kvoid SwerveKinematicsNode::cmdVelCallback(const ConstPtr&)[m[K’:
-[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/swerve_kinematics_node.cpp:43:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kpivot_fl_pub_[m[K’ was not declared in this scope; did you mean ‘[01m[Kpivot_pubs_[m[K’?
-   43 |                 [01;31m[Kpivot_fl_pub_[m[K.publish(std_msgs::Float64(command.steering_angle));
-      |                 [01;31m[K^~~~~~~~~~~~~[m[K
-      |                 [32m[Kpivot_pubs_[m[K
-[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/swerve_kinematics_node.cpp:43:79:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kstd_msgs::Float64_<std::allocator<void> >::Float64_(const double&)[m[K’
-   43 |                 pivot_fl_pub_.publish(std_msgs::Float64(command.steering_angle[01;31m[K)[m[K);
-      |                                                                               [01;31m[K^[m[K
-In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/swerve_kinematics_node.cpp:3[m[K:
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:29:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd_msgs::Float64_<ContainerAllocator>::Float64_(const ContainerAllocator&) [with ContainerAllocator = std::allocator<void>][m[K’
-   29 |   [01;36m[KFloat64_[m[K(const ContainerAllocator& _alloc)
-      |   [01;36m[K^~~~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:29:38:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kconst double[m[K’ to ‘[01m[Kconst std::allocator<void>&[m[K’
-   29 |   Float64_([01;36m[Kconst ContainerAllocator& _alloc[m[K)
-      |            [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:26:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd_msgs::Float64_<ContainerAllocator>::Float64_() [with ContainerAllocator = std::allocator<void>][m[K’
-   26 |   [01;36m[KFloat64_[m[K()
-      |   [01;36m[K^~~~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:26:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr std_msgs::Float64_<std::allocator<void> >::Float64_(const std_msgs::Float64_<std::allocator<void> >&)[m[K’
-   22 | struct [01;36m[KFloat64_[m[K
-      |        [01;36m[K^~~~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kconst double[m[K’ to ‘[01m[Kconst std_msgs::Float64_<std::allocator<void> >&[m[K’
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr std_msgs::Float64_<std::allocator<void> >::Float64_(std_msgs::Float64_<std::allocator<void> >&&)[m[K’
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kconst double[m[K’ to ‘[01m[Kstd_msgs::Float64_<std::allocator<void> >&&[m[K’
-[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/swerve_kinematics_node.cpp:44:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kwheel_fl_pub_[m[K’ was not declared in this scope; did you mean ‘[01m[Kwheel_pubs_[m[K’?
-   44 |                 [01;31m[Kwheel_fl_pub_[m[K.publish(std_msgs::Float64(command.wheel_speed));
-      |                 [01;31m[K^~~~~~~~~~~~~[m[K
-      |                 [32m[Kwheel_pubs_[m[K
-[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/swerve_kinematics_node.cpp:44:76:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kstd_msgs::Float64_<std::allocator<void> >::Float64_(const double&)[m[K’
-   44 |                 wheel_fl_pub_.publish(std_msgs::Float64(command.wheel_speed[01;31m[K)[m[K);
-      |                                                                            [01;31m[K^[m[K
-In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/swerve_kinematics_node.cpp:3[m[K:
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:29:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd_msgs::Float64_<ContainerAllocator>::Float64_(const ContainerAllocator&) [with ContainerAllocator = std::allocator<void>][m[K’
-   29 |   [01;36m[KFloat64_[m[K(const ContainerAllocator& _alloc)
-      |   [01;36m[K^~~~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:29:38:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kconst double[m[K’ to ‘[01m[Kconst std::allocator<void>&[m[K’
-   29 |   Float64_([01;36m[Kconst ContainerAllocator& _alloc[m[K)
-      |            [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:26:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd_msgs::Float64_<ContainerAllocator>::Float64_() [with ContainerAllocator = std::allocator<void>][m[K’
-   26 |   [01;36m[KFloat64_[m[K()
-      |   [01;36m[K^~~~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:26:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr std_msgs::Float64_<std::allocator<void> >::Float64_(const std_msgs::Float64_<std::allocator<void> >&)[m[K’
-   22 | struct [01;36m[KFloat64_[m[K
-      |        [01;36m[K^~~~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kconst double[m[K’ to ‘[01m[Kconst std_msgs::Float64_<std::allocator<void> >&[m[K’
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr std_msgs::Float64_<std::allocator<void> >::Float64_(std_msgs::Float64_<std::allocator<void> >&&)[m[K’
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kconst double[m[K’ to ‘[01m[Kstd_msgs::Float64_<std::allocator<void> >&&[m[K’
-[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/swerve_kinematics_node.cpp:46:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kpivot_fr_pub_[m[K’ was not declared in this scope; did you mean ‘[01m[Kpivot_pubs_[m[K’?
-   46 |                 [01;31m[Kpivot_fr_pub_[m[K.publish(std_msgs::Float64(command.steering_angle));
-      |                 [01;31m[K^~~~~~~~~~~~~[m[K
-      |                 [32m[Kpivot_pubs_[m[K
-[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/swerve_kinematics_node.cpp:46:79:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kstd_msgs::Float64_<std::allocator<void> >::Float64_(const double&)[m[K’
-   46 |                 pivot_fr_pub_.publish(std_msgs::Float64(command.steering_angle[01;31m[K)[m[K);
-      |                                                                               [01;31m[K^[m[K
-In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/swerve_kinematics_node.cpp:3[m[K:
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:29:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd_msgs::Float64_<ContainerAllocator>::Float64_(const ContainerAllocator&) [with ContainerAllocator = std::allocator<void>][m[K’
-   29 |   [01;36m[KFloat64_[m[K(const ContainerAllocator& _alloc)
-      |   [01;36m[K^~~~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:29:38:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kconst double[m[K’ to ‘[01m[Kconst std::allocator<void>&[m[K’
-   29 |   Float64_([01;36m[Kconst ContainerAllocator& _alloc[m[K)
-      |            [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:26:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd_msgs::Float64_<ContainerAllocator>::Float64_() [with ContainerAllocator = std::allocator<void>][m[K’
-   26 |   [01;36m[KFloat64_[m[K()
-      |   [01;36m[K^~~~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:26:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr std_msgs::Float64_<std::allocator<void> >::Float64_(const std_msgs::Float64_<std::allocator<void> >&)[m[K’
-   22 | struct [01;36m[KFloat64_[m[K
-      |        [01;36m[K^~~~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kconst double[m[K’ to ‘[01m[Kconst std_msgs::Float64_<std::allocator<void> >&[m[K’
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr std_msgs::Float64_<std::allocator<void> >::Float64_(std_msgs::Float64_<std::allocator<void> >&&)[m[K’
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kconst double[m[K’ to ‘[01m[Kstd_msgs::Float64_<std::allocator<void> >&&[m[K’
-[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/swerve_kinematics_node.cpp:47:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kwheel_fr_pub_[m[K’ was not declared in this scope; did you mean ‘[01m[Kwheel_pubs_[m[K’?
-   47 |                 [01;31m[Kwheel_fr_pub_[m[K.publish(std_msgs::Float64(command.wheel_speed));
-      |                 [01;31m[K^~~~~~~~~~~~~[m[K
-      |                 [32m[Kwheel_pubs_[m[K
-[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/swerve_kinematics_node.cpp:47:76:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kstd_msgs::Float64_<std::allocator<void> >::Float64_(const double&)[m[K’
-   47 |                 wheel_fr_pub_.publish(std_msgs::Float64(command.wheel_speed[01;31m[K)[m[K);
-      |                                                                            [01;31m[K^[m[K
-In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/swerve_kinematics_node.cpp:3[m[K:
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:29:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd_msgs::Float64_<ContainerAllocator>::Float64_(const ContainerAllocator&) [with ContainerAllocator = std::allocator<void>][m[K’
-   29 |   [01;36m[KFloat64_[m[K(const ContainerAllocator& _alloc)
-      |   [01;36m[K^~~~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:29:38:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kconst double[m[K’ to ‘[01m[Kconst std::allocator<void>&[m[K’
-   29 |   Float64_([01;36m[Kconst ContainerAllocator& _alloc[m[K)
-      |            [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:26:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd_msgs::Float64_<ContainerAllocator>::Float64_() [with ContainerAllocator = std::allocator<void>][m[K’
-   26 |   [01;36m[KFloat64_[m[K()
-      |   [01;36m[K^~~~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:26:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr std_msgs::Float64_<std::allocator<void> >::Float64_(const std_msgs::Float64_<std::allocator<void> >&)[m[K’
-   22 | struct [01;36m[KFloat64_[m[K
-      |        [01;36m[K^~~~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kconst double[m[K’ to ‘[01m[Kconst std_msgs::Float64_<std::allocator<void> >&[m[K’
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr std_msgs::Float64_<std::allocator<void> >::Float64_(std_msgs::Float64_<std::allocator<void> >&&)[m[K’
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kconst double[m[K’ to ‘[01m[Kstd_msgs::Float64_<std::allocator<void> >&&[m[K’
-[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/swerve_kinematics_node.cpp:49:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kpivot_bl_pub_[m[K’ was not declared in this scope; did you mean ‘[01m[Kpivot_pubs_[m[K’?
-   49 |                 [01;31m[Kpivot_bl_pub_[m[K.publish(std_msgs::Float64(command.steering_angle));
-      |                 [01;31m[K^~~~~~~~~~~~~[m[K
-      |                 [32m[Kpivot_pubs_[m[K
-[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/swerve_kinematics_node.cpp:49:79:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kstd_msgs::Float64_<std::allocator<void> >::Float64_(const double&)[m[K’
-   49 |                 pivot_bl_pub_.publish(std_msgs::Float64(command.steering_angle[01;31m[K)[m[K);
-      |                                                                               [01;31m[K^[m[K
-In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/swerve_kinematics_node.cpp:3[m[K:
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:29:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd_msgs::Float64_<ContainerAllocator>::Float64_(const ContainerAllocator&) [with ContainerAllocator = std::allocator<void>][m[K’
-   29 |   [01;36m[KFloat64_[m[K(const ContainerAllocator& _alloc)
-      |   [01;36m[K^~~~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:29:38:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kconst double[m[K’ to ‘[01m[Kconst std::allocator<void>&[m[K’
-   29 |   Float64_([01;36m[Kconst ContainerAllocator& _alloc[m[K)
-      |            [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:26:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd_msgs::Float64_<ContainerAllocator>::Float64_() [with ContainerAllocator = std::allocator<void>][m[K’
-   26 |   [01;36m[KFloat64_[m[K()
-      |   [01;36m[K^~~~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:26:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr std_msgs::Float64_<std::allocator<void> >::Float64_(const std_msgs::Float64_<std::allocator<void> >&)[m[K’
-   22 | struct [01;36m[KFloat64_[m[K
-      |        [01;36m[K^~~~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kconst double[m[K’ to ‘[01m[Kconst std_msgs::Float64_<std::allocator<void> >&[m[K’
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr std_msgs::Float64_<std::allocator<void> >::Float64_(std_msgs::Float64_<std::allocator<void> >&&)[m[K’
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kconst double[m[K’ to ‘[01m[Kstd_msgs::Float64_<std::allocator<void> >&&[m[K’
-[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/swerve_kinematics_node.cpp:50:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kwheel_bl_pub_[m[K’ was not declared in this scope; did you mean ‘[01m[Kwheel_pubs_[m[K’?
-   50 |                 [01;31m[Kwheel_bl_pub_[m[K.publish(std_msgs::Float64(command.wheel_speed));
-      |                 [01;31m[K^~~~~~~~~~~~~[m[K
-      |                 [32m[Kwheel_pubs_[m[K
-[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/swerve_kinematics_node.cpp:50:76:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kstd_msgs::Float64_<std::allocator<void> >::Float64_(const double&)[m[K’
-   50 |                 wheel_bl_pub_.publish(std_msgs::Float64(command.wheel_speed[01;31m[K)[m[K);
-      |                                                                            [01;31m[K^[m[K
-In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/swerve_kinematics_node.cpp:3[m[K:
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:29:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd_msgs::Float64_<ContainerAllocator>::Float64_(const ContainerAllocator&) [with ContainerAllocator = std::allocator<void>][m[K’
-   29 |   [01;36m[KFloat64_[m[K(const ContainerAllocator& _alloc)
-      |   [01;36m[K^~~~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:29:38:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kconst double[m[K’ to ‘[01m[Kconst std::allocator<void>&[m[K’
-   29 |   Float64_([01;36m[Kconst ContainerAllocator& _alloc[m[K)
-      |            [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:26:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd_msgs::Float64_<ContainerAllocator>::Float64_() [with ContainerAllocator = std::allocator<void>][m[K’
-   26 |   [01;36m[KFloat64_[m[K()
-      |   [01;36m[K^~~~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:26:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr std_msgs::Float64_<std::allocator<void> >::Float64_(const std_msgs::Float64_<std::allocator<void> >&)[m[K’
-   22 | struct [01;36m[KFloat64_[m[K
-      |        [01;36m[K^~~~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kconst double[m[K’ to ‘[01m[Kconst std_msgs::Float64_<std::allocator<void> >&[m[K’
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr std_msgs::Float64_<std::allocator<void> >::Float64_(std_msgs::Float64_<std::allocator<void> >&&)[m[K’
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kconst double[m[K’ to ‘[01m[Kstd_msgs::Float64_<std::allocator<void> >&&[m[K’
-[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/swerve_kinematics_node.cpp:52:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kpivot_br_pub_[m[K’ was not declared in this scope; did you mean ‘[01m[Kpivot_pubs_[m[K’?
-   52 |                 [01;31m[Kpivot_br_pub_[m[K.publish(std_msgs::Float64(command.steering_angle));
-      |                 [01;31m[K^~~~~~~~~~~~~[m[K
-      |                 [32m[Kpivot_pubs_[m[K
-[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/swerve_kinematics_node.cpp:52:79:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kstd_msgs::Float64_<std::allocator<void> >::Float64_(const double&)[m[K’
-   52 |                 pivot_br_pub_.publish(std_msgs::Float64(command.steering_angle[01;31m[K)[m[K);
-      |                                                                               [01;31m[K^[m[K
-In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/swerve_kinematics_node.cpp:3[m[K:
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:29:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd_msgs::Float64_<ContainerAllocator>::Float64_(const ContainerAllocator&) [with ContainerAllocator = std::allocator<void>][m[K’
-   29 |   [01;36m[KFloat64_[m[K(const ContainerAllocator& _alloc)
-      |   [01;36m[K^~~~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:29:38:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kconst double[m[K’ to ‘[01m[Kconst std::allocator<void>&[m[K’
-   29 |   Float64_([01;36m[Kconst ContainerAllocator& _alloc[m[K)
-      |            [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:26:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd_msgs::Float64_<ContainerAllocator>::Float64_() [with ContainerAllocator = std::allocator<void>][m[K’
-   26 |   [01;36m[KFloat64_[m[K()
-      |   [01;36m[K^~~~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:26:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr std_msgs::Float64_<std::allocator<void> >::Float64_(const std_msgs::Float64_<std::allocator<void> >&)[m[K’
-   22 | struct [01;36m[KFloat64_[m[K
-      |        [01;36m[K^~~~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kconst double[m[K’ to ‘[01m[Kconst std_msgs::Float64_<std::allocator<void> >&[m[K’
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr std_msgs::Float64_<std::allocator<void> >::Float64_(std_msgs::Float64_<std::allocator<void> >&&)[m[K’
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kconst double[m[K’ to ‘[01m[Kstd_msgs::Float64_<std::allocator<void> >&&[m[K’
-[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/swerve_kinematics_node.cpp:53:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kwheel_br_pub_[m[K’ was not declared in this scope; did you mean ‘[01m[Kwheel_pubs_[m[K’?
-   53 |                 [01;31m[Kwheel_br_pub_[m[K.publish(std_msgs::Float64(command.wheel_speed));
-      |                 [01;31m[K^~~~~~~~~~~~~[m[K
-      |                 [32m[Kwheel_pubs_[m[K
-[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/swerve_kinematics_node.cpp:53:76:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kstd_msgs::Float64_<std::allocator<void> >::Float64_(const double&)[m[K’
-   53 |                 wheel_br_pub_.publish(std_msgs::Float64(command.wheel_speed[01;31m[K)[m[K);
-      |                                                                            [01;31m[K^[m[K
-In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/swerve_kinematics_node.cpp:3[m[K:
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:29:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd_msgs::Float64_<ContainerAllocator>::Float64_(const ContainerAllocator&) [with ContainerAllocator = std::allocator<void>][m[K’
-   29 |   [01;36m[KFloat64_[m[K(const ContainerAllocator& _alloc)
-      |   [01;36m[K^~~~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:29:38:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kconst double[m[K’ to ‘[01m[Kconst std::allocator<void>&[m[K’
-   29 |   Float64_([01;36m[Kconst ContainerAllocator& _alloc[m[K)
-      |            [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:26:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd_msgs::Float64_<ContainerAllocator>::Float64_() [with ContainerAllocator = std::allocator<void>][m[K’
-   26 |   [01;36m[KFloat64_[m[K()
-      |   [01;36m[K^~~~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:26:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr std_msgs::Float64_<std::allocator<void> >::Float64_(const std_msgs::Float64_<std::allocator<void> >&)[m[K’
-   22 | struct [01;36m[KFloat64_[m[K
-      |        [01;36m[K^~~~~~~~[m[K
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kconst double[m[K’ to ‘[01m[Kconst std_msgs::Float64_<std::allocator<void> >&[m[K’
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr std_msgs::Float64_<std::allocator<void> >::Float64_(std_msgs::Float64_<std::allocator<void> >&&)[m[K’
-[01m[K/opt/ros/noetic/include/std_msgs/Float64.h:22:8:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kconst double[m[K’ to ‘[01m[Kstd_msgs::Float64_<std::allocator<void> >&&[m[K’
-make[2]: *** [CMakeFiles/swerve_kinematics_node.dir/build.make:63：CMakeFiles/swerve_kinematics_node.dir/src/swerve_kinematics_node.cpp.o] 错误 1
-make[1]: *** [CMakeFiles/Makefile2:544：CMakeFiles/swerve_kinematics_node.dir/all] 错误 2
+In file included from [01m[K/opt/ros/noetic/include/class_loader/class_loader.hpp:47[m[K,
+                 from [01m[K/opt/ros/noetic/include/pluginlib/class_list_macros.hpp:40[m[K,
+                 from [01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:6[m[K,
+                 from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:1[m[K:
+[01m[K/opt/ros/noetic/include/class_loader/register_macro.hpp:53:3:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K}[m[K’ at end of input
+   53 |   [01;31m[K}[m[K  // namespace
+      |   [01;31m[K^[m[K
+[01m[K/opt/ros/noetic/include/class_loader/register_macro.hpp:56:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KCLASS_LOADER_REGISTER_CLASS_INTERNAL_WITH_MESSAGE[m[K’
+   56 |   [01;36m[KCLASS_LOADER_REGISTER_CLASS_INTERNAL_WITH_MESSAGE[m[K(Derived, Base, UniqueID, Message)
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/class_loader/register_macro.hpp:63:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KCLASS_LOADER_REGISTER_CLASS_INTERNAL_HOP1_WITH_MESSAGE[m[K’
+   63 |   [01;36m[KCLASS_LOADER_REGISTER_CLASS_INTERNAL_HOP1_WITH_MESSAGE[m[K(Derived, Base, __COUNTER__, Message)
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/class_loader/register_macro.hpp:70:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KCLASS_LOADER_REGISTER_CLASS_WITH_MESSAGE[m[K’
+   70 |   [01;36m[KCLASS_LOADER_REGISTER_CLASS_WITH_MESSAGE[m[K(Derived, Base, "")
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/pluginlib/class_list_macros.hpp:49:3:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KCLASS_LOADER_REGISTER_CLASS[m[K’
+   49 |   [01;36m[KCLASS_LOADER_REGISTER_CLASS[m[K(class_type, base_class_type)
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:633:1:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KPLUGINLIB_EXPORT_CLASS[m[K’
+  633 | [01;36m[KPLUGINLIB_EXPORT_CLASS[m[K(sentry_chassis_controller::SentryChassisController, controller_interface::ControllerBase)
+      | [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:7:37:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K{[m[K’
+    7 | namespace sentry_chassis_controller [01;36m[K{[m[K
+      |                                     [01;36m[K^[m[K
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:63：CMakeFiles/sentry_chassis_controller.dir/src/sentry_chassis_controller.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:381：CMakeFiles/sentry_chassis_controller.dir/all] 错误 2
 make: *** [Makefile:141：all] 错误 2

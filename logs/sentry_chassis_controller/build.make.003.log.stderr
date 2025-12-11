@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/home/f/finalworks/src/sentry_chassis_controller/cfg/SentryChassisController.cfg", line 80, in <module>
+    gen.add("use_global_frame", bool_t, 0, "使用全局坐标系模式", false)
+NameError: name 'false' is not defined
+make[2]: *** [CMakeFiles/sentry_chassis_controller_gencfg.dir/build.make:64：/home/f/finalworks/devel/.private/sentry_chassis_controller/include/sentry_chassis_controller/SentryChassisControllerConfig.h] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:2401：CMakeFiles/sentry_chassis_controller_gencfg.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2

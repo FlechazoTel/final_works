@@ -1,9 +1,0 @@
-[31m[1mCMake Error[0m at /home/f/finalworks/src/sentry_chassis_controller/CMakeLists.txt:10 (add_library):
-  add_library cannot create target "sentry_chassis_controller" because
-  another target with the same name already exists.  The existing target is a
-  shared library created in source directory
-  "/home/f/finalworks/src/sentry_chassis_controller".  See documentation for
-  policy CMP0002 for more details.
-
-
-make: *** [Makefile:1036：cmake_check_build_system] 错误 1

@@ -1,0 +1,329 @@
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_jacobian.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:123:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+  123 |   realtime_tools::RealtimeBuffer<hardware_interface::[01;31m[KPid[m[K> pid_lf_wheel_;
+      |                                                      [01;31m[K^~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:123:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:123:57:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  123 |   realtime_tools::RealtimeBuffer<hardware_interface::Pid[01;31m[K>[m[K pid_lf_wheel_;
+      |                                                         [01;31m[K^[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:124:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+  124 |   realtime_tools::RealtimeBuffer<hardware_interface::[01;31m[KPid[m[K> pid_rf_wheel_;
+      |                                                      [01;31m[K^~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:124:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:124:57:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  124 |   realtime_tools::RealtimeBuffer<hardware_interface::Pid[01;31m[K>[m[K pid_rf_wheel_;
+      |                                                         [01;31m[K^[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:125:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+  125 |   realtime_tools::RealtimeBuffer<hardware_interface::[01;31m[KPid[m[K> pid_lb_wheel_;
+      |                                                      [01;31m[K^~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:125:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:125:57:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  125 |   realtime_tools::RealtimeBuffer<hardware_interface::Pid[01;31m[K>[m[K pid_lb_wheel_;
+      |                                                         [01;31m[K^[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:126:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+  126 |   realtime_tools::RealtimeBuffer<hardware_interface::[01;31m[KPid[m[K> pid_rb_wheel_;
+      |                                                      [01;31m[K^~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:126:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:126:57:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  126 |   realtime_tools::RealtimeBuffer<hardware_interface::Pid[01;31m[K>[m[K pid_rb_wheel_;
+      |                                                         [01;31m[K^[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:127:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+  127 |   realtime_tools::RealtimeBuffer<hardware_interface::[01;31m[KPid[m[K> pid_lf_pivot_;
+      |                                                      [01;31m[K^~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:127:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:127:57:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  127 |   realtime_tools::RealtimeBuffer<hardware_interface::Pid[01;31m[K>[m[K pid_lf_pivot_;
+      |                                                         [01;31m[K^[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:128:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+  128 |   realtime_tools::RealtimeBuffer<hardware_interface::[01;31m[KPid[m[K> pid_rf_pivot_;
+      |                                                      [01;31m[K^~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:128:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:128:57:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  128 |   realtime_tools::RealtimeBuffer<hardware_interface::Pid[01;31m[K>[m[K pid_rf_pivot_;
+      |                                                         [01;31m[K^[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:129:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+  129 |   realtime_tools::RealtimeBuffer<hardware_interface::[01;31m[KPid[m[K> pid_lb_pivot_;
+      |                                                      [01;31m[K^~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:129:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:129:57:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  129 |   realtime_tools::RealtimeBuffer<hardware_interface::Pid[01;31m[K>[m[K pid_lb_pivot_;
+      |                                                         [01;31m[K^[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:130:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+  130 |   realtime_tools::RealtimeBuffer<hardware_interface::[01;31m[KPid[m[K> pid_rb_pivot_;
+      |                                                      [01;31m[K^~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:130:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:130:57:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  130 |   realtime_tools::RealtimeBuffer<hardware_interface::Pid[01;31m[K>[m[K pid_rb_pivot_;
+      |                                                         [01;31m[K^[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:123:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+  123 |   realtime_tools::RealtimeBuffer<hardware_interface::[01;31m[KPid[m[K> pid_lf_wheel_;
+      |                                                      [01;31m[K^~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:123:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:123:57:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  123 |   realtime_tools::RealtimeBuffer<hardware_interface::Pid[01;31m[K>[m[K pid_lf_wheel_;
+      |                                                         [01;31m[K^[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:124:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+  124 |   realtime_tools::RealtimeBuffer<hardware_interface::[01;31m[KPid[m[K> pid_rf_wheel_;
+      |                                                      [01;31m[K^~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:124:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:124:57:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  124 |   realtime_tools::RealtimeBuffer<hardware_interface::Pid[01;31m[K>[m[K pid_rf_wheel_;
+      |                                                         [01;31m[K^[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:125:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+  125 |   realtime_tools::RealtimeBuffer<hardware_interface::[01;31m[KPid[m[K> pid_lb_wheel_;
+      |                                                      [01;31m[K^~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:125:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:125:57:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  125 |   realtime_tools::RealtimeBuffer<hardware_interface::Pid[01;31m[K>[m[K pid_lb_wheel_;
+      |                                                         [01;31m[K^[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:126:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+  126 |   realtime_tools::RealtimeBuffer<hardware_interface::[01;31m[KPid[m[K> pid_rb_wheel_;
+      |                                                      [01;31m[K^~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:126:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:126:57:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  126 |   realtime_tools::RealtimeBuffer<hardware_interface::Pid[01;31m[K>[m[K pid_rb_wheel_;
+      |                                                         [01;31m[K^[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:127:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+  127 |   realtime_tools::RealtimeBuffer<hardware_interface::[01;31m[KPid[m[K> pid_lf_pivot_;
+      |                                                      [01;31m[K^~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:127:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:127:57:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  127 |   realtime_tools::RealtimeBuffer<hardware_interface::Pid[01;31m[K>[m[K pid_lf_pivot_;
+      |                                                         [01;31m[K^[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:128:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+  128 |   realtime_tools::RealtimeBuffer<hardware_interface::[01;31m[KPid[m[K> pid_rf_pivot_;
+      |                                                      [01;31m[K^~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:128:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:128:57:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  128 |   realtime_tools::RealtimeBuffer<hardware_interface::Pid[01;31m[K>[m[K pid_rf_pivot_;
+      |                                                         [01;31m[K^[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:129:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+  129 |   realtime_tools::RealtimeBuffer<hardware_interface::[01;31m[KPid[m[K> pid_lb_pivot_;
+      |                                                      [01;31m[K^~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:129:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:129:57:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  129 |   realtime_tools::RealtimeBuffer<hardware_interface::Pid[01;31m[K>[m[K pid_lb_pivot_;
+      |                                                         [01;31m[K^[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:130:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+  130 |   realtime_tools::RealtimeBuffer<hardware_interface::[01;31m[KPid[m[K> pid_rb_pivot_;
+      |                                                      [01;31m[K^~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:130:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:130:57:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  130 |   realtime_tools::RealtimeBuffer<hardware_interface::Pid[01;31m[K>[m[K pid_rb_pivot_;
+      |                                                         [01;31m[K^[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:123:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+  123 |   realtime_tools::RealtimeBuffer<hardware_interface::[01;31m[KPid[m[K> pid_lf_wheel_;
+      |                                                      [01;31m[K^~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:123:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:123:57:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  123 |   realtime_tools::RealtimeBuffer<hardware_interface::Pid[01;31m[K>[m[K pid_lf_wheel_;
+      |                                                         [01;31m[K^[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:124:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+  124 |   realtime_tools::RealtimeBuffer<hardware_interface::[01;31m[KPid[m[K> pid_rf_wheel_;
+      |                                                      [01;31m[K^~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:124:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:124:57:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  124 |   realtime_tools::RealtimeBuffer<hardware_interface::Pid[01;31m[K>[m[K pid_rf_wheel_;
+      |                                                         [01;31m[K^[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:125:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+  125 |   realtime_tools::RealtimeBuffer<hardware_interface::[01;31m[KPid[m[K> pid_lb_wheel_;
+      |                                                      [01;31m[K^~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:125:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:125:57:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  125 |   realtime_tools::RealtimeBuffer<hardware_interface::Pid[01;31m[K>[m[K pid_lb_wheel_;
+      |                                                         [01;31m[K^[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:126:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+  126 |   realtime_tools::RealtimeBuffer<hardware_interface::[01;31m[KPid[m[K> pid_rb_wheel_;
+      |                                                      [01;31m[K^~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:126:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:126:57:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  126 |   realtime_tools::RealtimeBuffer<hardware_interface::Pid[01;31m[K>[m[K pid_rb_wheel_;
+      |                                                         [01;31m[K^[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:127:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+  127 |   realtime_tools::RealtimeBuffer<hardware_interface::[01;31m[KPid[m[K> pid_lf_pivot_;
+      |                                                      [01;31m[K^~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:127:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:127:57:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  127 |   realtime_tools::RealtimeBuffer<hardware_interface::Pid[01;31m[K>[m[K pid_lf_pivot_;
+      |                                                         [01;31m[K^[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:128:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+  128 |   realtime_tools::RealtimeBuffer<hardware_interface::[01;31m[KPid[m[K> pid_rf_pivot_;
+      |                                                      [01;31m[K^~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:128:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:128:57:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  128 |   realtime_tools::RealtimeBuffer<hardware_interface::Pid[01;31m[K>[m[K pid_rf_pivot_;
+      |                                                         [01;31m[K^[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:129:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+  129 |   realtime_tools::RealtimeBuffer<hardware_interface::[01;31m[KPid[m[K> pid_lb_pivot_;
+      |                                                      [01;31m[K^~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:129:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:129:57:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  129 |   realtime_tools::RealtimeBuffer<hardware_interface::Pid[01;31m[K>[m[K pid_lb_pivot_;
+      |                                                         [01;31m[K^[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:130:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+  130 |   realtime_tools::RealtimeBuffer<hardware_interface::[01;31m[KPid[m[K> pid_rb_pivot_;
+      |                                                      [01;31m[K^~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:130:54:[m[K [01;31m[Kerror: [m[K‘[01m[KPid[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:130:57:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  130 |   realtime_tools::RealtimeBuffer<hardware_interface::Pid[01;31m[K>[m[K pid_rb_pivot_;
+      |                                                         [01;31m[K^[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K In member function ‘[01m[Kvirtual bool sentry_chassis_controller::SentryChassisController::init(hardware_interface::EffortJointInterface*, ros::NodeHandle&, ros::NodeHandle&)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:94:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kinitial_pivot_angles_[m[K’ was not declared in this scope; did you mean ‘[01m[Kdesired_pivot_angles_[m[K’?
+   94 |     [01;31m[Kinitial_pivot_angles_[m[K[0] = controller_nh.param("left_front_pivot_joint/offset", 2.340);  // 左前轮初始角度
+      |     [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+      |     [32m[Kdesired_pivot_angles_[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K In member function ‘[01m[Kvirtual void sentry_chassis_controller::SentryChassisController::update(const ros::Time&, const ros::Duration&)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:147:58:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[KcomputeCommand[m[K’ in ‘[01m[K((sentry_chassis_controller::SentryChassisController*)this)->sentry_chassis_controller::SentryChassisController::pid_lf_wheel_[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+  147 |         front_left_wheel_joint_.setCommand(pid_lf_wheel_.[01;31m[KcomputeCommand[m[K(
+      |                                                          [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:149:59:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[KcomputeCommand[m[K’ in ‘[01m[K((sentry_chassis_controller::SentryChassisController*)this)->sentry_chassis_controller::SentryChassisController::pid_rf_wheel_[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+  149 |         front_right_wheel_joint_.setCommand(pid_rf_wheel_.[01;31m[KcomputeCommand[m[K(
+      |                                                           [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:151:57:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[KcomputeCommand[m[K’ in ‘[01m[K((sentry_chassis_controller::SentryChassisController*)this)->sentry_chassis_controller::SentryChassisController::pid_lb_wheel_[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+  151 |         back_left_wheel_joint_.setCommand(pid_lb_wheel_.[01;31m[KcomputeCommand[m[K(
+      |                                                         [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:153:58:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[KcomputeCommand[m[K’ in ‘[01m[K((sentry_chassis_controller::SentryChassisController*)this)->sentry_chassis_controller::SentryChassisController::pid_rb_wheel_[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+  153 |         back_right_wheel_joint_.setCommand(pid_rb_wheel_.[01;31m[KcomputeCommand[m[K(
+      |                                                          [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:157:58:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[KcomputeCommand[m[K’ in ‘[01m[K((sentry_chassis_controller::SentryChassisController*)this)->sentry_chassis_controller::SentryChassisController::pid_lf_pivot_[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+  157 |         front_left_pivot_joint_.setCommand(pid_lf_pivot_.[01;31m[KcomputeCommand[m[K(
+      |                                                          [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:159:59:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[KcomputeCommand[m[K’ in ‘[01m[K((sentry_chassis_controller::SentryChassisController*)this)->sentry_chassis_controller::SentryChassisController::pid_rf_pivot_[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+  159 |         front_right_pivot_joint_.setCommand(pid_rf_pivot_.[01;31m[KcomputeCommand[m[K(
+      |                                                           [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:161:57:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[KcomputeCommand[m[K’ in ‘[01m[K((sentry_chassis_controller::SentryChassisController*)this)->sentry_chassis_controller::SentryChassisController::pid_lb_pivot_[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+  161 |         back_left_pivot_joint_.setCommand(pid_lb_pivot_.[01;31m[KcomputeCommand[m[K(
+      |                                                         [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:163:58:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[KcomputeCommand[m[K’ in ‘[01m[K((sentry_chassis_controller::SentryChassisController*)this)->sentry_chassis_controller::SentryChassisController::pid_rb_pivot_[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+  163 |         back_right_pivot_joint_.setCommand(pid_rb_pivot_.[01;31m[KcomputeCommand[m[K(
+      |                                                          [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:220:13:[m[K [01;31m[Kerror: [m[K‘[01m[KapplyOptimalSelfLock[m[K’ was not declared in this scope; did you mean ‘[01m[KapplySelfLock[m[K’?
+  220 |             [01;31m[KapplyOptimalSelfLock[m[K();
+      |             [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+      |             [32m[KapplySelfLock[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:249:54:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[KcomputeCommand[m[K’ in ‘[01m[K((sentry_chassis_controller::SentryChassisController*)this)->sentry_chassis_controller::SentryChassisController::pid_lf_wheel_[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+  249 |     front_left_wheel_joint_.setCommand(pid_lf_wheel_.[01;31m[KcomputeCommand[m[K(
+      |                                                      [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:251:55:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[KcomputeCommand[m[K’ in ‘[01m[K((sentry_chassis_controller::SentryChassisController*)this)->sentry_chassis_controller::SentryChassisController::pid_rf_wheel_[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+  251 |     front_right_wheel_joint_.setCommand(pid_rf_wheel_.[01;31m[KcomputeCommand[m[K(
+      |                                                       [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:253:53:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[KcomputeCommand[m[K’ in ‘[01m[K((sentry_chassis_controller::SentryChassisController*)this)->sentry_chassis_controller::SentryChassisController::pid_lb_wheel_[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+  253 |     back_left_wheel_joint_.setCommand(pid_lb_wheel_.[01;31m[KcomputeCommand[m[K(
+      |                                                     [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:255:54:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[KcomputeCommand[m[K’ in ‘[01m[K((sentry_chassis_controller::SentryChassisController*)this)->sentry_chassis_controller::SentryChassisController::pid_rb_wheel_[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+  255 |     back_right_wheel_joint_.setCommand(pid_rb_wheel_.[01;31m[KcomputeCommand[m[K(
+      |                                                      [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:259:54:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[KcomputeCommand[m[K’ in ‘[01m[K((sentry_chassis_controller::SentryChassisController*)this)->sentry_chassis_controller::SentryChassisController::pid_lf_pivot_[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+  259 |     front_left_pivot_joint_.setCommand(pid_lf_pivot_.[01;31m[KcomputeCommand[m[K(
+      |                                                      [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:261:55:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[KcomputeCommand[m[K’ in ‘[01m[K((sentry_chassis_controller::SentryChassisController*)this)->sentry_chassis_controller::SentryChassisController::pid_rf_pivot_[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+  261 |     front_right_pivot_joint_.setCommand(pid_rf_pivot_.[01;31m[KcomputeCommand[m[K(
+      |                                                       [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:263:53:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[KcomputeCommand[m[K’ in ‘[01m[K((sentry_chassis_controller::SentryChassisController*)this)->sentry_chassis_controller::SentryChassisController::pid_lb_pivot_[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+  263 |     back_left_pivot_joint_.setCommand(pid_lb_pivot_.[01;31m[KcomputeCommand[m[K(
+      |                                                     [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:265:50:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[KcomputeCommand[m[K’ in ‘[01m[K((sentry_chassis_controller::SentryChassisController*)this)->sentry_chassis_controller::SentryChassisController::pid_rb_pivot_[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+  265 | back_right_pivot_joint_.setCommand(pid_rb_pivot_.[01;31m[KcomputeCommand[m[K(
+      |                                                  [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K In member function ‘[01m[Kvoid sentry_chassis_controller::SentryChassisController::cmdVelCallback(const ConstPtr&)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:343:25:[m[K [01;31m[Kerror: [m[K‘[01m[KtransformVelocityToBaseFrame[m[K’ was not declared in this scope
+  343 |     transformed_twist = [01;31m[KtransformVelocityToBaseFrame[m[K(global_twist_cmd);
+      |                         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:349:1:[m[K [01;31m[Kerror: [m[K‘[01m[KapplyAccelerationLimits[m[K’ was not declared in this scope
+  349 | [01;31m[KapplyAccelerationLimits[m[K(twist_cmd, period);
+      | [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K At global scope:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:363:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid sentry_chassis_controller::SentryChassisController::applyAccelerationLimits(geometry_msgs::Twist&, const ros::Duration&)[m[K’
+  363 | void [01;31m[KSentryChassisController[m[K::applyAccelerationLimits(geometry_msgs::Twist& cmd_vel, const ros::Duration& period) {
+      |      [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:363:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid sentry_chassis_controller::SentryChassisController::applyAccelerationLimits(geometry_msgs::Twist&, const ros::Duration&)[m[K’
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:60:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass sentry_chassis_controller::SentryChassisController[m[K’ defined here
+   60 | class [01;36m[KSentryChassisController[m[K : public controller_interface::Controller<hardware_interface::EffortJointInterface> {
+      |       [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:487:22:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kgeometry_msgs::Twist sentry_chassis_controller::SentryChassisController::transformVelocityToBaseFrame(const Twist&)[m[K’
+  487 | geometry_msgs::Twist [01;31m[KSentryChassisController[m[K::transformVelocityToBaseFrame(const geometry_msgs::Twist& twist) {
+      |                      [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:487:22:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kgeometry_msgs::Twist sentry_chassis_controller::SentryChassisController::transformVelocityToBaseFrame(const Twist&)[m[K’
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:60:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass sentry_chassis_controller::SentryChassisController[m[K’ defined here
+   60 | class [01;36m[KSentryChassisController[m[K : public controller_interface::Controller<hardware_interface::EffortJointInterface> {
+      |       [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K In member function ‘[01m[Kvoid sentry_chassis_controller::SentryChassisController::dynamicReconfigureCallback(sentry_chassis_controller::SentryChassisControllerConfig&, uint32_t)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:634:17:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[KsetGains[m[K’ in ‘[01m[K((sentry_chassis_controller::SentryChassisController*)this)->sentry_chassis_controller::SentryChassisController::pid_lf_wheel_[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+  634 |   pid_lf_wheel_.[01;31m[KsetGains[m[K(config.lf_wheel_p, config.lf_wheel_i, config.lf_wheel_d, config.lf_wheel_i_max, config.lf_wheel_i_min);
+      |                 [01;31m[K^~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:635:17:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[KsetGains[m[K’ in ‘[01m[K((sentry_chassis_controller::SentryChassisController*)this)->sentry_chassis_controller::SentryChassisController::pid_rf_wheel_[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+  635 |   pid_rf_wheel_.[01;31m[KsetGains[m[K(config.rf_wheel_p, config.rf_wheel_i, config.rf_wheel_d, config.rf_wheel_i_max, config.rf_wheel_i_min);
+      |                 [01;31m[K^~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:636:17:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[KsetGains[m[K’ in ‘[01m[K((sentry_chassis_controller::SentryChassisController*)this)->sentry_chassis_controller::SentryChassisController::pid_lb_wheel_[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+  636 |   pid_lb_wheel_.[01;31m[KsetGains[m[K(config.lb_wheel_p, config.lb_wheel_i, config.lb_wheel_d, config.lb_wheel_i_max, config.lb_wheel_i_min);
+      |                 [01;31m[K^~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:637:17:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[KsetGains[m[K’ in ‘[01m[K((sentry_chassis_controller::SentryChassisController*)this)->sentry_chassis_controller::SentryChassisController::pid_rb_wheel_[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+  637 |   pid_rb_wheel_.[01;31m[KsetGains[m[K(config.rb_wheel_p, config.rb_wheel_i, config.rb_wheel_d, config.rb_wheel_i_max, config.rb_wheel_i_min);
+      |                 [01;31m[K^~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:640:17:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[KsetGains[m[K’ in ‘[01m[K((sentry_chassis_controller::SentryChassisController*)this)->sentry_chassis_controller::SentryChassisController::pid_lf_pivot_[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+  640 |   pid_lf_pivot_.[01;31m[KsetGains[m[K(config.lf_pivot_p, config.lf_pivot_i, config.lf_pivot_d, config.lf_pivot_i_max, config.lf_pivot_i_min);
+      |                 [01;31m[K^~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:641:17:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[KsetGains[m[K’ in ‘[01m[K((sentry_chassis_controller::SentryChassisController*)this)->sentry_chassis_controller::SentryChassisController::pid_rf_pivot_[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+  641 |   pid_rf_pivot_.[01;31m[KsetGains[m[K(config.rf_pivot_p, config.rf_pivot_i, config.rf_pivot_d, config.rf_pivot_i_max, config.rf_pivot_i_min);
+      |                 [01;31m[K^~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:642:17:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[KsetGains[m[K’ in ‘[01m[K((sentry_chassis_controller::SentryChassisController*)this)->sentry_chassis_controller::SentryChassisController::pid_lb_pivot_[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+  642 |   pid_lb_pivot_.[01;31m[KsetGains[m[K(config.lb_pivot_p, config.lb_pivot_i, config.lb_pivot_d, config.lb_pivot_i_max, config.lb_pivot_i_min);
+      |                 [01;31m[K^~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:643:17:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[KsetGains[m[K’ in ‘[01m[K((sentry_chassis_controller::SentryChassisController*)this)->sentry_chassis_controller::SentryChassisController::pid_rb_pivot_[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+  643 |   pid_rb_pivot_.[01;31m[KsetGains[m[K(config.rb_pivot_p, config.rb_pivot_i, config.rb_pivot_d, config.rb_pivot_i_max, config.rb_pivot_i_min);
+      |                 [01;31m[K^~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K In member function ‘[01m[Ksentry_chassis_controller::SentryChassisController::TorqueScalingResult sentry_chassis_controller::SentryChassisController::limitTorque(const std::vector<double>&, const std::vector<double>&)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:784:17:[m[K [01;31m[Kerror: [m[K‘[01m[KscaleTorque[m[K’ was not declared in this scope
+  784 |         return {[01;31m[KscaleTorque[m[K(tau_cmd, k_linear), k_linear}; // 返回调整后的扭矩和缩放系数
+      |                 [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:784:57:[m[K [01;31m[Kerror: [m[Kcould not convert ‘[01m[K{<expression error>, k_linear}[m[K’ from ‘[01m[K<brace-enclosed initializer list>[m[K’ to ‘[01m[Ksentry_chassis_controller::SentryChassisController::TorqueScalingResult[m[K’
+  784 |         return {scaleTorque(tau_cmd, k_linear), k_linear[01;31m[K}[m[K; // 返回调整后的扭矩和缩放系数
+      |                                                         [01;31m[K^[m[K
+      |                                                         [01;31m[K|[m[K
+      |                                                         [01;31m[K<brace-enclosed initializer list>[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:799:13:[m[K [01;31m[Kerror: [m[K‘[01m[KscaleTorque[m[K’ was not declared in this scope
+  799 |     return {[01;31m[KscaleTorque[m[K(tau_cmd, k), k};
+      |             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:799:39:[m[K [01;31m[Kerror: [m[Kcould not convert ‘[01m[K{<expression error>, k}[m[K’ from ‘[01m[K<brace-enclosed initializer list>[m[K’ to ‘[01m[Ksentry_chassis_controller::SentryChassisController::TorqueScalingResult[m[K’
+  799 |     return {scaleTorque(tau_cmd, k), k[01;31m[K}[m[K;
+      |                                       [01;31m[K^[m[K
+      |                                       [01;31m[K|[m[K
+      |                                       [01;31m[K<brace-enclosed initializer list>[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K At global scope:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:802:21:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kstd::vector<double> sentry_chassis_controller::SentryChassisController::scaleTorque(const std::vector<double>&, double)[m[K’
+  802 | std::vector<double> [01;31m[KSentryChassisController[m[K::scaleTorque(const std::vector<double>& tau_cmd, double k) {
+      |                     [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:802:21:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kstd::vector<double> sentry_chassis_controller::SentryChassisController::scaleTorque(const std::vector<double>&, double)[m[K’
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:60:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass sentry_chassis_controller::SentryChassisController[m[K’ defined here
+   60 | class [01;36m[KSentryChassisController[m[K : public controller_interface::Controller<hardware_interface::EffortJointInterface> {
+      |       [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:810:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid sentry_chassis_controller::SentryChassisController::printPowerStatus()[m[K’
+  810 | void [01;31m[KSentryChassisController[m[K::printPowerStatus() {
+      |      [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:810:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid sentry_chassis_controller::SentryChassisController::printPowerStatus()[m[K’
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:60:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass sentry_chassis_controller::SentryChassisController[m[K’ defined here
+   60 | class [01;36m[KSentryChassisController[m[K : public controller_interface::Controller<hardware_interface::EffortJointInterface> {
+      |       [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:896:26:[m[K [01;31m[Kerror: [m[K‘[01m[KOptimalLockConfiguration[m[K’ in ‘[01m[Kclass sentry_chassis_controller::SentryChassisController[m[K’ does not name a type
+  896 | SentryChassisController::[01;31m[KOptimalLockConfiguration[m[K SentryChassisController::computeOptimalLockAnglesGA() {
+      |                          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:1056:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid sentry_chassis_controller::SentryChassisController::applyOptimalSelfLock()[m[K’
+ 1056 | void [01;31m[KSentryChassisController[m[K::applyOptimalSelfLock() {
+      |      [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:1056:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid sentry_chassis_controller::SentryChassisController::applyOptimalSelfLock()[m[K’
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:60:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass sentry_chassis_controller::SentryChassisController[m[K’ defined here
+   60 | class [01;36m[KSentryChassisController[m[K : public controller_interface::Controller<hardware_interface::EffortJointInterface> {
+      |       [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:89：CMakeFiles/sentry_chassis_controller.dir/src/forward_kinematics_simple.cpp.o] 错误 1
+make[2]: *** 正在等待未完成的任务....
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:63：CMakeFiles/sentry_chassis_controller.dir/src/sentry_chassis_controller.cpp.o] 错误 1
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:76：CMakeFiles/sentry_chassis_controller.dir/src/forward_kinematics_jacobian.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:357：CMakeFiles/sentry_chassis_controller.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2

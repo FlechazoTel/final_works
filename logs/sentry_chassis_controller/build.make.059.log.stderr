@@ -1,0 +1,167 @@
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:110:26:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kgeometry_msgs::Twist sentry_chassis_controller::SentryChassisController::last_cmd_vel_[m[K’
+  110 |     geometry_msgs::Twist [01;31m[Klast_cmd_vel_[m[K;
+      |                          [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:98:26:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kgeometry_msgs::Twist sentry_chassis_controller::SentryChassisController::last_cmd_vel_[m[K’
+   98 |     geometry_msgs::Twist [01;36m[Klast_cmd_vel_[m[K;
+      |                          [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:111:15:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kros::Time sentry_chassis_controller::SentryChassisController::last_cmd_time_[m[K’
+  111 |     ros::Time [01;31m[Klast_cmd_time_[m[K;
+      |               [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:99:15:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kros::Time sentry_chassis_controller::SentryChassisController::last_cmd_time_[m[K’
+   99 |     ros::Time [01;36m[Klast_cmd_time_[m[K;
+      |               [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:114:10:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kbool sentry_chassis_controller::SentryChassisController::use_global_frame_[m[K’
+  114 |     bool [01;31m[Kuse_global_frame_[m[K;
+      |          [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:90:10:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kbool sentry_chassis_controller::SentryChassisController::use_global_frame_[m[K’
+   90 |     bool [01;36m[Kuse_global_frame_[m[K;
+      |          [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:115:10:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kbool sentry_chassis_controller::SentryChassisController::enable_odometry_[m[K’
+  115 |     bool [01;31m[Kenable_odometry_[m[K;
+      |          [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:91:10:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kbool sentry_chassis_controller::SentryChassisController::enable_odometry_[m[K’
+   91 |     bool [01;36m[Kenable_odometry_[m[K;
+      |          [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:116:10:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kbool sentry_chassis_controller::SentryChassisController::enable_self_lock_[m[K’
+  116 |     bool [01;31m[Kenable_self_lock_[m[K;
+      |          [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:92:10:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kbool sentry_chassis_controller::SentryChassisController::enable_self_lock_[m[K’
+   92 |     bool [01;36m[Kenable_self_lock_[m[K;  // 是否启用自锁
+      |          [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_jacobian.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:110:26:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kgeometry_msgs::Twist sentry_chassis_controller::SentryChassisController::last_cmd_vel_[m[K’
+  110 |     geometry_msgs::Twist [01;31m[Klast_cmd_vel_[m[K;
+      |                          [01;31m[K^~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:110:26:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kgeometry_msgs::Twist sentry_chassis_controller::SentryChassisController::last_cmd_vel_[m[K’
+  110 |     geometry_msgs::Twist [01;31m[Klast_cmd_vel_[m[K;
+      |                          [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:98:26:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kgeometry_msgs::Twist sentry_chassis_controller::SentryChassisController::last_cmd_vel_[m[K’
+   98 |     geometry_msgs::Twist [01;36m[Klast_cmd_vel_[m[K;
+      |                          [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:98:26:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kgeometry_msgs::Twist sentry_chassis_controller::SentryChassisController::last_cmd_vel_[m[K’
+   98 |     geometry_msgs::Twist [01;36m[Klast_cmd_vel_[m[K;
+      |                          [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:111:15:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kros::Time sentry_chassis_controller::SentryChassisController::last_cmd_time_[m[K’
+  111 |     ros::Time [01;31m[Klast_cmd_time_[m[K;
+      |               [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:111:15:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kros::Time sentry_chassis_controller::SentryChassisController::last_cmd_time_[m[K’
+  111 |     ros::Time [01;31m[Klast_cmd_time_[m[K;
+      |               [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:99:15:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kros::Time sentry_chassis_controller::SentryChassisController::last_cmd_time_[m[K’
+   99 |     ros::Time [01;36m[Klast_cmd_time_[m[K;
+      |               [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:99:15:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kros::Time sentry_chassis_controller::SentryChassisController::last_cmd_time_[m[K’
+   99 |     ros::Time [01;36m[Klast_cmd_time_[m[K;
+      |               [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:114:10:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kbool sentry_chassis_controller::SentryChassisController::use_global_frame_[m[K’
+  114 |     bool [01;31m[Kuse_global_frame_[m[K;
+      |          [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:114:10:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kbool sentry_chassis_controller::SentryChassisController::use_global_frame_[m[K’
+  114 |     bool [01;31m[Kuse_global_frame_[m[K;
+      |          [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:90:10:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kbool sentry_chassis_controller::SentryChassisController::use_global_frame_[m[K’
+   90 |     bool [01;36m[Kuse_global_frame_[m[K;
+      |          [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:90:10:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kbool sentry_chassis_controller::SentryChassisController::use_global_frame_[m[K’
+   90 |     bool [01;36m[Kuse_global_frame_[m[K;
+      |          [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:115:10:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kbool sentry_chassis_controller::SentryChassisController::enable_odometry_[m[K’
+  115 |     bool [01;31m[Kenable_odometry_[m[K;
+      |          [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:115:10:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kbool sentry_chassis_controller::SentryChassisController::enable_odometry_[m[K’
+  115 |     bool [01;31m[Kenable_odometry_[m[K;
+      |          [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:91:10:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kbool sentry_chassis_controller::SentryChassisController::enable_odometry_[m[K’
+   91 |     bool [01;36m[Kenable_odometry_[m[K;
+      |          [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:91:10:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kbool sentry_chassis_controller::SentryChassisController::enable_odometry_[m[K’
+   91 |     bool [01;36m[Kenable_odometry_[m[K;
+      |          [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:116:10:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kbool sentry_chassis_controller::SentryChassisController::enable_self_lock_[m[K’
+  116 |     bool [01;31m[Kenable_self_lock_[m[K;
+      |          [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:116:10:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kbool sentry_chassis_controller::SentryChassisController::enable_self_lock_[m[K’
+  116 |     bool [01;31m[Kenable_self_lock_[m[K;
+      |          [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:92:10:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kbool sentry_chassis_controller::SentryChassisController::enable_self_lock_[m[K’
+   92 |     bool [01;36m[Kenable_self_lock_[m[K;  // 是否启用自锁
+      |          [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:92:10:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kbool sentry_chassis_controller::SentryChassisController::enable_self_lock_[m[K’
+   92 |     bool [01;36m[Kenable_self_lock_[m[K;  // 是否启用自锁
+      |          [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K In member function ‘[01m[Kvirtual void sentry_chassis_controller::SentryChassisController::update(const ros::Time&, const ros::Duration&)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:153:9:[m[K [01;31m[Kerror: [m[K‘[01m[KapplySelfLock[m[K’ was not declared in this scope
+  153 |         [01;31m[KapplySelfLock[m[K();
+      |         [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:176:5:[m[K [01;31m[Kerror: [m[K‘[01m[KapplyPowerLimits[m[K’ was not declared in this scope
+  176 |     [01;31m[KapplyPowerLimits[m[K(omega_real, tau_cmd);
+      |     [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K At global scope:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:282:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid sentry_chassis_controller::SentryChassisController::applySelfLock()[m[K’
+  282 | void [01;31m[KSentryChassisController[m[K::applySelfLock() {
+      |      [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:282:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid sentry_chassis_controller::SentryChassisController::applySelfLock()[m[K’
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:31:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass sentry_chassis_controller::SentryChassisController[m[K’ defined here
+   31 | class [01;36m[KSentryChassisController[m[K : public controller_interface::Controller<hardware_interface::EffortJointInterface> {
+      |       [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:637:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid sentry_chassis_controller::SentryChassisController::applyPowerLimits(const std::vector<double>&, const std::vector<double>&)[m[K’
+  637 | void [01;31m[KSentryChassisController[m[K::applyPowerLimits(const std::vector<double>& omega_real, const std::vector<double>& tau_cmd) {
+      |      [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:637:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid sentry_chassis_controller::SentryChassisController::applyPowerLimits(const std::vector<double>&, const std::vector<double>&)[m[K’
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:31:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass sentry_chassis_controller::SentryChassisController[m[K’ defined here
+   31 | class [01;36m[KSentryChassisController[m[K : public controller_interface::Controller<hardware_interface::EffortJointInterface> {
+      |       [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:667:26:[m[K [01;31m[Kerror: [m[K‘[01m[KTorqueScalingResult[m[K’ in ‘[01m[Kclass sentry_chassis_controller::SentryChassisController[m[K’ does not name a type
+  667 | SentryChassisController::[01;31m[KTorqueScalingResult[m[K SentryChassisController::limitTorque(
+      |                          [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:723:21:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kstd::vector<double> sentry_chassis_controller::SentryChassisController::scaleTorque(const std::vector<double>&, double)[m[K’
+  723 | std::vector<double> [01;31m[KSentryChassisController[m[K::scaleTorque(const std::vector<double>& tau_cmd, double k) {
+      |                     [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:723:21:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kstd::vector<double> sentry_chassis_controller::SentryChassisController::scaleTorque(const std::vector<double>&, double)[m[K’
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:31:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass sentry_chassis_controller::SentryChassisController[m[K’ defined here
+   31 | class [01;36m[KSentryChassisController[m[K : public controller_interface::Controller<hardware_interface::EffortJointInterface> {
+      |       [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:731:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid sentry_chassis_controller::SentryChassisController::printPowerStatus()[m[K’
+  731 | void [01;31m[KSentryChassisController[m[K::printPowerStatus() {
+      |      [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:731:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid sentry_chassis_controller::SentryChassisController::printPowerStatus()[m[K’
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:31:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass sentry_chassis_controller::SentryChassisController[m[K’ defined here
+   31 | class [01;36m[KSentryChassisController[m[K : public controller_interface::Controller<hardware_interface::EffortJointInterface> {
+      |       [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:775:6:[m[K [01;31m[Kerror: [m[K‘[01m[KSentryChassisController[m[K’ has not been declared
+  775 | void [01;31m[KSentryChassisController[m[K::cmdVelCallback(const geometry_msgs::Twist::ConstPtr& msg) {
+      |      [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K In function ‘[01m[Kvoid cmdVelCallback(const ConstPtr&)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:777:3:[m[K [01;31m[Kerror: [m[K‘[01m[Klast_cmd_vel_[m[K’ was not declared in this scope
+  777 |   [01;31m[Klast_cmd_vel_[m[K = *msg;
+      |   [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:778:3:[m[K [01;31m[Kerror: [m[K‘[01m[Klast_cmd_time_[m[K’ was not declared in this scope
+  778 |   [01;31m[Klast_cmd_time_[m[K = ros::Time::now();
+      |   [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:781:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kenable_rotate_translate_mode_[m[K’ was not declared in this scope
+  781 |   if ([01;31m[Kenable_rotate_translate_mode_[m[K) {
+      |       [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:791:3:[m[K [01;31m[Kerror: [m[K‘[01m[KapplyAccelerationLimits[m[K’ was not declared in this scope
+  791 |   [01;31m[KapplyAccelerationLimits[m[K(cmd_vel, period);
+      |   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:794:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kuse_global_frame_[m[K’ was not declared in this scope
+  794 |   if ([01;31m[Kuse_global_frame_[m[K) {
+      |       [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:796:5:[m[K [01;31m[Kerror: [m[K‘[01m[KinverseKinematics[m[K’ was not declared in this scope
+  796 |     [01;31m[KinverseKinematics[m[K(cmd_vel.linear.x, cmd_vel.linear.y, cmd_vel.angular.z,
+      |     [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:800:5:[m[K [01;31m[Kerror: [m[K‘[01m[KinverseKinematics[m[K’ was not declared in this scope
+  800 |     [01;31m[KinverseKinematics[m[K(cmd_vel.linear.x, cmd_vel.linear.y, cmd_vel.angular.z);
+      |     [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:89：CMakeFiles/sentry_chassis_controller.dir/src/forward_kinematics_simple.cpp.o] 错误 1
+make[2]: *** 正在等待未完成的任务....
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:63：CMakeFiles/sentry_chassis_controller.dir/src/sentry_chassis_controller.cpp.o] 错误 1
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:76：CMakeFiles/sentry_chassis_controller.dir/src/forward_kinematics_jacobian.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:380：CMakeFiles/sentry_chassis_controller.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2

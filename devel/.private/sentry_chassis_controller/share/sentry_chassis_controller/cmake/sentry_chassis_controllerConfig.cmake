@@ -91,9 +91,9 @@ endif()
 # flag project as catkin-based to distinguish if a find_package()-ed project is a catkin project
 set(sentry_chassis_controller_FOUND_CATKIN_PROJECT TRUE)
 
-if(NOT "/home/f/finalworks/devel/.private/sentry_chassis_controller/include;/home/f/finalworks/src/sentry_chassis_controller/include " STREQUAL " ")
+if(NOT "/home/f/finalworks/devel/.private/sentry_chassis_controller/include;/home/f/finalworks/src/sentry_chassis_controller/include;/usr/include/eigen3 " STREQUAL " ")
   set(sentry_chassis_controller_INCLUDE_DIRS "")
-  set(_include_dirs "/home/f/finalworks/devel/.private/sentry_chassis_controller/include;/home/f/finalworks/src/sentry_chassis_controller/include")
+  set(_include_dirs "/home/f/finalworks/devel/.private/sentry_chassis_controller/include;/home/f/finalworks/src/sentry_chassis_controller/include;/usr/include/eigen3")
   if(NOT " " STREQUAL " ")
     set(_report "Check the issue tracker '' and consider creating a ticket if the problem has not been reported yet.")
   elseif(NOT " " STREQUAL " ")
@@ -187,7 +187,7 @@ foreach(t ${sentry_chassis_controller_EXPORTED_TARGETS})
   endif()
 endforeach()
 
-set(depends "controller_interface;hardware_interface;pluginlib;roscpp;geometry_msgs;std_msgs;control_toolbox;dynamic_reconfigure;nav_msgs;tf;angles")
+set(depends "controller_interface;hardware_interface;pluginlib;roscpp;geometry_msgs;std_msgs;control_toolbox;dynamic_reconfigure;nav_msgs;tf2;tf2_ros;tf2_geometry_msgs;angles")
 foreach(depend ${depends})
   string(REPLACE " " ";" depend_list ${depend})
   # the package name of the dependency must be kept in a unique variable so that it is not overwritten in recursive calls

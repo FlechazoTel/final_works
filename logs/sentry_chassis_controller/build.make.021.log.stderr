@@ -1,0 +1,27 @@
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K In member function ‘[01m[Kvoid sentry_chassis_controller::SentryChassisController::cmdVelCallback(const ConstPtr&)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:212:70:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator=[m[K’ (operand types are ‘[01m[Kgeometry_msgs::Twist[m[K’ {aka ‘[01m[Kgeometry_msgs::Twist_<std::allocator<void> >[m[K’} and ‘[01m[Kbool[m[K’)
+  212 |     transformed_twist = transformVelocityToBaseFrame(global_twist_cmd[01;31m[K)[m[K;
+      |                                                                      [01;31m[K^[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:8[m[K,
+                 from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:1[m[K:
+[01m[K/opt/ros/noetic/include/geometry_msgs/Twist.h:24:8:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr geometry_msgs::Twist_<std::allocator<void> >& geometry_msgs::Twist_<std::allocator<void> >::operator=(const geometry_msgs::Twist_<std::allocator<void> >&)[m[K’
+   24 | struct [01;36m[KTwist_[m[K
+      |        [01;36m[K^~~~~~[m[K
+[01m[K/opt/ros/noetic/include/geometry_msgs/Twist.h:24:8:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kbool[m[K’ to ‘[01m[Kconst geometry_msgs::Twist_<std::allocator<void> >&[m[K’
+[01m[K/opt/ros/noetic/include/geometry_msgs/Twist.h:24:8:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr geometry_msgs::Twist_<std::allocator<void> >& geometry_msgs::Twist_<std::allocator<void> >::operator=(geometry_msgs::Twist_<std::allocator<void> >&&)[m[K’
+[01m[K/opt/ros/noetic/include/geometry_msgs/Twist.h:24:8:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kbool[m[K’ to ‘[01m[Kgeometry_msgs::Twist_<std::allocator<void> >&&[m[K’
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K At global scope:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:305:22:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kgeometry_msgs::Twist sentry_chassis_controller::SentryChassisController::transformVelocityToBaseFrame(const Twist&)[m[K’
+  305 | geometry_msgs::Twist [01;31m[KSentryChassisController[m[K::transformVelocityToBaseFrame(const geometry_msgs::Twist& twist) {
+      |                      [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:144:10:[m[K [01;36m[Knote: [m[Kcandidate is: ‘[01m[Kbool sentry_chassis_controller::SentryChassisController::transformVelocityToBaseFrame(geometry_msgs::Twist&)[m[K’
+  144 |     bool [01;36m[KtransformVelocityToBaseFrame[m[K(geometry_msgs::Twist& twist);
+      |          [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:30:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass sentry_chassis_controller::SentryChassisController[m[K’ defined here
+   30 | class [01;36m[KSentryChassisController[m[K : public controller_interface::Controller<hardware_interface::EffortJointInterface> {
+      |       [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:63：CMakeFiles/sentry_chassis_controller.dir/src/sentry_chassis_controller.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:381：CMakeFiles/sentry_chassis_controller.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2

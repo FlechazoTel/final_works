@@ -3,6 +3,6 @@ prefix=/home/f/finalworks/install
 Name: sentry_chassis_controller
 Description: Description of sentry_chassis_controller
 Version: 0.1.0
-Cflags: -I${prefix}/include
+Cflags: -I${prefix}/include -I/usr/include/eigen3
 Libs: -L${prefix}/lib -lsentry_chassis_controller
-Requires: controller_interface hardware_interface pluginlib roscpp geometry_msgs std_msgs control_toolbox dynamic_reconfigure nav_msgs tf angles
+Requires: controller_interface hardware_interface pluginlib roscpp geometry_msgs std_msgs control_toolbox dynamic_reconfigure nav_msgs tf2 tf2_ros tf2_geometry_msgs angles

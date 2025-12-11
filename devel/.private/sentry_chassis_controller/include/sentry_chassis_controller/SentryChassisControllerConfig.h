@@ -279,14 +279,8 @@ class DEFAULT
         if("rb_pivot_d"==(*_i)->name){rb_pivot_d = boost::any_cast<double>(val);}
         if("rb_pivot_i_max"==(*_i)->name){rb_pivot_i_max = boost::any_cast<double>(val);}
         if("rb_pivot_i_min"==(*_i)->name){rb_pivot_i_min = boost::any_cast<double>(val);}
-        if("wheel_track"==(*_i)->name){wheel_track = boost::any_cast<double>(val);}
-        if("wheel_base"==(*_i)->name){wheel_base = boost::any_cast<double>(val);}
-        if("wheel_radius"==(*_i)->name){wheel_radius = boost::any_cast<double>(val);}
-        if("max_wheel_speed"==(*_i)->name){max_wheel_speed = boost::any_cast<double>(val);}
-        if("max_steering_angle"==(*_i)->name){max_steering_angle = boost::any_cast<double>(val);}
-        if("use_global_frame"==(*_i)->name){use_global_frame = boost::any_cast<bool>(val);}
-        if("enable_odometry"==(*_i)->name){enable_odometry = boost::any_cast<bool>(val);}
-        if("forward_kinematics_mode"==(*_i)->name){forward_kinematics_mode = boost::any_cast<int>(val);}
+        if("k1"==(*_i)->name){k1 = boost::any_cast<double>(val);}
+        if("k2"==(*_i)->name){k2 = boost::any_cast<double>(val);}
       }
     }
 
@@ -330,14 +324,8 @@ double rb_pivot_i;
 double rb_pivot_d;
 double rb_pivot_i_max;
 double rb_pivot_i_min;
-double wheel_track;
-double wheel_base;
-double wheel_radius;
-double max_wheel_speed;
-double max_steering_angle;
-bool use_global_frame;
-bool enable_odometry;
-int forward_kinematics_mode;
+double k1;
+double k2;
 
     bool state;
     std::string name;
@@ -428,21 +416,9 @@ int forward_kinematics_mode;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
       double rb_pivot_i_min;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      double wheel_track;
+      double k1;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      double wheel_base;
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      double wheel_radius;
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      double max_wheel_speed;
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      double max_steering_angle;
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      bool use_global_frame;
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      bool enable_odometry;
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      int forward_kinematics_mode;
+      double k2;
 //#line 231 "/opt/ros/noetic/share/dynamic_reconfigure/cmake/../templates/ConfigType.h.template"
 
     bool __fromMessage__(dynamic_reconfigure::Config &msg)
@@ -586,7 +562,7 @@ SentryChassisControllerConfig::GroupDescription<SentryChassisControllerConfig::D
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
       __max__.lf_wheel_p = 10.0;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __default__.lf_wheel_p = 2.0;
+      __default__.lf_wheel_p = 5.0;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
       Default.abstract_parameters.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<double>("lf_wheel_p", "double", 0, "左前轮比例增益", "", &SentryChassisControllerConfig::lf_wheel_p)));
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
@@ -596,7 +572,7 @@ SentryChassisControllerConfig::GroupDescription<SentryChassisControllerConfig::D
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
       __max__.lf_wheel_i = 5.0;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __default__.lf_wheel_i = 0.1;
+      __default__.lf_wheel_i = 0.2;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
       Default.abstract_parameters.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<double>("lf_wheel_i", "double", 0, "左前轮积分增益", "", &SentryChassisControllerConfig::lf_wheel_i)));
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
@@ -636,7 +612,7 @@ SentryChassisControllerConfig::GroupDescription<SentryChassisControllerConfig::D
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
       __max__.rf_wheel_p = 10.0;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __default__.rf_wheel_p = 2.0;
+      __default__.rf_wheel_p = 10.0;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
       Default.abstract_parameters.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<double>("rf_wheel_p", "double", 0, "右前轮比例增益", "", &SentryChassisControllerConfig::rf_wheel_p)));
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
@@ -646,7 +622,7 @@ SentryChassisControllerConfig::GroupDescription<SentryChassisControllerConfig::D
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
       __max__.rf_wheel_i = 5.0;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __default__.rf_wheel_i = 0.1;
+      __default__.rf_wheel_i = 5.0;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
       Default.abstract_parameters.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<double>("rf_wheel_i", "double", 0, "右前轮积分增益", "", &SentryChassisControllerConfig::rf_wheel_i)));
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
@@ -686,7 +662,7 @@ SentryChassisControllerConfig::GroupDescription<SentryChassisControllerConfig::D
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
       __max__.lb_wheel_p = 10.0;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __default__.lb_wheel_p = 2.0;
+      __default__.lb_wheel_p = 5.0;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
       Default.abstract_parameters.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<double>("lb_wheel_p", "double", 0, "左后轮比例增益", "", &SentryChassisControllerConfig::lb_wheel_p)));
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
@@ -696,7 +672,7 @@ SentryChassisControllerConfig::GroupDescription<SentryChassisControllerConfig::D
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
       __max__.lb_wheel_i = 5.0;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __default__.lb_wheel_i = 0.1;
+      __default__.lb_wheel_i = 0.2;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
       Default.abstract_parameters.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<double>("lb_wheel_i", "double", 0, "左后轮积分增益", "", &SentryChassisControllerConfig::lb_wheel_i)));
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
@@ -736,7 +712,7 @@ SentryChassisControllerConfig::GroupDescription<SentryChassisControllerConfig::D
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
       __max__.rb_wheel_p = 10.0;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __default__.rb_wheel_p = 2.0;
+      __default__.rb_wheel_p = 10.0;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
       Default.abstract_parameters.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<double>("rb_wheel_p", "double", 0, "右后轮比例增益", "", &SentryChassisControllerConfig::rb_wheel_p)));
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
@@ -746,7 +722,7 @@ SentryChassisControllerConfig::GroupDescription<SentryChassisControllerConfig::D
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
       __max__.rb_wheel_i = 5.0;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __default__.rb_wheel_i = 0.1;
+      __default__.rb_wheel_i = 5.0;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
       Default.abstract_parameters.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<double>("rb_wheel_i", "double", 0, "右后轮积分增益", "", &SentryChassisControllerConfig::rb_wheel_i)));
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
@@ -796,7 +772,7 @@ SentryChassisControllerConfig::GroupDescription<SentryChassisControllerConfig::D
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
       __max__.lf_pivot_i = 5.0;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __default__.lf_pivot_i = 0.0;
+      __default__.lf_pivot_i = 0.1;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
       Default.abstract_parameters.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<double>("lf_pivot_i", "double", 0, "左前转向关节积分增益", "", &SentryChassisControllerConfig::lf_pivot_i)));
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
@@ -846,7 +822,7 @@ SentryChassisControllerConfig::GroupDescription<SentryChassisControllerConfig::D
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
       __max__.rf_pivot_i = 5.0;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __default__.rf_pivot_i = 0.0;
+      __default__.rf_pivot_i = 0.1;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
       Default.abstract_parameters.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<double>("rf_pivot_i", "double", 0, "右前转向关节积分增益", "", &SentryChassisControllerConfig::rf_pivot_i)));
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
@@ -896,7 +872,7 @@ SentryChassisControllerConfig::GroupDescription<SentryChassisControllerConfig::D
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
       __max__.lb_pivot_i = 5.0;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __default__.lb_pivot_i = 0.0;
+      __default__.lb_pivot_i = 0.1;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
       Default.abstract_parameters.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<double>("lb_pivot_i", "double", 0, "左后转向关节积分增益", "", &SentryChassisControllerConfig::lb_pivot_i)));
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
@@ -946,7 +922,7 @@ SentryChassisControllerConfig::GroupDescription<SentryChassisControllerConfig::D
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
       __max__.rb_pivot_i = 5.0;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __default__.rb_pivot_i = 0.0;
+      __default__.rb_pivot_i = 0.1;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
       Default.abstract_parameters.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<double>("rb_pivot_i", "double", 0, "右后转向关节积分增益", "", &SentryChassisControllerConfig::rb_pivot_i)));
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
@@ -982,85 +958,25 @@ SentryChassisControllerConfig::GroupDescription<SentryChassisControllerConfig::D
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
       __param_descriptions__.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<double>("rb_pivot_i_min", "double", 0, "右后转向关节积分下限", "", &SentryChassisControllerConfig::rb_pivot_i_min)));
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __min__.wheel_track = 0.1;
+      __min__.k1 = 0.0;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __max__.wheel_track = 1.0;
+      __max__.k1 = 0.5;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __default__.wheel_track = 0.362;
+      __default__.k1 = 0.01;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      Default.abstract_parameters.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<double>("wheel_track", "double", 0, "轮距", "", &SentryChassisControllerConfig::wheel_track)));
+      Default.abstract_parameters.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<double>("k1", "double", 0, "铜损系数（扭矩平方损失系数）", "", &SentryChassisControllerConfig::k1)));
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __param_descriptions__.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<double>("wheel_track", "double", 0, "轮距", "", &SentryChassisControllerConfig::wheel_track)));
+      __param_descriptions__.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<double>("k1", "double", 0, "铜损系数（扭矩平方损失系数）", "", &SentryChassisControllerConfig::k1)));
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __min__.wheel_base = 0.1;
+      __min__.k2 = 0.0;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __max__.wheel_base = 1.0;
+      __max__.k2 = 0.1;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __default__.wheel_base = 0.362;
+      __default__.k2 = 0.001;
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      Default.abstract_parameters.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<double>("wheel_base", "double", 0, "轴距", "", &SentryChassisControllerConfig::wheel_base)));
+      Default.abstract_parameters.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<double>("k2", "double", 0, "铁损系数（角速度平方损失系数）", "", &SentryChassisControllerConfig::k2)));
 //#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __param_descriptions__.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<double>("wheel_base", "double", 0, "轴距", "", &SentryChassisControllerConfig::wheel_base)));
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __min__.wheel_radius = 0.01;
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __max__.wheel_radius = 0.2;
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __default__.wheel_radius = 0.076;
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      Default.abstract_parameters.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<double>("wheel_radius", "double", 0, "轮子半径", "", &SentryChassisControllerConfig::wheel_radius)));
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __param_descriptions__.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<double>("wheel_radius", "double", 0, "轮子半径", "", &SentryChassisControllerConfig::wheel_radius)));
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __min__.max_wheel_speed = 1.0;
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __max__.max_wheel_speed = 50.0;
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __default__.max_wheel_speed = 10.0;
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      Default.abstract_parameters.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<double>("max_wheel_speed", "double", 0, "最大轮速", "", &SentryChassisControllerConfig::max_wheel_speed)));
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __param_descriptions__.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<double>("max_wheel_speed", "double", 0, "最大轮速", "", &SentryChassisControllerConfig::max_wheel_speed)));
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __min__.max_steering_angle = 0.1;
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __max__.max_steering_angle = 6.28;
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __default__.max_steering_angle = 3.14;
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      Default.abstract_parameters.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<double>("max_steering_angle", "double", 0, "最大转向角", "", &SentryChassisControllerConfig::max_steering_angle)));
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __param_descriptions__.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<double>("max_steering_angle", "double", 0, "最大转向角", "", &SentryChassisControllerConfig::max_steering_angle)));
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __min__.use_global_frame = 0;
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __max__.use_global_frame = 1;
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __default__.use_global_frame = 0;
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      Default.abstract_parameters.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<bool>("use_global_frame", "bool", 0, "使用全局坐标系模式", "", &SentryChassisControllerConfig::use_global_frame)));
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __param_descriptions__.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<bool>("use_global_frame", "bool", 0, "使用全局坐标系模式", "", &SentryChassisControllerConfig::use_global_frame)));
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __min__.enable_odometry = 0;
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __max__.enable_odometry = 1;
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __default__.enable_odometry = 1;
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      Default.abstract_parameters.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<bool>("enable_odometry", "bool", 0, "启用里程计", "", &SentryChassisControllerConfig::enable_odometry)));
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __param_descriptions__.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<bool>("enable_odometry", "bool", 0, "启用里程计", "", &SentryChassisControllerConfig::enable_odometry)));
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __min__.forward_kinematics_mode = 0;
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __max__.forward_kinematics_mode = 1;
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __default__.forward_kinematics_mode = 0;
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      Default.abstract_parameters.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<int>("forward_kinematics_mode", "int", 0, "正解算模式 (0: 雅可比矩阵方法, 1: 简化公式方法)", "", &SentryChassisControllerConfig::forward_kinematics_mode)));
-//#line 292 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
-      __param_descriptions__.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<int>("forward_kinematics_mode", "int", 0, "正解算模式 (0: 雅可比矩阵方法, 1: 简化公式方法)", "", &SentryChassisControllerConfig::forward_kinematics_mode)));
+      __param_descriptions__.push_back(SentryChassisControllerConfig::AbstractParamDescriptionConstPtr(new SentryChassisControllerConfig::ParamDescription<double>("k2", "double", 0, "铁损系数（角速度平方损失系数）", "", &SentryChassisControllerConfig::k2)));
 //#line 247 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"
       Default.convertParams();
 //#line 247 "/opt/ros/noetic/lib/python3/dist-packages/dynamic_reconfigure/parameter_generator_catkin.py"

@@ -1,0 +1,7 @@
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/joint_state_publisher.cpp:[m[K In member function ‘[01m[Kvoid JointStatePublisher::jointStateCallback(const ConstPtr&)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/joint_state_publisher.cpp:137:9:[m[K [01;31m[Kerror: [m[K‘[01m[KupdateJointStates[m[K’ was not declared in this scope
+  137 |         [01;31m[KupdateJointStates[m[K(*msg);
+      |         [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:102：CMakeFiles/sentry_chassis_controller.dir/src/joint_state_publisher.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:357：CMakeFiles/sentry_chassis_controller.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2
