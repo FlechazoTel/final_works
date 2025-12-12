@@ -1,0 +1,67 @@
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:203:28:[m[K [01;31m[Kerror: [m[K‘[01m[Ksensor_msgs[m[K’ does not name a type
+  203 |     void imuCallback(const [01;31m[Ksensor_msgs[m[K::Imu::ConstPtr& msg);
+      |                            [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:203:44:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K::[m[K’ token
+  203 |     void imuCallback(const sensor_msgs::Imu[01;31m[K::[m[KConstPtr& msg);
+      |                                            [01;31m[K^~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:203:44:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K::[m[K’ token
+  203 |     void imuCallback[34m[K([m[Kconst sensor_msgs::Imu[01;31m[K:[m[K[32m[K:[m[KConstPtr& msg);
+      |                     [34m[K~[m[K                      [01;31m[K^[m[K[32m[K~[m[K
+      |                                            [32m[K)[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:203:41:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+  203 |     void imuCallback(const sensor_msgs::[01;31m[KImu[m[K::ConstPtr& msg);
+      |                                         [01;31m[K^~~[m[K
+      |                                            [32m[K;[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:203:46:[m[K [01;31m[Kerror: [m[K‘[01m[KConstPtr[m[K’ in namespace ‘[01m[K::[m[K’ does not name a type
+  203 |     void imuCallback(const sensor_msgs::Imu::[01;31m[KConstPtr[m[K& msg);
+      |                                              [01;31m[K^~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_jacobian.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:203:28:[m[K [01;31m[Kerror: [m[K‘[01m[Ksensor_msgs[m[K’ does not name a type
+  203 |     void imuCallback(const [01;31m[Ksensor_msgs[m[K::Imu::ConstPtr& msg);
+      |                            [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:203:44:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K::[m[K’ token
+  203 |     void imuCallback(const sensor_msgs::Imu[01;31m[K::[m[KConstPtr& msg);
+      |                                            [01;31m[K^~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:203:44:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K::[m[K’ token
+  203 |     void imuCallback[34m[K([m[Kconst sensor_msgs::Imu[01;31m[K:[m[K[32m[K:[m[KConstPtr& msg);
+      |                     [34m[K~[m[K                      [01;31m[K^[m[K[32m[K~[m[K
+      |                                            [32m[K)[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:203:41:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+  203 |     void imuCallback(const sensor_msgs::[01;31m[KImu[m[K::ConstPtr& msg);
+      |                                         [01;31m[K^~~[m[K
+      |                                            [32m[K;[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:203:46:[m[K [01;31m[Kerror: [m[K‘[01m[KConstPtr[m[K’ in namespace ‘[01m[K::[m[K’ does not name a type
+  203 |     void imuCallback(const sensor_msgs::Imu::[01;31m[KConstPtr[m[K& msg);
+      |                                              [01;31m[K^~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:203:28:[m[K [01;31m[Kerror: [m[K‘[01m[Ksensor_msgs[m[K’ does not name a type
+  203 |     void imuCallback(const [01;31m[Ksensor_msgs[m[K::Imu::ConstPtr& msg);
+      |                            [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:203:44:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K::[m[K’ token
+  203 |     void imuCallback(const sensor_msgs::Imu[01;31m[K::[m[KConstPtr& msg);
+      |                                            [01;31m[K^~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:203:44:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K::[m[K’ token
+  203 |     void imuCallback[34m[K([m[Kconst sensor_msgs::Imu[01;31m[K:[m[K[32m[K:[m[KConstPtr& msg);
+      |                     [34m[K~[m[K                      [01;31m[K^[m[K[32m[K~[m[K
+      |                                            [32m[K)[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:203:41:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+  203 |     void imuCallback(const sensor_msgs::[01;31m[KImu[m[K::ConstPtr& msg);
+      |                                         [01;31m[K^~~[m[K
+      |                                            [32m[K;[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:203:46:[m[K [01;31m[Kerror: [m[K‘[01m[KConstPtr[m[K’ in namespace ‘[01m[K::[m[K’ does not name a type
+  203 |     void imuCallback(const sensor_msgs::Imu::[01;31m[KConstPtr[m[K& msg);
+      |                                              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K In member function ‘[01m[Kvoid sentry_chassis_controller::SentryChassisController::handleAccelerationMode(const ros::Time&, const ros::Duration&)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:1001:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kenable_imu_fusion_[m[K’ was not declared in this scope
+ 1001 |     if ([01;31m[Kenable_imu_fusion_[m[K && imu_data_available_) {
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:1001:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kimu_data_available_[m[K’ was not declared in this scope
+ 1001 |     if (enable_imu_fusion_ && [01;31m[Kimu_data_available_[m[K) {
+      |                               [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:89：CMakeFiles/sentry_chassis_controller.dir/src/forward_kinematics_simple.cpp.o] 错误 1
+make[2]: *** 正在等待未完成的任务....
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:63：CMakeFiles/sentry_chassis_controller.dir/src/sentry_chassis_controller.cpp.o] 错误 1
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:76：CMakeFiles/sentry_chassis_controller.dir/src/forward_kinematics_jacobian.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:357：CMakeFiles/sentry_chassis_controller.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2

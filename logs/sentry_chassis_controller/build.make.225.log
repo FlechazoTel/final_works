@@ -1,0 +1,77 @@
+[  0%] Built target actionlib_generate_messages_py
+[  0%] Built target tf2_msgs_generate_messages_nodejs
+[  0%] Built target tf2_msgs_generate_messages_lisp
+[  0%] Built target dynamic_reconfigure_generate_messages_nodejs
+[  0%] Built target actionlib_generate_messages_cpp
+[  0%] Built target actionlib_generate_messages_nodejs
+[  0%] Built target control_toolbox_generate_messages_eus
+[  0%] Built target control_toolbox_generate_messages_lisp
+[  0%] Built target std_msgs_generate_messages_py
+[  0%] Built target geometry_msgs_generate_messages_eus
+[  0%] Built target std_msgs_generate_messages_nodejs
+[  0%] Built target nav_msgs_generate_messages_lisp
+[  0%] Built target roscpp_generate_messages_cpp
+[  0%] Built target rosgraph_msgs_generate_messages_nodejs
+[  0%] Built target control_toolbox_gencfg
+[  0%] Built target std_msgs_generate_messages_cpp
+[  0%] Built target actionlib_msgs_generate_messages_py
+[  0%] Built target actionlib_generate_messages_lisp
+[  0%] Built target rosgraph_msgs_generate_messages_lisp
+[  0%] Built target std_msgs_generate_messages_lisp
+[  0%] Built target rosgraph_msgs_generate_messages_py
+[  0%] Built target geometry_msgs_generate_messages_py
+[  0%] Built target nav_msgs_generate_messages_nodejs
+[  0%] Built target roscpp_generate_messages_eus
+[  0%] Built target nav_msgs_generate_messages_py
+[  0%] Built target geometry_msgs_generate_messages_lisp
+[  0%] Built target tf2_msgs_generate_messages_eus
+[  0%] Built target geometry_msgs_generate_messages_cpp
+[  0%] Built target control_msgs_generate_messages_py
+[  0%] Built target roscpp_generate_messages_nodejs
+[  0%] Built target rosgraph_msgs_generate_messages_eus
+[  0%] Built target roscpp_generate_messages_lisp
+[  0%] Built target nav_msgs_generate_messages_cpp
+[  0%] Built target control_msgs_generate_messages_lisp
+[  0%] Built target control_toolbox_generate_messages_nodejs
+[  0%] Built target control_toolbox_generate_messages_cpp
+[  0%] Built target control_msgs_generate_messages_eus
+[  0%] Built target control_msgs_generate_messages_cpp
+[  0%] Built target roscpp_generate_messages_py
+[  0%] Built target trajectory_msgs_generate_messages_eus
+[  0%] Built target trajectory_msgs_generate_messages_nodejs
+[  0%] Built target dynamic_reconfigure_generate_messages_py
+[  0%] Built target actionlib_msgs_generate_messages_eus
+[  0%] Built target control_msgs_generate_messages_nodejs
+[  0%] Built target nav_msgs_generate_messages_eus
+[  0%] Built target actionlib_msgs_generate_messages_cpp
+[ 12%] Built target sentry_chassis_controller_gencfg
+[ 12%] Built target actionlib_msgs_generate_messages_lisp
+[ 12%] Built target std_msgs_generate_messages_eus
+[ 12%] Built target control_toolbox_generate_messages_py
+[ 12%] Built target actionlib_msgs_generate_messages_nodejs
+[ 12%] Built target trajectory_msgs_generate_messages_cpp
+[ 12%] Built target trajectory_msgs_generate_messages_lisp
+[ 12%] Built target trajectory_msgs_generate_messages_py
+[ 12%] Built target actionlib_generate_messages_eus
+[ 12%] Built target rosgraph_msgs_generate_messages_cpp
+[ 12%] Built target dynamic_reconfigure_generate_messages_cpp
+[ 12%] Built target dynamic_reconfigure_generate_messages_lisp
+[ 12%] Built target dynamic_reconfigure_generate_messages_eus
+[ 12%] Built target dynamic_reconfigure_gencfg
+[ 12%] Built target geometry_msgs_generate_messages_nodejs
+[ 12%] Built target tf2_msgs_generate_messages_cpp
+[ 12%] Built target tf2_msgs_generate_messages_py
+[35m[1mScanning dependencies of target sentry_chassis_controller[0m
+[ 37%] Built target keyboard_control
+[ 50%] [32mBuilding CXX object CMakeFiles/sentry_chassis_controller.dir/src/sentry_chassis_controller.cpp.o[0m
+[ 62%] [32mBuilding CXX object CMakeFiles/sentry_chassis_controller.dir/src/forward_kinematics_jacobian.cpp.o[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/sentry_chassis_controller.dir/src/forward_kinematics_simple.cpp.o[0m
+[ 87%] [32mBuilding CXX object CMakeFiles/sentry_chassis_controller.dir/src/joint_state_publisher.cpp.o[0m
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K In constructor ‘[01m[Ksentry_chassis_controller::SentryChassisController::SentryChassisController()[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:77:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_actual_vel_[m[K’ was not declared in this scope
+   77 |   [01;31m[Kcurrent_actual_vel_[m[K.linear.x = 0.0;           // 初始化实际线速度x分量为0
+      |   [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:63：CMakeFiles/sentry_chassis_controller.dir/src/sentry_chassis_controller.cpp.o] 错误 1
+make[2]: *** 正在等待未完成的任务....
+make[1]: *** [CMakeFiles/Makefile2:357：CMakeFiles/sentry_chassis_controller.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2

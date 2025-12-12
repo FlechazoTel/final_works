@@ -1,0 +1,21 @@
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K In member function ‘[01m[Kvirtual void sentry_chassis_controller::SentryChassisController::update(const ros::Time&, const ros::Duration&)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:338:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kwheel_linear_velocity_front_left_pub_[m[K’ was not declared in this scope; did you mean ‘[01m[Kwheel_angular_velocity_front_left_pub_[m[K’?
+  338 |     if ([01;31m[Kwheel_linear_velocity_front_left_pub_[m[K.getNumSubscribers() > 0) {
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+      |         [32m[Kwheel_angular_velocity_front_left_pub_[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:344:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kwheel_linear_velocity_front_right_pub_[m[K’ was not declared in this scope; did you mean ‘[01m[Kwheel_angular_velocity_front_right_pub_[m[K’?
+  344 |     if ([01;31m[Kwheel_linear_velocity_front_right_pub_[m[K.getNumSubscribers() > 0) {
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+      |         [32m[Kwheel_angular_velocity_front_right_pub_[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:350:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kwheel_linear_velocity_back_left_pub_[m[K’ was not declared in this scope; did you mean ‘[01m[Kwheel_angular_velocity_back_left_pub_[m[K’?
+  350 |     if ([01;31m[Kwheel_linear_velocity_back_left_pub_[m[K.getNumSubscribers() > 0) {
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+      |         [32m[Kwheel_angular_velocity_back_left_pub_[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:356:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kwheel_linear_velocity_back_right_pub_[m[K’ was not declared in this scope; did you mean ‘[01m[Kwheel_angular_velocity_back_right_pub_[m[K’?
+  356 |     if ([01;31m[Kwheel_linear_velocity_back_right_pub_[m[K.getNumSubscribers() > 0) {
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+      |         [32m[Kwheel_angular_velocity_back_right_pub_[m[K
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:63：CMakeFiles/sentry_chassis_controller.dir/src/sentry_chassis_controller.cpp.o] 错误 1
+make[2]: *** 正在等待未完成的任务....
+make[1]: *** [CMakeFiles/Makefile2:357：CMakeFiles/sentry_chassis_controller.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2

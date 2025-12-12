@@ -1,0 +1,8 @@
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K In constructor ‘[01m[Ksentry_chassis_controller::SentryChassisController::SentryChassisController()[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:77:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_actual_vel_[m[K’ was not declared in this scope
+   77 |   [01;31m[Kcurrent_actual_vel_[m[K.linear.x = 0.0;           // 初始化实际线速度x分量为0
+      |   [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:63：CMakeFiles/sentry_chassis_controller.dir/src/sentry_chassis_controller.cpp.o] 错误 1
+make[2]: *** 正在等待未完成的任务....
+make[1]: *** [CMakeFiles/Makefile2:357：CMakeFiles/sentry_chassis_controller.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2

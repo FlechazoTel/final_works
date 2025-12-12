@@ -1,0 +1,4 @@
+make[2]: *** 没有规则可制作目标“/home/f/finalworks/src/sentry_chassis_controller/cfg/SentryChassisController.cfg”，由“/home/f/finalworks/devel/.private/sentry_chassis_controller/include/sentry_chassis_controller/SentryChassisControllerConfig.h” 需求。 停止。
+make[1]: *** [CMakeFiles/Makefile2:1734：CMakeFiles/sentry_chassis_controller_gencfg.dir/all] 错误 2
+make[1]: *** 正在等待未完成的任务....
+make: *** [Makefile:141：all] 错误 2

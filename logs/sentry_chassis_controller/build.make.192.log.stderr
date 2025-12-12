@@ -1,0 +1,12 @@
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K In member function ‘[01m[Kvoid sentry_chassis_controller::SentryChassisController::cmdVelCallback(const ConstPtr&)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:372:34:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Ksentry_chassis_controller::SentryChassisController::updateRotateTranslateMode(const ConstPtr&)[m[K’
+  372 |     updateRotateTranslateMode(msg[01;31m[K)[m[K;
+      |                                  [01;31m[K^[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:196:10:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvoid sentry_chassis_controller::SentryChassisController::updateRotateTranslateMode()[m[K’
+  196 |     void [01;36m[KupdateRotateTranslateMode[m[K();
+      |          [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:196:10:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:63：CMakeFiles/sentry_chassis_controller.dir/src/sentry_chassis_controller.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:357：CMakeFiles/sentry_chassis_controller.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2

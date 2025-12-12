@@ -7,8 +7,8 @@ Reads and maintains the following parameters on the ROS server
 - \b "~lf_wheel_d" : \b [double] 左前轮微分增益 min: 0.0, default: 0.0, max: 5.0
 - \b "~lf_wheel_i_max" : \b [double] 左前轮积分上限 min: -10.0, default: 0.0, max: 10.0
 - \b "~lf_wheel_i_min" : \b [double] 左前轮积分下限 min: -10.0, default: 0.0, max: 10.0
-- \b "~rf_wheel_p" : \b [double] 右前轮比例增益 min: 0.0, default: 10.0, max: 10.0
-- \b "~rf_wheel_i" : \b [double] 右前轮积分增益 min: 0.0, default: 5.0, max: 5.0
+- \b "~rf_wheel_p" : \b [double] 右前轮比例增益 min: 0.0, default: 7.0, max: 10.0
+- \b "~rf_wheel_i" : \b [double] 右前轮积分增益 min: 0.0, default: 3.0, max: 5.0
 - \b "~rf_wheel_d" : \b [double] 右前轮微分增益 min: 0.0, default: 0.0, max: 5.0
 - \b "~rf_wheel_i_max" : \b [double] 右前轮积分上限 min: -10.0, default: 0.0, max: 10.0
 - \b "~rf_wheel_i_min" : \b [double] 右前轮积分下限 min: -10.0, default: 0.0, max: 10.0
@@ -17,8 +17,8 @@ Reads and maintains the following parameters on the ROS server
 - \b "~lb_wheel_d" : \b [double] 左后轮微分增益 min: 0.0, default: 0.0, max: 5.0
 - \b "~lb_wheel_i_max" : \b [double] 左后轮积分上限 min: -10.0, default: 0.0, max: 10.0
 - \b "~lb_wheel_i_min" : \b [double] 左后轮积分下限 min: -10.0, default: 0.0, max: 10.0
-- \b "~rb_wheel_p" : \b [double] 右后轮比例增益 min: 0.0, default: 10.0, max: 10.0
-- \b "~rb_wheel_i" : \b [double] 右后轮积分增益 min: 0.0, default: 5.0, max: 5.0
+- \b "~rb_wheel_p" : \b [double] 右后轮比例增益 min: 0.0, default: 7.0, max: 10.0
+- \b "~rb_wheel_i" : \b [double] 右后轮积分增益 min: 0.0, default: 3.0, max: 5.0
 - \b "~rb_wheel_d" : \b [double] 右后轮微分增益 min: 0.0, default: 0.0, max: 5.0
 - \b "~rb_wheel_i_max" : \b [double] 右后轮积分上限 min: -10.0, default: 0.0, max: 10.0
 - \b "~rb_wheel_i_min" : \b [double] 右后轮积分下限 min: -10.0, default: 0.0, max: 10.0
@@ -28,7 +28,7 @@ Reads and maintains the following parameters on the ROS server
 - \b "~lf_pivot_i_max" : \b [double] 左前转向关节积分上限 min: -10.0, default: 0.0, max: 10.0
 - \b "~lf_pivot_i_min" : \b [double] 左前转向关节积分下限 min: -10.0, default: 0.0, max: 10.0
 - \b "~rf_pivot_p" : \b [double] 右前转向关节比例增益 min: 0.0, default: 1.0, max: 10.0
-- \b "~rf_pivot_i" : \b [double] 右前转向关节积分增益 min: 0.0, default: 0.1, max: 5.0
+- \b "~rf_pivot_i" : \b [double] 右前转向关节积分增益 min: 0.0, default: 3.0, max: 5.0
 - \b "~rf_pivot_d" : \b [double] 右前转向关节微分增益 min: 0.0, default: 0.0, max: 5.0
 - \b "~rf_pivot_i_max" : \b [double] 右前转向关节积分上限 min: -10.0, default: 0.0, max: 10.0
 - \b "~rf_pivot_i_min" : \b [double] 右前转向关节积分下限 min: -10.0, default: 0.0, max: 10.0
@@ -38,7 +38,7 @@ Reads and maintains the following parameters on the ROS server
 - \b "~lb_pivot_i_max" : \b [double] 左后转向关节积分上限 min: -10.0, default: 0.0, max: 10.0
 - \b "~lb_pivot_i_min" : \b [double] 左后转向关节积分下限 min: -10.0, default: 0.0, max: 10.0
 - \b "~rb_pivot_p" : \b [double] 右后转向关节比例增益 min: 0.0, default: 1.0, max: 10.0
-- \b "~rb_pivot_i" : \b [double] 右后转向关节积分增益 min: 0.0, default: 0.1, max: 5.0
+- \b "~rb_pivot_i" : \b [double] 右后转向关节积分增益 min: 0.0, default: 3.0, max: 5.0
 - \b "~rb_pivot_d" : \b [double] 右后转向关节微分增益 min: 0.0, default: 0.0, max: 5.0
 - \b "~rb_pivot_i_max" : \b [double] 右后转向关节积分上限 min: -10.0, default: 0.0, max: 10.0
 - \b "~rb_pivot_i_min" : \b [double] 右后转向关节积分下限 min: -10.0, default: 0.0, max: 10.0

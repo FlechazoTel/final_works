@@ -6,8 +6,8 @@
   <param name="lf_wheel_d" type="double" value="0.0" />
   <param name="lf_wheel_i_max" type="double" value="0.0" />
   <param name="lf_wheel_i_min" type="double" value="0.0" />
-  <param name="rf_wheel_p" type="double" value="10.0" />
-  <param name="rf_wheel_i" type="double" value="5.0" />
+  <param name="rf_wheel_p" type="double" value="7.0" />
+  <param name="rf_wheel_i" type="double" value="3.0" />
   <param name="rf_wheel_d" type="double" value="0.0" />
   <param name="rf_wheel_i_max" type="double" value="0.0" />
   <param name="rf_wheel_i_min" type="double" value="0.0" />
@@ -16,8 +16,8 @@
   <param name="lb_wheel_d" type="double" value="0.0" />
   <param name="lb_wheel_i_max" type="double" value="0.0" />
   <param name="lb_wheel_i_min" type="double" value="0.0" />
-  <param name="rb_wheel_p" type="double" value="10.0" />
-  <param name="rb_wheel_i" type="double" value="5.0" />
+  <param name="rb_wheel_p" type="double" value="7.0" />
+  <param name="rb_wheel_i" type="double" value="3.0" />
   <param name="rb_wheel_d" type="double" value="0.0" />
   <param name="rb_wheel_i_max" type="double" value="0.0" />
   <param name="rb_wheel_i_min" type="double" value="0.0" />
@@ -27,7 +27,7 @@
   <param name="lf_pivot_i_max" type="double" value="0.0" />
   <param name="lf_pivot_i_min" type="double" value="0.0" />
   <param name="rf_pivot_p" type="double" value="1.0" />
-  <param name="rf_pivot_i" type="double" value="0.1" />
+  <param name="rf_pivot_i" type="double" value="3.0" />
   <param name="rf_pivot_d" type="double" value="0.0" />
   <param name="rf_pivot_i_max" type="double" value="0.0" />
   <param name="rf_pivot_i_min" type="double" value="0.0" />
@@ -37,7 +37,7 @@
   <param name="lb_pivot_i_max" type="double" value="0.0" />
   <param name="lb_pivot_i_min" type="double" value="0.0" />
   <param name="rb_pivot_p" type="double" value="1.0" />
-  <param name="rb_pivot_i" type="double" value="0.1" />
+  <param name="rb_pivot_i" type="double" value="3.0" />
   <param name="rb_pivot_d" type="double" value="0.0" />
   <param name="rb_pivot_i_max" type="double" value="0.0" />
   <param name="rb_pivot_i_min" type="double" value="0.0" />

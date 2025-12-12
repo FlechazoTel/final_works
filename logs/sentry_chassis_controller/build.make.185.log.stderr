@@ -1,0 +1,38 @@
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:[m[K In function ‘[01m[Kvoid sentry_chassis_controller::forwardKinematicsSimple(sentry_chassis_controller::SentryChassisController*, double&, double&, double&)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:19:108:[m[K [01;31m[Kerror: [m[K‘[01m[Kdouble sentry_chassis_controller::SentryChassisController::angular_velocity_filter_alpha_[m[K’ is protected within this context
+   19 |     wheel_speeds[i] = controller->lowPassFilter(raw_wheel_speeds[i], filtered_wheel_speeds[i], controller->[01;31m[Kangular_velocity_filter_alpha_[m[K);
+      |                                                                                                            [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:89:12:[m[K [01;36m[Knote: [m[Kdeclared protected here
+   89 |     double [01;36m[Kangular_velocity_filter_alpha_[m[K;  // 角速度低通滤波器系数
+      |            [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:19:138:[m[K [01;31m[Kerror: [m[K‘[01m[Kdouble sentry_chassis_controller::SentryChassisController::lowPassFilter(double, double, double)[m[K’ is protected within this context
+   19 |     wheel_speeds[i] = controller->lowPassFilter(raw_wheel_speeds[i], filtered_wheel_speeds[i], controller->angular_velocity_filter_alpha_[01;31m[K)[m[K;
+      |                                                                                                                                          [01;31m[K^[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:212:12:[m[K [01;36m[Knote: [m[Kdeclared protected here
+  212 |     double [01;36m[KlowPassFilter[m[K(double raw_value, double filtered_value, double alpha);
+      |            [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:35:108:[m[K [01;31m[Kerror: [m[K‘[01m[Kdouble sentry_chassis_controller::SentryChassisController::angular_velocity_filter_alpha_[m[K’ is protected within this context
+   35 |     pivot_angles[i] = controller->lowPassFilter(raw_pivot_angles[i], filtered_pivot_angles[i], controller->[01;31m[Kangular_velocity_filter_alpha_[m[K);
+      |                                                                                                            [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:89:12:[m[K [01;36m[Knote: [m[Kdeclared protected here
+   89 |     double [01;36m[Kangular_velocity_filter_alpha_[m[K;  // 角速度低通滤波器系数
+      |            [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:35:138:[m[K [01;31m[Kerror: [m[K‘[01m[Kdouble sentry_chassis_controller::SentryChassisController::lowPassFilter(double, double, double)[m[K’ is protected within this context
+   35 |     pivot_angles[i] = controller->lowPassFilter(raw_pivot_angles[i], filtered_pivot_angles[i], controller->angular_velocity_filter_alpha_[01;31m[K)[m[K;
+      |                                                                                                                                          [01;31m[K^[m[K
+In file included from [01m[K/home/f/finalworks/src/sentry_chassis_controller/src/forward_kinematics_simple.cpp:1[m[K:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/include/sentry_chassis_controller/sentry_chassis_controller.h:212:12:[m[K [01;36m[Knote: [m[Kdeclared protected here
+  212 |     double [01;36m[KlowPassFilter[m[K(double raw_value, double filtered_value, double alpha);
+      |            [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:[m[K In member function ‘[01m[Kvirtual void sentry_chassis_controller::SentryChassisController::update(const ros::Time&, const ros::Duration&)[m[K’:
+[01m[K/home/f/finalworks/src/sentry_chassis_controller/src/sentry_chassis_controller.cpp:301:7:[m[K [01;31m[Kerror: [m[K‘[01m[Komega[m[K’ was not declared in this scope
+  301 |       [01;31m[Komega[m[K = filtered_omega_;
+      |       [01;31m[K^~~~~[m[K
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:89：CMakeFiles/sentry_chassis_controller.dir/src/forward_kinematics_simple.cpp.o] 错误 1
+make[2]: *** 正在等待未完成的任务....
+make[2]: *** [CMakeFiles/sentry_chassis_controller.dir/build.make:63：CMakeFiles/sentry_chassis_controller.dir/src/sentry_chassis_controller.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:357：CMakeFiles/sentry_chassis_controller.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2
